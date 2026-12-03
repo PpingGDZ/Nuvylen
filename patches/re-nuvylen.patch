@@ -1,0 +1,294 @@
+diff --git a/src/N_m3u8DL-RE.Common/Util/HTTPUtil.cs b/src/N_m3u8DL-RE.Common/Util/HTTPUtil.cs
+index 213d119..e163b2e 100644
+--- a/src/N_m3u8DL-RE.Common/Util/HTTPUtil.cs
++++ b/src/N_m3u8DL-RE.Common/Util/HTTPUtil.cs
+@@ -8,15 +8,14 @@ namespace N_m3u8DL_RE.Common.Util;
+ 
+ public static class HTTPUtil
+ {
+-    public static readonly HttpClientHandler HttpClientHandler = new()
++    public static readonly SocketsHttpHandler HttpClientHandler = new()
+     {
+         AllowAutoRedirect = false,
+         AutomaticDecompression = DecompressionMethods.All,
+-        ServerCertificateCustomValidationCallback = (sender, cert, chain, sslPolicyErrors) => true,
+         MaxConnectionsPerServer = 1024,
+     };
+ 
+-    public static readonly HttpClient AppHttpClient = new(HttpClientHandler)
++    public static readonly HttpClient AppHttpClient = new(NuvylenNetworkPolicy.Create(HttpClientHandler))
+     {
+         Timeout = TimeSpan.FromSeconds(100),
+         DefaultRequestVersion = HttpVersion.Version20,
+@@ -68,13 +67,14 @@ public static class HTTPUtil
+         }
+ 
+         // 手动将跳转后的URL设置进去, 用于后续取用
+-        webResponse.Headers.Location = new Uri(url);
++        webResponse.Headers.Location = webResponse.RequestMessage?.RequestUri ?? new Uri(url);
+         webResponse.EnsureSuccessStatusCode();
+         return webResponse;
+     }
+ 
+     public static async Task<byte[]> GetBytesAsync(string url, Dictionary<string, string>? headers = null)
+     {
++        NuvylenNetworkPolicy.RequireHttp(url);
+         if (url.StartsWith("file:"))
+         {
+             return await File.ReadAllBytesAsync(new Uri(url).LocalPath);
+diff --git a/src/N_m3u8DL-RE.Parser/Extractor/HLSExtractor.cs b/src/N_m3u8DL-RE.Parser/Extractor/HLSExtractor.cs
+index 1822df4..cd7533d 100644
+--- a/src/N_m3u8DL-RE.Parser/Extractor/HLSExtractor.cs
++++ b/src/N_m3u8DL-RE.Parser/Extractor/HLSExtractor.cs
+@@ -484,6 +484,7 @@ internal class HLSExtractor : IExtractor
+ 
+     private async Task LoadM3u8FromUrlAsync(string url)
+     {
++        NuvylenNetworkPolicy.RequireHttp(url);
+         // Logger.Info(ResString.loadingUrl + url);
+         if (url.StartsWith("file:"))
+         {
+diff --git a/src/N_m3u8DL-RE.Parser/Processor/HLS/DefaultHLSKeyProcessor.cs b/src/N_m3u8DL-RE.Parser/Processor/HLS/DefaultHLSKeyProcessor.cs
+index 7e3eed0..448a626 100644
+--- a/src/N_m3u8DL-RE.Parser/Processor/HLS/DefaultHLSKeyProcessor.cs
++++ b/src/N_m3u8DL-RE.Parser/Processor/HLS/DefaultHLSKeyProcessor.cs
+@@ -22,6 +22,8 @@ public class DefaultHLSKeyProcessor : KeyProcessor
+ 
+         Logger.Debug("METHOD:{},URI:{},IV:{}", method, uri, iv);
+ 
++        if (NuvylenNetworkPolicy.Managed && !string.IsNullOrEmpty(uri))
++            NuvylenNetworkPolicy.RequireHttp(ParserUtil.CombineURL(m3u8Url, uri));
+         var encryptInfo = new EncryptInfo(method);
+ 
+         // IV
+@@ -54,7 +56,7 @@ public class DefaultHLSKeyProcessor : KeyProcessor
+             {
+                 encryptInfo.Key = Convert.FromBase64String(uri[23..]);
+             }
+-            else if (File.Exists(uri))
++            else if (!NuvylenNetworkPolicy.Managed && File.Exists(uri))
+             {
+                 encryptInfo.Key = File.ReadAllBytes(uri);
+             }
+diff --git a/src/N_m3u8DL-RE.Parser/StreamExtractor.cs b/src/N_m3u8DL-RE.Parser/StreamExtractor.cs
+index 2fa5810..1296366 100644
+--- a/src/N_m3u8DL-RE.Parser/StreamExtractor.cs
++++ b/src/N_m3u8DL-RE.Parser/StreamExtractor.cs
+@@ -27,6 +27,7 @@ public class StreamExtractor
+ 
+     public async Task LoadSourceFromUrlAsync(string url)
+     {
++        NuvylenNetworkPolicy.RequireHttp(url);
+         Logger.Info(ResString.loadingUrl + url);
+         if (url.StartsWith("file:"))
+         {
+diff --git a/src/N_m3u8DL-RE/DownloadManager/SimpleDownloadManager.cs b/src/N_m3u8DL-RE/DownloadManager/SimpleDownloadManager.cs
+index 882f537..504deda 100644
+--- a/src/N_m3u8DL-RE/DownloadManager/SimpleDownloadManager.cs
++++ b/src/N_m3u8DL-RE/DownloadManager/SimpleDownloadManager.cs
+@@ -220,11 +220,19 @@ internal class SimpleDownloadManager
+ 
+         // 计算填零个数
+         var pad = "0".PadLeft(segments.Count().ToString().Length, '0');
++        var firstSegment = segments.First();
++        // Ordinary transport streams can be downloaded before probing their codecs.
++        var deferMediaProbe = !readInfo
++            && StreamExtractor.ExtractorType == ExtractorType.HLS
++            && streamSpec.Extension == "ts"
++            && streamSpec.MediaType != MediaType.SUBTITLES
++            && !DownloaderConfig.MyOptions.MP4RealTimeDecryption
++            && segments.All(s => s.EncryptInfo.Method is EncryptMethod.NONE or EncryptMethod.AES_128);
+ 
+         // 下载第一个分片
+-        if (!readInfo || StreamExtractor.ExtractorType == ExtractorType.MSS)
++        if ((!readInfo && !deferMediaProbe) || StreamExtractor.ExtractorType == ExtractorType.MSS)
+         {
+-            var seg = segments.First();
++            var seg = firstSegment;
+             segments = segments.Skip(1);
+ 
+             var index = seg.Index;
+@@ -329,6 +337,16 @@ internal class SimpleDownloadManager
+             }
+         });
+ 
++        if (deferMediaProbe)
++        {
++            if (!FileDic.TryGetValue(firstSegment, out var first) || first is not { Success: true })
++                throw new Exception("Download first segment failed!");
++            Logger.WarnMarkUp(ResString.readingInfo);
++            mediaInfos = await MediainfoUtil.ReadInfoAsync(DownloaderConfig.MyOptions.FFmpegBinaryPath!, first.ActualFilePath);
++            mediaInfos.ForEach(info => Logger.InfoMarkUp(info.ToStringMarkUp()));
++            ChangeSpecInfo(streamSpec, mediaInfos, ref useAACFilter);
++        }
++
+         // 修改输出后缀
+         var outputExt = "." + streamSpec.Extension;
+         if (streamSpec.Extension == null) outputExt = ".ts";
+@@ -801,4 +819,4 @@ internal class SimpleDownloadManager
+ 
+         return success;
+     }
+-}
+\ No newline at end of file
++}
+diff --git a/src/N_m3u8DL-RE/Downloader/SimpleDownloader.cs b/src/N_m3u8DL-RE/Downloader/SimpleDownloader.cs
+index 35deacf..1ce0ada 100644
+--- a/src/N_m3u8DL-RE/Downloader/SimpleDownloader.cs
++++ b/src/N_m3u8DL-RE/Downloader/SimpleDownloader.cs
+@@ -102,29 +102,39 @@ internal class SimpleDownloader : IDownloader
+ 
+             // 另起线程进行监控
+             var cts = cancellationTokenSource;
+-            using var watcher = Task.Factory.StartNew(async () =>
++            using var watcherStop = new CancellationTokenSource();
++            async Task WatchSpeedAsync()
+             {
+-                while (true)
++                try
+                 {
+-                    if (cts.IsCancellationRequested) break;
+-                    if (speedContainer.ShouldStop)
++                    while (!cts.IsCancellationRequested && !watcherStop.IsCancellationRequested)
+                     {
+-                        cts.Cancel();
+-                        Logger.DebugMarkUp("Cancel...");
+-                        break;
++                        if (speedContainer.ShouldStop)
++                        {
++                            cts.Cancel();
++                            break;
++                        }
++                        await Task.Delay(500, watcherStop.Token);
+                     }
+-                    await Task.Delay(500);
+                 }
+-            });
+-
+-            // 调用下载
+-            var result = await DownloadUtil.DownloadToFileAsync(url, path, speedContainer, cancellationTokenSource, headers, fromPosition, toPosition);
+-            return (des, result);
+-
+-            throw new Exception("please retry");
++                catch (OperationCanceledException) when (watcherStop.IsCancellationRequested) { }
++            }
++            var watcher = WatchSpeedAsync();
++            try
++            {
++                var result = await DownloadUtil.DownloadToFileAsync(url, path, speedContainer, cts, headers, fromPosition, toPosition);
++                return (des, result);
++            }
++            finally
++            {
++                await watcherStop.CancelAsync();
++                await watcher;
++            }
+         }
+         catch (Exception ex)
+         {
++            if (ex is TimeoutException)
++                Logger.WarnMarkUp("Segment body read timed out.");
+             Logger.DebugMarkUp($"[grey]{ex.Message.EscapeMarkup()} retryCount: {retryCount}[/]");
+             Logger.Debug(url + " " + ex);
+             Logger.Extra($"Ah oh!{Environment.NewLine}RetryCount => {retryCount}{Environment.NewLine}Exception  => {ex.Message}{Environment.NewLine}Url        => {url}");
+@@ -151,4 +161,4 @@ internal class SimpleDownloader : IDownloader
+             }
+         }
+     }
+-}
+\ No newline at end of file
++}
+diff --git a/src/N_m3u8DL-RE/Program.cs b/src/N_m3u8DL-RE/Program.cs
+index dc4b6b4..d4bd2f6 100644
+--- a/src/N_m3u8DL-RE/Program.cs
++++ b/src/N_m3u8DL-RE/Program.cs
+@@ -79,6 +79,15 @@ internal class Program
+ 
+     static async Task DoWorkAsync(MyOption option)
+     {
++        if (NuvylenNetworkPolicy.Managed)
++        {
++            option.Input = Environment.GetEnvironmentVariable("NUVYLEN_REQUEST_INPUT") ?? throw new InvalidOperationException("Missing resource URL");
++            option.Headers = NuvylenNetworkPolicy.ReadHeaders();
++            var proxy = Environment.GetEnvironmentVariable("NUVYLEN_REQUEST_PROXY");
++            if (!string.IsNullOrEmpty(proxy)) option.CustomProxy = new System.Net.WebProxy(proxy);
++            foreach (var name in new[] { "NUVYLEN_REQUEST_HEADERS", "NUVYLEN_REQUEST_INPUT", "NUVYLEN_REQUEST_PROXY", "NUVYLEN_REQUEST_ORIGIN" })
++                Environment.SetEnvironmentVariable(name, null);
++        }
+         HTTPUtil.AppHttpClient.Timeout = TimeSpan.FromSeconds(option.HttpRequestTimeout);
+         if (Console.IsOutputRedirected || Console.IsErrorRedirected)
+         {
+diff --git a/src/N_m3u8DL-RE/Util/DownloadUtil.cs b/src/N_m3u8DL-RE/Util/DownloadUtil.cs
+index d0787a9..f251bdc 100644
+--- a/src/N_m3u8DL-RE/Util/DownloadUtil.cs
++++ b/src/N_m3u8DL-RE/Util/DownloadUtil.cs
+@@ -37,6 +37,7 @@ internal static class DownloadUtil
+ 
+     public static async Task<DownloadResult> DownloadToFileAsync(string url, string path, SpeedContainer speedContainer, CancellationTokenSource cancellationTokenSource, Dictionary<string, string>? headers = null, long? fromPosition = null, long? toPosition = null)
+     {
++        NuvylenNetworkPolicy.RequireHttp(url);
+         Logger.Debug(ResString.fetch + url);
+         if (url.StartsWith("file:"))
+         {
+@@ -102,11 +103,30 @@ internal static class DownloadUtil
+             if (speedContainer.SingleSegment) speedContainer.ResponseLength = contentLength;
+ 
+             using var stream = new FileStream(path, FileMode.Create, FileAccess.Write, FileShare.None);
+-            using var responseStream = await response.Content.ReadAsStreamAsync(cancellationTokenSource.Token);
++            // HttpClient.Timeout ends at the headers with ResponseHeadersRead.
++            using var bodyTimeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationTokenSource.Token);
++            var idleLimit = TimeSpan.FromSeconds(Math.Min(AppHttpClient.Timeout.TotalSeconds, 10));
++            async ValueTask<int> ReadBodyAsync(Stream body, Memory<byte> buffer)
++            {
++                bodyTimeout.CancelAfter(idleLimit);
++                try
++                {
++                    return await body.ReadAsync(buffer, bodyTimeout.Token);
++                }
++                catch (OperationCanceledException) when (!cancellationTokenSource.IsCancellationRequested && bodyTimeout.IsCancellationRequested)
++                {
++                    throw new TimeoutException("Segment body read timed out");
++                }
++                finally
++                {
++                    bodyTimeout.CancelAfter(Timeout.InfiniteTimeSpan);
++                }
++            }
++            using var responseStream = await response.Content.ReadAsStreamAsync(bodyTimeout.Token);
+             var buffer = new byte[16 * 1024];
+             var size = 0;
+ 
+-            size = await responseStream.ReadAsync(buffer, cancellationTokenSource.Token);
++            size = await ReadBodyAsync(responseStream, buffer);
+             speedContainer.Add(size);
+             await stream.WriteAsync(buffer.AsMemory(0, size));
+             // 检测imageHeader
+@@ -114,7 +134,7 @@ internal static class DownloadUtil
+             // 检测GZip（For DDP Audio）
+             bool gZipHeader = buffer.Length > 2 && buffer[0] == 0x1f && buffer[1] == 0x8b;
+ 
+-            while ((size = await responseStream.ReadAsync(buffer, cancellationTokenSource.Token)) > 0)
++            while ((size = await ReadBodyAsync(responseStream, buffer)) > 0)
+             {
+                 speedContainer.Add(size);
+                 await stream.WriteAsync(buffer.AsMemory(0, size));
+@@ -140,4 +160,4 @@ internal static class DownloadUtil
+             throw new Exception("Download speed too slow!");
+         }
+     }
+-}
+\ No newline at end of file
++}
+diff --git a/src/N_m3u8DL-RE/Util/MediainfoUtil.cs b/src/N_m3u8DL-RE/Util/MediainfoUtil.cs
+index db9c00f..74312c2 100644
+--- a/src/N_m3u8DL-RE/Util/MediainfoUtil.cs
++++ b/src/N_m3u8DL-RE/Util/MediainfoUtil.cs
+@@ -33,7 +33,7 @@ internal static partial class MediainfoUtil
+ 
+         if (string.IsNullOrEmpty(file) || !File.Exists(file)) return result;
+ 
+-        string cmd = "-hide_banner -i \"" + file + "\"";
++        string cmd = "-hide_banner -nostdin -protocol_whitelist file,pipe -format_whitelist mov,mpegts,matroska,webm,aac,mp3,ac3,eac3,flac,ogg,wav,h264,hevc,mpegvideo -i \"" + file + "\"";
+         var p = Process.Start(new ProcessStartInfo()
+         {
+             FileName = binary,

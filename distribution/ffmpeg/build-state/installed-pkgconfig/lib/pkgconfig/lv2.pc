@@ -1,0 +1,10 @@
+prefix=/opt/ffbuild
+includedir=${prefix}/include
+
+lv2dir=/opt/ffbuild/lib/lv2
+lv2specdatadir=/opt/ffbuild/lib/lv2
+
+Name: LV2
+Description: Plugin standard for audio systems
+Version: 1.18.11
+Cflags: -I${includedir}

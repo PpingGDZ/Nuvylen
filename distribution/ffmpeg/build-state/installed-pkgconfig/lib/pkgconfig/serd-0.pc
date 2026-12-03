@@ -1,0 +1,9 @@
+prefix=/opt/ffbuild
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: Serd
+Description: Lightweight C library for working with RDF data
+Version: 0.32.11
+Libs: -L${libdir} -lserd-0 -lm
+Cflags: -I${includedir}/serd-0 -DSERD_STATIC

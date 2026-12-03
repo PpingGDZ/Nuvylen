@@ -1,0 +1,11 @@
+prefix=/opt/ffbuild
+exec_prefix=bin
+libdir=/opt/ffbuild/lib
+includedir=/opt/ffbuild/include
+
+Name: libvvenc
+Description: Fraunhofer Versatile Video Encoder (VVenC)
+Version: 1.15.0-dev
+Libs: -L${libdir} -lvvenc
+Libs.private: -lstdc++ /opt/ct-ng/x86_64-w64-mingw32/lib/libstdc++.a -lmingw32 -lgcc -lmingwex -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lkernel32
+Cflags: -I${includedir}

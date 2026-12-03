@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="44" viewBox="0 0 176 44" role="img" aria-labelledby="title">
+  <title id="title">Releases and downloads</title>
+  <rect width="176" height="44" rx="10" fill="#26292c"/>
+  <g fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M35 13v13m-5-5 5 5 5-5M27 28v3h16v-3"/>
+  </g>
+  <text x="56" y="27" fill="#fff" font-family="Segoe UI,sans-serif" font-size="14" font-weight="600">Downloads</text>
+</svg>

@@ -1,0 +1,12 @@
+import {t} from './i18n';
+import {useState} from 'react';
+import {Check,FolderOpen,LoaderCircle,MessageSquare} from 'lucide-react';
+import {Button,Field,ErrorMessage} from './ui';
+import {call} from './api';
+export default function Feedback(){
+ const [category,setCategory]=useState('下载问题'),[description,setDescription]=useState(''),[contact,setContact]=useState(''),[includeEnvironment,setIncludeEnvironment]=useState(true),[busy,setBusy]=useState(false),[saved,setSaved]=useState(''),[error,setError]=useState('');
+ async function save(){setBusy(true);setError('');try{const result=await call<{id:string}>('saveFeedback',{category,description,contact,includeEnvironment});setSaved(result.id);setDescription('');}catch(e){setError((e as Error).message);}finally{setBusy(false);}}
+ return <><div className="support-intro"><MessageSquare size={23}/><div><h3>{t("告诉我们遇到了什么")}</h3><p>{t("反馈通道筹备中。目前会在本机保存反馈单，尚未发送给开发者。")}</p></div></div>
+  {saved&&<div className="feedback-saved" role="status"><Check size={18}/><div><strong>{t("反馈单已保存到本机")}</strong><p>{t("需要反馈时，可从文件夹中取出反馈单，自行提供给开发者。")}</p></div><Button onClick={()=>void call('openFeedbackFolder').catch(e=>setError(e.message))}><FolderOpen size={15}/>{t("查看反馈单")}</Button></div>}
+  <form className="settings-section feedback-form" onSubmit={e=>{e.preventDefault();void save();}}><Field label={t("问题类型")}><select aria-label={t("问题类型")} value={category} onChange={e=>setCategory(e.target.value)}>{['下载问题','界面与操作','功能建议','其他'].map(item=><option key={item} value={item}>{t(item)}</option>)}</select></Field><Field label={t("问题描述")} hint={t("描述操作步骤、实际结果和期望结果，请勿填写账号密码、Cookie 或带签名的私人链接。")}><textarea aria-label={t("问题描述")} rows={5} maxLength={8000} value={description} onChange={e=>setDescription(e.target.value)} placeholder={t("例如：暂停任务后，点击继续时出现…")} required minLength={10}/></Field><Field label={t("联系方式（选填）")}><input aria-label={t("联系方式")} maxLength={200} value={contact} onChange={e=>setContact(e.target.value)} placeholder={t("便于后续联系")}/></Field><label className="check-label feedback-environment"><input type="checkbox" checked={includeEnvironment} onChange={e=>setIncludeEnvironment(e.target.checked)}/>{t("附上版本、系统和连接方式，不包含下载记录或日志")}</label><div className="feedback-actions"><Button onClick={()=>void call('openFeedbackFolder').catch(e=>setError(e.message))}>{t("反馈文件夹")}</Button><Button kind="primary" type="submit" disabled={busy||description.trim().length<10}>{busy&&<LoaderCircle size={15} className="spin"/>}{t("保存反馈单")}</Button></div>{error&&<ErrorMessage value={error}/>}</form></>;
+}

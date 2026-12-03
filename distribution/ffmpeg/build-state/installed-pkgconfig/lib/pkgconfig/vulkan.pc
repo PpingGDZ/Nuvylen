@@ -1,0 +1,9 @@
+prefix=/opt/ffbuild
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+Name: Vulkan-Loader-Shim
+Description: Shim-Loader for the Vulkan-Loader
+Version: 1.4.368
+Libs: -L${libdir} -lvulkan-1 -lpthread -ladvapi32 -lshell32 -luser32 -lmingw32 -lgcc -lmingwex -lkernel32
+Cflags: -I${includedir}

@@ -1,0 +1,17 @@
+# --- oapv.pc.in file ---
+prefix=/opt/ffbuild
+exec_prefix=${prefix}
+libdir=/opt/ffbuild/lib
+includedir=/opt/ffbuild/include
+
+Name: oapv
+Description: Advanced Professional Video Codec
+
+Version: 1.1.3.0
+
+Requires:
+Libs: -L${libdir} -loapv
+Libs.private: -lm
+
+Cflags: -I${includedir} -I${includedir}/oapv -DOAPV_STATIC_DEFINE
+Cflags.private: 

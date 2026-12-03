@@ -1,0 +1,284 @@
+/* Nuvylen: light glass, quiet controls, progress as the visual focus.
+   Layout is in workspace.css; component treatments have one source here. */
+:root {
+ --canvas:#f5f6f8; --surface:#fff; --text:#282b35; --secondary:#555d6b; --muted:#687180;
+ --border:#30303617; --strong-border:#aaaab1; --accent:#343439; --accent-hover:#202024;
+ --accent-soft:#ebebee; --accent-wash:#f1f1f3; --accent-border:#99999f;
+ --hover:#ededf0; --row-hover:#f5f5f7; --focus:#434349;
+ --glass-panel:#ffffffb8; --glass-dialog:#fcfdff; --glass-field:#ffffff75; --glass-edge:#ffffffd9;
+ --glass-shadow:0 4px 20px #20273305; --float-shadow:0 20px 64px #141c2a2b;
+ --green:#287451; --green-soft:#eaf4ee; --red:#b93145; --red-soft:#fceef0; --danger-ink:#fff;
+ --control-bg:#ffffffb8; --control-hover:#fff; --control-edge:#29354924;
+ --control-shadow:0 1px 2px #20273308; --dock-bg:#ffffffc4; --selection-surface:#292f3b06; --selection-hover:#292f3b0b;
+ --primary-start:#44444a; --primary-end:#2b2b30; --primary-text:#fff;
+ --progress-start:#55555d; --progress-end:#55555d;
+ --paused-soft:#eef0f3; --paused-text:#616a79; --queued-soft:#eef0f3; --queued-text:#616a79;
+ --rail-hover:#ffffff80; --rail-selected:#ffffffad;
+ --ease-out:cubic-bezier(.22,1,.36,1); color-scheme:light;
+}
+:root[data-theme=dark] {
+ --canvas:#1b1e25; --surface:#292e38; --text:#edf0f5; --secondary:#bdc5d1; --muted:#a1acbb;
+ --border:#ededf019; --strong-border:#81818b; --accent:#e4e4e9; --accent-hover:#fff;
+ --accent-soft:#3b3b43; --accent-wash:#33333b; --accent-border:#888891;
+ --hover:#383840; --row-hover:#303038; --focus:#d6d6dd;
+ --glass-panel:#252b35de; --glass-dialog:#282e39; --glass-field:#ffffff04; --glass-edge:#ffffff12;
+ --glass-shadow:none; --float-shadow:0 20px 64px #0005;
+ --green:#9dd7b9; --green-soft:#2b4037; --red:#ffafbe; --red-soft:#482d37; --danger-ink:#301c24;
+ --control-bg:#ffffff07; --control-hover:#ffffff12; --control-edge:#d1dbea2b;
+ --control-shadow:none; --dock-bg:#282e39ed; --selection-surface:#ffffff07; --selection-hover:#ffffff0c;
+ --primary-start:#e9e9ed; --primary-end:#d5d5dc; --primary-text:#29292f;
+ --progress-start:#c4c4cd; --progress-end:#c4c4cd;
+ --paused-soft:#323944; --paused-text:#bdc5d1; --queued-soft:#323944; --queued-text:#bdc5d1;
+ --rail-hover:#ffffff08; --rail-selected:#ffffff0d; color-scheme:dark;
+}
+
+/* Space, material and type. Keep the approved light sidebar and fine curves. */
+body {background:var(--canvas); isolation:isolate; font-family:'Segoe UI Variable Text','Segoe UI','Microsoft YaHei UI','Microsoft YaHei',sans-serif; color:var(--text); letter-spacing:0; line-height:1.5; font-kerning:normal}
+body:before,body:after {content:""; position:fixed; inset:0; pointer-events:none}
+body:before {z-index:-2; background:linear-gradient(155deg,#edf0f5,transparent 55%,#f2f3f5)}
+body:after {z-index:-1; opacity:.035; background:center/cover url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 1000' fill='none'%3E%3Cg stroke='%23778697' stroke-width='1'%3E%3Cpath d='M-100 400C160 70 380 20 590 255S930 675 1550 200'/%3E%3Cpath d='M-100 414C160 84 380 34 590 269S930 689 1550 214'/%3E%3Cpath d='M150 1100C460 810 920 1030 1520 620'/%3E%3C/g%3E%3C/svg%3E")}
+:root[data-theme=dark] body:before {background:linear-gradient(155deg,#232831,transparent 65%)}
+:root[data-theme=dark] body:after {opacity:.04}
+::selection {background:var(--accent-soft); color:var(--accent)}
+.lucide {stroke-width:1.5; vertical-align:middle}
+button {touch-action:manipulation; -webkit-tap-highlight-color:transparent; transition:color .16s,border-color .16s,background-color .16s,box-shadow .16s,transform .16s var(--ease-out)}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible {outline:2px solid var(--focus); outline-offset:3px}
+button:disabled {opacity:.45; cursor:default; box-shadow:none!important; transform:none!important}
+.brand-mark {background:var(--text); color:var(--canvas); box-shadow:0 1px 3px #20273310}
+.app-sidebar .brand {gap:12px}
+.app-sidebar .brand strong {font-size:20px; font-weight:600; line-height:1.2; letter-spacing:0}
+.app-sidebar .brand-mark {width:32px; height:32px; border-radius:10px}
+.sidebar-rail nav button,.sidebar-rail .side-settings {min-height:40px; padding:8px 16px; border-radius:10px; font-size:14px; font-weight:400; gap:12px; transition:background-color .16s,color .16s,border-color .16s}
+.sidebar-rail nav button.selected,.sidebar-rail .side-settings.selected {font-weight:600; box-shadow:0 1px 3px #20273306; backdrop-filter:blur(12px)}
+.sidebar-rail button.selected:after {content:""; position:absolute; left:0; top:12px; bottom:12px; width:2px; background:var(--accent); border-radius:2px}
+.sidebar-rail nav button>svg,.sidebar-rail .side-settings>svg {width:18px; height:18px}
+.sidebar-rail button:hover>svg,.sidebar-rail button:active {transform:none}
+.page-title {display:flex; align-items:center; gap:12px}
+.page-title h1 {font-size:24px; line-height:1.35; font-weight:600; letter-spacing:0}
+.page-total {font-size:12px; line-height:20px; padding:0 8px; border:0; border-radius:6px; background:var(--hover); color:var(--secondary); font-variant-numeric:tabular-nums}
+.workspace-shell .task-panel,.workspace-shell .settings-layout {background:var(--glass-panel); border:1px solid var(--glass-edge); box-shadow:var(--glass-shadow); backdrop-filter:blur(16px); border-radius:16px}
+.task-panel,.settings-content {animation:surface-in .18s ease-out}
+
+/* Toolbar: the current view is a line; bulk selection is a separate band. */
+.list-toolbar .tabs {gap:20px; align-self:stretch; padding:0; background:transparent}
+.list-toolbar .tabs button {padding:0 4px; font-size:13px; position:relative; border-radius:0; color:var(--secondary)}
+.list-toolbar .tabs button:hover {color:var(--text)}
+.list-toolbar .tabs button.selected {background:transparent; box-shadow:none; color:var(--text); font-weight:600}
+.list-toolbar .tabs button.selected:after {background:var(--accent); height:2px; bottom:8px; left:4px; right:4px; border-radius:2px}
+.list-toolbar .tabs button span {font-size:12px; min-width:12px; color:var(--muted); text-align:center}
+.list-toolbar .tabs button.selected span {color:var(--accent)}
+.list-toolbar .tabs button:focus-visible {outline-offset:-6px; border-radius:8px}
+.list-count {font-weight:500; color:var(--text)}
+.selection-bar {background:transparent; transition:background-color .16s}
+.selection-bar.has-selection {background:transparent}
+.check-label {font-size:13px; font-weight:400; gap:8px}
+.selected-count {color:var(--accent); font-variant-numeric:tabular-nums}
+input[type=checkbox] {appearance:none; display:inline-grid; place-content:center; width:20px; height:20px; min-width:20px; margin:0; padding:0; border:1.5px solid var(--strong-border); border-radius:6px; background:var(--control-bg); cursor:pointer; transition:background-color .16s,border-color .16s,box-shadow .16s}
+input[type=checkbox]:hover:not(:disabled) {border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft)}
+input[type=checkbox]:checked,input[type=checkbox]:indeterminate {background:var(--accent); border-color:var(--accent)}
+input[type=checkbox]:checked:after {content:""; width:8px; height:4px; border-left:2px solid white; border-bottom:2px solid white; transform:translateY(-1px) rotate(-45deg)}
+input[type=checkbox]:indeterminate:after {content:""; width:8px; height:2px; background:white}
+.task-panel input[type=checkbox]:checked,.task-panel input[type=checkbox]:indeterminate {background:var(--text); border-color:var(--text)}
+.search {background:var(--control-bg); height:36px; gap:8px; padding:0 12px; border:1px solid var(--control-edge); border-radius:8px; transition:border-color .16s,box-shadow .16s}
+.search:hover {border-color:var(--strong-border)}
+.search:focus-within {outline:none; border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft)}
+.search input:not([type=checkbox]),.search input:not([type=checkbox]):hover,.search input:not([type=checkbox]):focus {padding:0; border:0; border-radius:0; background:transparent; box-shadow:none; outline:none; font-size:13px; line-height:1.5}
+
+/* Controls: one radius, a surface change on hover, a short press response. */
+.button {display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:36px; padding:8px 12px; border-radius:9px; border:1px solid var(--control-edge); font-size:13px; font-weight:400; line-height:18px; color:var(--text); background:var(--control-bg); box-shadow:var(--control-shadow); white-space:nowrap}
+.button svg {width:16px; height:16px}
+.button:hover:not(:disabled) {background:var(--control-hover); border-color:var(--strong-border)}
+.button:active:not(:disabled) {transform:scale(.98); box-shadow:none}
+.button.primary {background:linear-gradient(var(--primary-start),var(--primary-end)); border-color:transparent; color:var(--primary-text); font-weight:500; box-shadow:0 2px 4px #1b223314}
+.button.primary:hover:not(:disabled) {background:var(--primary-start); border-color:transparent; box-shadow:0 2px 6px #1b22331c}
+.button.primary:active:not(:disabled) {box-shadow:none}
+.button-symbol {display:grid; place-items:center; width:20px; height:20px; color:inherit}
+.page-header>.primary {height:40px; padding:0 16px 0 12px; gap:8px; border-radius:10px}
+.button.danger {color:var(--red)}
+.button.danger:hover:not(:disabled) {background:var(--red-soft); border-color:var(--red)}
+.button.danger-solid,.button.danger-solid:hover:not(:disabled) {background:var(--red); border-color:transparent; color:var(--danger-ink)}
+.icon-button {width:36px; height:36px; border-radius:9px; color:var(--secondary)}
+.icon-button .lucide {width:16px; height:16px}
+.icon-button:hover:not(:disabled) {background:var(--hover); color:var(--text)}
+.icon-button:active:not(:disabled) {transform:scale(.94)}
+.text-button {font-size:13px; border-radius:6px; padding:6px 8px; margin:0; color:var(--secondary); min-height:32px}
+.text-button:hover:not(:disabled) {color:var(--accent); background:var(--accent-soft)}
+
+/* Task rows: folded file sheets, a format stamp, and compact inline actions. */
+.task-item {transition:background-color .16s}
+.task-item:hover,.task-item.is-expanded {background:var(--row-hover)}
+.task-item.is-selected {background:var(--selection-surface); box-shadow:none}
+.task-item.is-selected:hover {background:var(--selection-hover)}
+.file-art {position:relative; display:block; border-radius:0; color:var(--secondary); background:transparent; box-shadow:none}
+.file-art>.file-sheet {width:100%; height:100%; stroke-width:1.2; overflow:visible}
+.file-sheet-surface {fill:var(--control-bg); stroke:var(--strong-border)}
+.file-sheet-fold {fill:var(--hover); stroke:var(--strong-border); stroke-linejoin:round}
+.file-art>.file-sheet-symbol {position:absolute; left:50%; top:13px; width:14px; height:14px; transform:translateX(-50%); stroke-width:1.5}
+.file-sheet-type {position:absolute; left:0; right:0; bottom:5px; text-align:center; font-family:'Segoe UI',sans-serif; font-size:9px; line-height:11px; font-weight:600; color:var(--secondary)}
+.task-row[data-status=downloading] .file-art {color:var(--accent); background:transparent}
+.task-heading .filename {font-size:14px; font-weight:500; line-height:20px; letter-spacing:0; padding:2px 0; gap:8px}
+.filename>svg {width:12px; height:12px}
+.filename:hover {color:var(--accent)}
+.task-row:focus-visible {outline-offset:-3px; border-radius:8px}
+.task-transfer {margin-top:4px}
+.task-transfer .progress-track {height:4px; border-radius:4px; margin:8px 0; background:var(--border)}
+.progress-track span {width:100%; transform-origin:left center; border-radius:4px; background:var(--progress-start); transition:transform .35s var(--ease-out)}
+.progress-track.paused span {background:var(--strong-border)}
+.task-transfer .progress-numbers {font-size:12px; line-height:16px; color:var(--secondary); font-variant-numeric:tabular-nums}
+.task-transfer .progress-numbers strong {font-size:12px; font-weight:500; letter-spacing:0}
+.progress-numbers .speed-kind {font-size:11px; margin-left:4px; color:var(--muted); font-weight:400}
+.task-content>.file-size {font-size:12px; line-height:20px; margin-top:4px}
+.row-actions {display:grid; grid-template-columns:72px 72px 32px; align-items:center; gap:8px; justify-content:end}
+.row-actions .task-state {display:flex; align-items:center; justify-content:center; min-width:0; min-height:32px}
+.row-actions .state-tag,.row-actions .failure-link {display:inline-flex; align-items:center; justify-content:center; gap:4px; min-height:24px; padding:0 6px; border-radius:6px; font-size:12px; line-height:18px; font-weight:400; white-space:nowrap}
+.state-tag {color:var(--secondary)}
+.state-tag:before {flex-shrink:0}
+.state-tag.downloading {color:var(--accent); background:var(--accent-soft)}
+.state-tag.paused,.state-tag.queued {color:var(--secondary); background:var(--hover)}
+.row-actions .state-tag.completed {padding:0; background:transparent; color:var(--secondary)}
+.row-actions .state-tag.completed:before {display:none}
+.completion-mark {width:13px; height:13px; color:var(--secondary); stroke-width:1.75}
+.task-content>.file-missing {display:flex; align-items:center; gap:4px; color:var(--red); font-size:12px; line-height:20px}
+.file-missing>svg {width:16px; height:16px; flex-shrink:0}
+.detail-list .file-missing {color:var(--red)}
+.row-actions .row-control {width:100%; height:32px; min-height:32px; padding:0 8px; gap:6px; border:1px solid transparent; border-radius:8px; background:transparent; color:var(--text); box-shadow:none; font-size:12px; font-weight:500}
+.row-actions .row-action-symbol {display:grid; place-items:center; width:14px; height:14px; color:var(--secondary)}
+.row-actions .row-action-symbol svg {width:14px; height:14px; stroke-width:1.5}
+.row-actions .row-control:hover:not(:disabled) {background:var(--accent-soft); border-color:var(--border); color:var(--accent)}
+.row-actions .row-control:hover:not(:disabled) .row-action-symbol {color:var(--accent)}
+.row-actions .row-control:active:not(:disabled) {transform:scale(.97)}
+.row-actions>.icon-button {width:32px; height:32px; border-radius:8px}
+.row-actions>.icon-button:hover:not(:disabled) {color:var(--text); background:var(--hover)}
+.failure-link {background:var(--red-soft); border:1px solid transparent; color:var(--red)}
+.failure-link:hover {background:var(--red-soft); border-color:var(--red); text-decoration:none}
+.task-expansion {animation:details-in .18s var(--ease-out)}
+.inline-task-details .full-filename {font-size:14px; font-weight:500; line-height:1.7}
+.inline-task-details .detail-list {line-height:1.7}
+.inline-task-details .button {border-radius:8px}
+
+/* The dock remains outside the scrolling list. */
+.command-dock {background:var(--dock-bg); border-color:var(--glass-edge); box-shadow:0 2px 12px #20273305; border-radius:12px; backdrop-filter:blur(16px); transition:border-color .16s,background-color .16s}
+.command-dock.has-selection {border-color:var(--border)}
+.command-dock .selected-count {color:var(--secondary); gap:8px; font-size:12px}
+.selection-count-mark {display:grid; place-items:center; min-width:28px; height:28px; padding:0 6px; border:1px solid var(--border); border-radius:8px; background:var(--hover); color:var(--text); font-size:13px; font-weight:500; font-variant-numeric:tabular-nums}
+.command-dock .batch-actions {gap:4px; padding-left:12px; border-left:1px solid var(--border)}
+.command-dock .batch-actions .button {min-height:36px; padding:8px 12px; border:1px solid transparent; background:transparent; box-shadow:none; font-size:13px; border-radius:8px; gap:8px}
+.command-dock .batch-actions .button:hover:not(:disabled) {background:var(--hover); border-color:var(--border)}
+.command-dock .batch-actions .button.danger {color:var(--secondary)}
+.command-dock .batch-actions .button.danger:hover:not(:disabled) {background:var(--red-soft); border-color:transparent; color:var(--red)}
+.command-dock .batch-actions .clear-selection {gap:8px; font-size:12px}
+.command-dock .live-transfer strong {font-size:14px; font-weight:500; font-variant-numeric:tabular-nums}
+.command-dock .live-transfer>svg {width:16px; height:16px}
+.transfer-rate small {font-size:12px}
+.command-dock .folder-shortcut {font-size:13px; border-color:transparent; background:transparent; box-shadow:none; color:var(--secondary)}
+.command-dock .folder-shortcut:hover:not(:disabled) {background:var(--hover); color:var(--text)}
+.command-dock .pagination>span {font-variant-numeric:tabular-nums}
+.command-dock .batch-actions {animation:surface-in .16s ease-out}
+
+/* Forms: matched fields and pickers; focus has a clear, quiet ring. */
+.dialog-backdrop {background:#20283552; backdrop-filter:blur(4px); animation:surface-in .16s ease-out}
+.dialog {border-radius:16px; background:var(--glass-dialog); border:1px solid var(--glass-edge); box-shadow:var(--float-shadow); animation:window-in .2s var(--ease-out)}
+.dialog-header {padding:24px 24px 16px}
+.dialog-header h2 {font-size:20px; line-height:28px; font-weight:600; letter-spacing:0}
+.dialog-header .icon-button {width:32px; height:32px; border-radius:8px}
+.dialog-header .icon-button:hover:not(:disabled) {background:var(--hover); color:var(--text)}
+.dialog-body {padding:8px 24px 24px}
+.dialog-footer {padding:16px 24px; gap:8px; background:var(--glass-dialog); border-top-color:var(--border)}
+.dialog-footer .button {height:40px; min-width:80px; padding:0 16px}
+.field {margin-bottom:20px}
+.field-label {font-size:13px; line-height:20px; margin-bottom:8px; font-weight:500; color:var(--text)}
+.field-hint {font-size:12px; line-height:20px; color:var(--secondary); margin-top:8px}
+input:not([type=checkbox]),textarea,select {border:1px solid var(--strong-border); border-radius:8px; background:var(--control-bg); color:var(--text); padding:9px 12px; font-size:13px; line-height:20px; box-shadow:none; transition:border-color .16s,box-shadow .16s,background-color .16s; caret-color:var(--accent)}
+input:not([type=checkbox]),select {min-height:40px}
+input:not([type=checkbox]):hover:not(:disabled),textarea:hover:not(:disabled),select:hover:not(:disabled) {border-color:var(--muted)}
+input:not([type=checkbox]):focus,textarea:focus,select:focus {border-color:var(--accent); box-shadow:0 0 0 3px var(--accent-soft); outline:none}
+input:not([type=checkbox]):focus-visible,textarea:focus-visible,select:focus-visible {outline:2px solid var(--focus); outline-offset:2px}
+textarea {line-height:24px; min-height:104px}
+.input-actions {gap:8px; margin-top:4px; padding:0; min-height:32px}
+.input-actions .text-button {gap:8px; background:transparent; font-size:12px; padding:4px 8px}
+.input-actions .text-button>svg {width:16px; height:16px}
+.input-actions .text-button:hover:not(:disabled) {background:var(--hover); color:var(--text)}
+input:disabled,textarea:disabled,select:disabled {opacity:.5; cursor:default}
+.path-input>.button {height:40px; min-height:40px; width:40px; padding:0; border-radius:8px; flex-shrink:0}
+.disclosure {min-height:40px; padding:8px 0 0; gap:8px; width:100%; border-top:1px solid var(--border); color:var(--secondary); border-radius:0; font-size:13px}
+.disclosure:hover:not(:disabled) {color:var(--accent)}
+.disclosure>span {font-size:12px; color:var(--accent); margin-left:auto}
+.disclosure svg {transition:transform .16s var(--ease-out)}
+.advanced-fields {border:0; margin-top:16px; padding-top:0}
+.inline-error,.global-error {padding:12px 16px; border-radius:8px; font-size:13px}
+
+/* Settings: quiet groups, consistent 40px controls, no rounded row seams. */
+.workspace-shell .settings-nav {gap:4px}
+.settings-nav button {min-height:40px; border-radius:8px; padding:8px 12px; gap:8px; border:1px solid transparent; font-size:13px; font-weight:400}
+.settings-nav button>svg {width:16px; height:16px}
+.workspace-shell .settings-nav button.selected {color:var(--accent); background:var(--accent-soft); border-color:transparent; box-shadow:none; font-weight:500}
+.settings-nav button:hover:not(.selected) {background:var(--hover); color:var(--text)}
+.settings-heading h2 {font-size:18px; font-weight:500; line-height:28px}
+.settings-section {background:var(--glass-field); border:1px solid var(--border); border-radius:12px; overflow:hidden; margin-bottom:16px}
+.setting-row {min-height:72px; padding:16px 20px; gap:24px; border-radius:0}
+.setting-row>div:first-child>span {font-size:14px; font-weight:400; line-height:20px}
+.setting-row p {font-size:12px; line-height:20px; margin-top:4px; max-width:48ch}
+.setting-row select {font-size:13px; min-width:128px; max-width:244px}
+.setting-field {padding:20px}
+.settings-content .field {margin-bottom:16px}
+.settings-content .field:last-child {margin-bottom:0}
+.number-input {width:88px!important}
+.save-state {font-size:12px; color:var(--secondary); min-width:64px; justify-content:flex-end; font-variant-numeric:tabular-nums}
+.save-state.danger-text {color:var(--red)}
+.switch {width:40px; height:24px; min-width:40px; padding:3px; border:0; border-radius:12px; background:var(--strong-border); box-shadow:none; transition:background-color .16s,box-shadow .16s}
+.switch span {width:18px; height:18px; border-radius:50%; background:#fff; box-shadow:0 1px 2px #20273320; transition:transform .18s var(--ease-out)}
+.switch.on {background:var(--accent)}
+.switch.on span {transform:translateX(16px)}
+.switch:hover:not(:disabled) {box-shadow:0 0 0 3px var(--accent-soft)}
+select {cursor:pointer}
+@supports(appearance:base-select) {
+ select,select::picker(select) {appearance:base-select}
+ select {display:flex; align-items:center; justify-content:space-between; gap:12px}
+ select::picker-icon {content:""; width:6px; height:6px; border-right:1.5px solid currentColor; border-bottom:1.5px solid currentColor; color:var(--muted); rotate:none; transform:translateY(-2px) rotate(45deg); transition:transform .16s var(--ease-out)}
+ select:open::picker-icon {transform:translateY(2px) rotate(225deg); color:var(--accent)}
+ select::picker(select) {background:var(--glass-dialog); border:1px solid var(--border); border-radius:12px; padding:4px; box-shadow:0 8px 24px #20273318; margin-block:4px; color:var(--text)}
+ select option {padding:8px 12px; border-radius:8px; gap:12px; min-height:36px; font-size:13px}
+ select option:hover,select option:focus {background:var(--hover); color:var(--text); outline:none}
+ select option:checked {background:var(--accent-soft); color:var(--accent); font-weight:500}
+ select option::checkmark {color:var(--accent)}
+}
+.technical summary,.advanced-settings summary {transition:color .16s}
+.technical summary:hover,.advanced-settings summary:hover {color:var(--accent)}
+.technical pre {font-family:Consolas,'Cascadia Mono',monospace; font-size:12px; line-height:1.75}
+.about strong {font-weight:500; letter-spacing:0}
+.empty-content {display:flex; flex-direction:column; align-items:center; gap:16px}
+.empty-icon {width:56px; height:56px; display:grid; place-items:center; border-radius:16px; background:var(--hover); color:var(--secondary)}
+.empty-icon>svg {width:24px; height:24px; stroke-width:1.5}
+.empty-content h3 {font-size:16px; line-height:24px; font-weight:400; color:var(--text)}
+.toast {border-radius:10px; background:var(--text); color:var(--canvas); box-shadow:0 4px 16px #20273312; animation:details-in .16s ease-out}
+:root[data-theme=dark] input[type=checkbox]:checked:after {border-color:var(--canvas)}
+:root[data-theme=dark] input[type=checkbox]:indeterminate:after,:root[data-theme=dark] .switch.on span {background:var(--canvas)}
+@keyframes surface-in {from{opacity:.6}to{opacity:1}}
+@keyframes window-in {from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:none}}
+@keyframes details-in {from{opacity:.6;transform:translateY(-2px)}to{opacity:1;transform:none}}
+@media(max-width:1100px) {
+ .file-art>.file-sheet-symbol {top:11px; width:12px; height:12px}
+ .file-sheet-type {bottom:4px; font-size:8px}
+}
+@media(max-width:760px) {
+ .sidebar-rail nav button,.sidebar-rail .side-settings {padding:8px 0; border-radius:10px}
+ .list-toolbar .tabs {gap:12px}
+ .row-actions {grid-template-columns:72px 32px 32px; gap:4px}
+ .row-actions .row-control {padding:0}
+ .row-actions .row-action-label {display:none}
+ .row-actions .state-tag,.row-actions .failure-link {font-size:12px; padding-left:4px; padding-right:4px}
+ .setting-row {padding:16px; gap:16px}
+ .setting-row select {max-width:180px}
+ .dialog-header {padding:20px 20px 16px}
+ .dialog-body {padding:8px 20px 20px}
+ .dialog-footer {padding:16px 20px}
+}
+@media(prefers-reduced-motion:reduce) {
+ *,*:before,*:after {animation:none!important; transition:none!important; scroll-behavior:auto!important}
+ .button:active:not(:disabled),.icon-button:active:not(:disabled) {transform:none}
+}
+@media(prefers-reduced-transparency:reduce) {
+ .command-dock,.workspace-shell .task-panel,.workspace-shell .settings-layout,.dialog {background:var(--surface); backdrop-filter:none}
+ .dialog-backdrop {backdrop-filter:none}
+ body:before,body:after {display:none}
+}

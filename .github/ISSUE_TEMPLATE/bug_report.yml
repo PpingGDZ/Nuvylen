@@ -1,0 +1,50 @@
+name: 问题反馈 / Bug report
+description: 描述可以复现的问题 / Report a reproducible problem
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请勿提交 Cookie、密码、授权头、完整签名地址、数据库或未脱敏的截图。
+        Never include cookies, passwords, authorization headers, signed URLs, or personal databases.
+        安全问题请先阅读 SECURITY.md。 / Read SECURITY.md before reporting a security issue.
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本 / App version
+      placeholder: 0.1.2
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows 版本 / Windows version
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: 使用方式 / Edition
+      options:
+        - 安装版 / Installer
+        - 免安装版 / Portable
+        - 源码 / Source
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作步骤 / Steps to reproduce
+      description: 描述如何触发，不要包含私密下载链接。 / Omit private resource links.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期与实际结果 / Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 脱敏后的错误或截图 / Sanitized errors or screenshots
+      description: 可说明是否使用系统代理或 TUN，不要提供代理密码。 / Do not include proxy credentials.

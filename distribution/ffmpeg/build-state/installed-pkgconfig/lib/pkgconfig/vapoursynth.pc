@@ -1,0 +1,7 @@
+prefix=/opt/ffbuild
+includedir=${prefix}/include/vapoursynth
+
+Name: vapoursynth
+Description: A frameserver for the 21st century
+Version: 82
+Cflags: -I${includedir}

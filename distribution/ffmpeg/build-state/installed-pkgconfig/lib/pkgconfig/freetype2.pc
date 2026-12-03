@@ -1,0 +1,15 @@
+prefix=/opt/ffbuild
+exec_prefix=/opt/ffbuild
+libdir=/opt/ffbuild/lib
+includedir=/opt/ffbuild/include
+
+Name: FreeType 2
+URL: https://freetype.org
+Description: A free, high-quality, and portable font engine.
+Version: 26.7.20
+Requires: harfbuzz >= 2.0.0
+Requires.private: 
+Libs: -L/opt/ffbuild/lib -lfreetype 
+Libs.private: 
+Cflags: -I${includedir}/freetype2
+Libs.private: -lharfbuzz

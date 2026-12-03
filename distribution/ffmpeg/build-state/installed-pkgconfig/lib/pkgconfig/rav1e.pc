@@ -1,0 +1,11 @@
+prefix=/opt/ffbuild
+exec_prefix=${prefix}
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+Name: rav1e
+Description: The fastest and safest AV1 encoder
+Version: 0.8.0
+Libs: -L${libdir} -lrav1e -lkernel32 -lntdll -luserenv -lws2_32 -ldbghelp -lsynchronization
+Cflags: -I${includedir}/rav1e
+Libs.private: -lkernel32 -lntdll -luserenv -lws2_32 -ldbghelp -lsynchronization

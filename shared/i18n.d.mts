@@ -1,0 +1,14 @@
+export type Language='zh-Hans'|'zh-Hant'|'en'|'ja'|'ko'|'es'|'pt-BR'|'fr'|'de';
+export type LanguagePreference=Language|'system';
+export const languages:readonly {id:Language;name:string;electron:string}[];
+export const catalogs:Readonly<Record<Language,Record<string,string>>>;
+export function isLanguage(value:unknown):value is LanguagePreference;
+export function matchLanguage(value:string):Language|null;
+export function resolveLanguage(preference?:string,preferred?:readonly string[]):Language;
+export function setLocale(value:string):void;
+export function getLocale():Language;
+export function t(key:string,values?:readonly unknown[],locale?:string):string;
+export function message(value:unknown,locale?:string):string;
+export function localizeError(value:unknown,locale?:string):string;
+export function dateTime(value:string|number|Date,locale?:string):string;
+export function formatNumber(value:number,options?:Intl.NumberFormatOptions,locale?:string):string;

@@ -1,0 +1,13 @@
+prefix=/opt/ffbuild
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+incdir=${prefix}/include
+
+Name: libkvazaar
+Description: Open-source HEVC encoder
+Version: 2.3.2
+Libs: -L${libdir} -lkvazaar
+Libs.private: -lpthread  
+Cflags: -I${incdir}
+Cflags.private: -DKVZ_STATIC_LIB
+Libs.private: -lpthread

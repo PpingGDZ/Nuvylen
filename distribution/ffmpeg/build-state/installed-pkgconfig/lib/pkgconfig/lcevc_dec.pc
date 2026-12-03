@@ -1,0 +1,13 @@
+prefix=/opt/ffbuild
+libdir=/opt/ffbuild/lib
+includedir=${prefix}/include
+
+Name: lcevc_dec
+Description: LCEVC Decoder SDK
+URL: https://github.com/v-novaltd/LCEVCdec
+Version: 4.3.1
+Libs: -L"${libdir}" -lstdc++ -lm -llcevc_dec_api -llcevc_dec_api_utility -llcevc_dec_pipeline_cpu -llcevc_dec_pipeline -llcevc_dec_enhancement -llcevc_dec_pixel_processing -llcevc_dec_common
+Cflags: -I"${includedir}"
+Libs.private: -lstdc++
+
+vulkan_pipeline=no

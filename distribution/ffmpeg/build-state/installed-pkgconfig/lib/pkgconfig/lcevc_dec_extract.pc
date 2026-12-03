@@ -1,0 +1,10 @@
+prefix=/opt/ffbuild
+libdir=/opt/ffbuild/lib
+includedir=${prefix}/include
+
+Name: lcevc_dec_extract
+Description: LCEVC Decoder SDK Extract
+URL: https://github.com/v-novaltd/LCEVCdec
+Version: 1
+Libs: -L"${libdir}" -llcevc_dec_extract
+Cflags: -I"${includedir}"

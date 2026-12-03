@@ -1,0 +1,75 @@
+{
+  "version": "33915ef01aea4c37b1d09913556263d3ec5b14b00aafd24c22ee31594373ff77",
+  "files": [
+    {
+      "name": "N_m3u8DL-RE.exe",
+      "size": 38394699,
+      "sha256": "41dc4b1e4a02851bf67c80439d21ef6d6fc12f0e501aa8b80480b358abe31859",
+      "packedSize": 33022845,
+      "packedSha256": "58074e37f306e66d93f9c3395213bce84595042b3bd3c46128ec460b3f958a70"
+    },
+    {
+      "name": "avcodec-63.dll",
+      "size": 94045696,
+      "sha256": "19a66cde0201edf3590cd37b0080abb53aade774bff446d320f084e38dd8b22f",
+      "packedSize": 40174609,
+      "packedSha256": "1e83f0a857b758f1d897aa45a420357b62903eb58bbf9583eb25f6ad4a859f1f"
+    },
+    {
+      "name": "avdevice-63.dll",
+      "size": 4950528,
+      "sha256": "c5d973545013fcfb9b98c3996e013c2fb0f590042d55ba3851d83da710003041",
+      "packedSize": 1902332,
+      "packedSha256": "63b0fb3e654df28a0f04389daf68538de4563a59f224042c8de6823a25318883"
+    },
+    {
+      "name": "avfilter-12.dll",
+      "size": 32116224,
+      "sha256": "845b2aec011e26a97920cc42bd6f5e490f345896a3590c91c6f1024e03001bb0",
+      "packedSize": 13644041,
+      "packedSha256": "ba4665962d41c461bedb99b0f76a22888ad93a55efd9327058895ecb8ae34ac1"
+    },
+    {
+      "name": "avformat-63.dll",
+      "size": 19978752,
+      "sha256": "a800d467d85742e30f3a8b94cd90b960bf233e39dfebcf3a347924a03fdde1fd",
+      "packedSize": 9353830,
+      "packedSha256": "c49cecb93e01717ae31b5b8fa93e2f67364cd1c8dad41107c10248f6c3dbf306"
+    },
+    {
+      "name": "avutil-61.dll",
+      "size": 3028992,
+      "sha256": "99a5e20ef4f5079c082aedaaf9a42192afb8a83b3cd22eb60d653125577b3809",
+      "packedSize": 1196047,
+      "packedSha256": "595e4aaab99418b2afdcf139b8394b0a0943472828ed99a5d3ff568179a75ba6"
+    },
+    {
+      "name": "ffmpeg.exe",
+      "size": 553984,
+      "sha256": "13b9730a9a87ec17003dcaef572a42c753346f22ce6007300b5494c97769be93",
+      "packedSize": 274963,
+      "packedSha256": "b688c103885aba4cd88e377977d0eebca7e27d6d417ca7befd4d841c3211bfbd"
+    },
+    {
+      "name": "ffprobe.exe",
+      "size": 271872,
+      "sha256": "b2e3c47ce88cbf7d665be35483fb3d7d168af6ae646eb34bba14f1f000ad6cac",
+      "packedSize": 124098,
+      "packedSha256": "c141f3f62489d8ee852ad2ce71a243e7a847f68fbd6829db68c1f61343affe2a"
+    },
+    {
+      "name": "swresample-7.dll",
+      "size": 749568,
+      "sha256": "9a212a39850896ee0acdaa6033201253d5e14154b5ab32771ab1c58954317a5d",
+      "packedSize": 350574,
+      "packedSha256": "013dbb1e763f5a4b96d16bee2c7d75c3517de60d93fa1c79ac230f7ef144712e"
+    },
+    {
+      "name": "swscale-10.dll",
+      "size": 2346496,
+      "sha256": "297c8e602759f1e51ca109bca0dde7cb6fbda5126ac32da3024f924883bdaa47",
+      "packedSize": 823119,
+      "packedSha256": "a0d6a5d3abc29aff2e0d02f8f3c6459f937b13b75c97cbaa3eb5aa5be891694b"
+    }
+  ]
+}

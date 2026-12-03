@@ -1,0 +1,175 @@
+{
+  "collectedAt": "2026-12-02",
+  "status": "incomplete",
+  "notes": [
+    "FFmpeg core source revision verified against the binary version.",
+    "Release tag, successful scheduled run, media build job and upstream asset digest identify recipe commit 7f2a6b1050d302144de8366afa37a75e46f326aa.",
+    "The 2,257,452,332-byte source-cache artifact was downloaded with the application and matches the pinned upstream SHA256. It contains 129 source archives and 129 aliases, inventoried without executing upstream code.",
+    "All 129 cached archives were hashed and inspected without executing upstream code. 1084 license/notice candidates were collected; 58 recipe configure functions match enabled flags. These are evidence candidates, not a cleared linked-library inventory.",
+    "138 cached Git working trees have matching tracked files: 127 byte-identical and 11 with CRLF/LF-only differences. Generated files and all submodule correspondence are not cleared by this check.",
+    "Five upstream tag declarations were independently resolved to cached commits. Both SVN base locations/revisions match; Xvid tracked files match after declared keyword expansion, while 22 generated LAME Autotools files differ and remain recorded.",
+    "librsvg has 352 vendored registry crates matching its cached lockfile and per-file checksums. The original rav1e source cache lacks vendored registry source; 275 registry archives and matching unpacked files have now been recovered separately from its recorded build layer. Its final root lockfile is still absent.",
+    "libiconv's declared mirror/commit/working tree match; 12,594 embedded gnulib files match the declared mirror's fixed commit archive. AMF's 578 retained files match the fixed upstream Git tree after only the recipe-declared Thirdparty removal.",
+    "Another 39 initialized nested module trees match all 42,475 tracked blobs. Across existing and new roots, 39 parent gitlinks match and two differ; both replacements match the pinned libpsl/Vulkan-Loader recipe declarations. 28 parent gitlinks are not initialized in the cache; their selected build scope remains under review.",
+    "FreeType's fixed dlg submodule source (395ccad2c1e0daae535c4d20bb0a3f2424648e17) was collected separately: 837,072 bytes, 28 files and the complete Boost Software License 1.0 notice. The parent autogen.sh initializes this missing module during build. Collection does not attest to the original final build state.",
+    "Kvazaar's fixed greatest test submodule (60e25ce7658ced49f03b52ac14c553cf6ea33de4) was also collected: 12,001 bytes and 8 files. Its complete greatest.h retains the original copyright/permission notice. autogen.sh initializes it before autoreconf; the recipe does not run make check. This is build-support source collection, not proof that greatest is linked.",
+    "The selected dependency build's 281,121-byte Docker record was collected after GitHub sign-in. Its pinned SHA256, six embedded OCI blobs, generated Dockerfile, recipe identity, image manifest and selected source mounts are checked by verify-ffmpeg-build-state.py. It selects 89 stage declarations and 84 of the 129 cached source archives. This is dependency-build evidence, not a final linked-library inventory.",
+    "The exact image config, build-cache config, 99,108,059-byte rav1e layer and 91,415,488-byte installed-library layer were recovered by pinned OCI blob digest. Direct execution-to-layer provenance and the cache chain agree. All 275 registry archives match their retained index; 16,156 unpacked source files match the archives. 272 package checksums match the old lock; cc 1.11.2, find-msvc-tools 0.1.15 and shlex 2.0.1 replace/add to that inventory and also match independent static.crates.io downloads. This does not reconstruct the final lock or enabled link graph.",
+    "The selected image layer provides 134 pkg-config metadata files, 141 installed library file hashes and 16 installed notice candidates. Another 499 notice candidates were recovered from the rav1e registry archives; nine archives lack a standalone notice candidate. These inventories remain review evidence, not proof that every package was linked or a completed license clearance.",
+    "Transitive license choices, generated files, uninitialized/overridden module scope, final build dependency state and complete build-image inputs remain incomplete. The dependency record supplies the base/result image digests but reports resolvedDependencies completeness as false; it does not retain rav1e's final lockfile. The source preview includes separate review evidence; no source archive is added to the end-user installation.",
+    "All nine rav1e registry packages lacking standalone notices now have supplemental fixed-commit source correspondence: 2,894 published files match, including 2,809 WinAPI files, and 16 complete notices are retained. simd_helpers uses the immediate subsequent commit adding only LICENSE to unchanged source. Packaging-generated metadata/lockfiles are explicitly excluded; final linked scope and license choices remain incomplete."
+  ],
+  "upstreamBuild": {
+    "repository": "FFmpeg-Builds/FFmpeg-Builds",
+    "tag": "autobuild-2026-11-21-12-37",
+    "recipeCommit": "7f2a6b1050d302144de8366afa37a75e46f326aa",
+    "runId": 44902425207,
+    "buildJobId": 136844601630,
+    "buildJobName": "Build ffmpeg (win64, lgpl-shared 9.0)",
+    "assetName": "ffmpeg-n9.0.2-61-gd59078794d-win64-lgpl-shared-9.0.zip",
+    "assetSize": 77746690,
+    "dependencyBuildRecord": {
+      "artifactId": 14706857271,
+      "jobId": 136842541121,
+      "name": "FFmpeg-Builds~FFmpeg-Builds~DDAZVZ.dockerbuild",
+      "file": "build-state-44902425207/FFmpeg-Builds~FFmpeg-Builds~DDAZVZ.dockerbuild",
+      "size": 281121,
+      "sha256": "981f20d14342c8cbdaeeff6fb920e92a60ce2af2c5f3f5b727dd1606b32640c9",
+      "downloadPage": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/actions/runs/44902425207/artifacts/14706857271",
+      "state": "integrity-and-selected-source-mounts-verified-final-dependency-review-pending",
+      "collectedAt": "2026-12-02",
+      "supplementalBlobs": {
+        "imageConfig": {
+          "file": "build-state-44902425207/dependency-image-config.json",
+          "size": 17481,
+          "sha256": "b5b60a3f458b3208e0f150f51beac5cfd11bf800b79cea9f876423f69b2ab313"
+        },
+        "cacheConfig": {
+          "file": "build-state-44902425207/dependency-build-cache-config.json",
+          "size": 134348,
+          "sha256": "0354384db71161f199bc31e2995b2840ea677018ca07f70de6dddc1608b7ae34"
+        },
+        "rav1eLayer": {
+          "file": "build-state-44902425207/rav1e-cache-layer.tar.gz",
+          "size": 99108059,
+          "sha256": "fa3f9f83a9a490d02ff30b96d3f991448c10fcb0fa6bdae77f7de53028c63c9a"
+        },
+        "installedLibrariesLayer": {
+          "file": "build-state-44902425207/installed-libraries-layer.tar.gz",
+          "size": 91415488,
+          "sha256": "861cda89db025f5e37caaa2edcf73192b6d0e39e4de2779c277a2dd669cb8ec2"
+        }
+      }
+    },
+    "sourceCache": {
+      "artifactId": 14706970814,
+      "name": "download-cache",
+      "file": "ffmpeg-build-download-cache-44902425207.zip",
+      "size": 2257452332,
+      "sha256": "0b75665cb0afb3a8cb7e805f584c4f368dcd833b7a11b4e7ce798203ee04b51c",
+      "downloadPage": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/actions/runs/44902425207/artifacts/14706970814",
+      "state": "integrity-verified-source-inventory-collected-review-pending",
+      "collectedAt": "2026-12-02",
+      "archiveCount": 129,
+      "aliasCount": 129,
+      "licenseCandidateCount": 1084,
+      "directConfigureMatchCount": 58
+    }
+  },
+  "archives": [
+    {
+      "name": "FFmpeg",
+      "file": "ffmpeg-d59078794d80f5256d5def27e10bb5400a13195c.tar.gz",
+      "url": "https://codeload.github.com/FFmpeg/FFmpeg/tar.gz/d59078794d80f5256d5def27e10bb5400a13195c",
+      "size": 17338428,
+      "sha256": "a2b303c48a30a23c0d2b10058cb73845b16b2029856486a5f57210a620d4105a"
+    },
+    {
+      "name": "FFmpeg-Builds recipes (matched upstream release and workflow run)",
+      "file": "ffmpeg-builds-7f2a6b1050d302144de8366afa37a75e46f326aa.tar.gz",
+      "url": "https://codeload.github.com/BtbN/FFmpeg-Builds/tar.gz/7f2a6b1050d302144de8366afa37a75e46f326aa",
+      "size": 119499,
+      "sha256": "e9bb8c9b0e0b5927bca3dd7817a959daaee24eef486eb857b2b8cbae3959568f"
+    },
+    {
+      "name": "dlg (fixed FreeType build-time submodule)",
+      "file": "prepared-upstream/dlg-395ccad2c1e0daae535c4d20bb0a3f2424648e17.tar.gz",
+      "url": "https://codeload.github.com/nyorain/dlg/tar.gz/395ccad2c1e0daae535c4d20bb0a3f2424648e17",
+      "size": 837072,
+      "sha256": "263a4a3777d9839e34cd41db988310659e0c00eab37beb7aedd30511a460133b"
+    },
+    {
+      "name": "greatest (fixed Kvazaar test/build-support submodule)",
+      "file": "prepared-upstream/greatest-60e25ce7658ced49f03b52ac14c553cf6ea33de4.tar.gz",
+      "url": "https://codeload.github.com/ultravideo/greatest/tar.gz/60e25ce7658ced49f03b52ac14c553cf6ea33de4",
+      "size": 12001,
+      "sha256": "3914a24a613e2eefae0076d059d963ccfeea661ce9f249770ca61a78d4d326d7"
+    }
+  ],
+  "supplementalRustNoticeSources": {
+    "anes": {
+      "repository": "https://github.com/zrzka/anes-rs",
+      "commit": "378ac7461ecac29fde9e10df7b08359d1315a9ad",
+      "url": "https://codeload.github.com/zrzka/anes-rs/tar.gz/378ac7461ecac29fde9e10df7b08359d1315a9ad",
+      "file": "rust-notice-upstream/anes-378ac7461ecac29fde9e10df7b08359d1315a9ad.tar.gz",
+      "size": 30057,
+      "sha256": "c3a8e5a84822e2bf5c1f392b972dbe9c8cb3f2fed4d69e1942e585987671e721"
+    },
+    "profiling": {
+      "repository": "https://github.com/aclysma/profiling",
+      "commit": "0ba524064aae5b4972e6be3424a2acb316f93ba3",
+      "url": "https://codeload.github.com/aclysma/profiling/tar.gz/0ba524064aae5b4972e6be3424a2acb316f93ba3",
+      "file": "rust-notice-upstream/profiling-0ba524064aae5b4972e6be3424a2acb316f93ba3.tar.gz",
+      "size": 1874937,
+      "sha256": "fb7151e170ae9312b895cdfdc4fe67d9cff3a37e5bb7c8240337785434a0cb04"
+    },
+    "simd_helpers": {
+      "repository": "https://github.com/lu-zero/simd_helpers",
+      "commit": "ca1a2f84aa386d758e98f8a609d990263932fb85",
+      "url": "https://codeload.github.com/lu-zero/simd_helpers/tar.gz/ca1a2f84aa386d758e98f8a609d990263932fb85",
+      "file": "rust-notice-upstream/simd_helpers-ca1a2f84aa386d758e98f8a609d990263932fb85.tar.gz",
+      "size": 1186,
+      "sha256": "0399f3ea27352131b98f7e610563655e6a12297273853ab12612cd3be5795d47"
+    },
+    "valuable": {
+      "repository": "https://github.com/tokio-rs/valuable",
+      "commit": "9efc29b6e58cef28f6566a47aa7e142a55fead77",
+      "url": "https://codeload.github.com/tokio-rs/valuable/tar.gz/9efc29b6e58cef28f6566a47aa7e142a55fead77",
+      "file": "rust-notice-upstream/valuable-9efc29b6e58cef28f6566a47aa7e142a55fead77.tar.gz",
+      "size": 48869,
+      "sha256": "3414d7860b88c946b1ac6136bb2b9cc3055a16a2bd243d1caac2b23723e937e0"
+    },
+    "wit-bindgen": {
+      "repository": "https://github.com/bytecodealliance/wit-bindgen",
+      "commit": "f2393e6e98fa5f9236cac580db8a3fc9de6a4b70",
+      "url": "https://codeload.github.com/bytecodealliance/wit-bindgen/tar.gz/f2393e6e98fa5f9236cac580db8a3fc9de6a4b70",
+      "file": "rust-notice-upstream/wit-bindgen-f2393e6e98fa5f9236cac580db8a3fc9de6a4b70.tar.gz",
+      "size": 349323,
+      "sha256": "ee4f61950cfe2e96ca9715dfe4fc19c85a4fb7a63c1919400c4eace8107ffb9d"
+    },
+    "simd_helpers-license": {
+      "repository": "https://github.com/lu-zero/simd_helpers",
+      "commit": "82040194cd05affb060bf94d6f19f82a771d07fb",
+      "url": "https://codeload.github.com/lu-zero/simd_helpers/tar.gz/82040194cd05affb060bf94d6f19f82a771d07fb",
+      "file": "rust-notice-upstream/simd_helpers-license-82040194cd05affb060bf94d6f19f82a771d07fb.tar.gz",
+      "size": 1897,
+      "sha256": "568164a73aca466e3e6e6d20e83f665e6e1e010dc39435d11ffe67414bbaed42"
+    },
+    "difflib": {
+      "repository": "https://github.com/DimaKudosh/difflib",
+      "commit": "f035fb8e656f27119e23eca9d5b996df14f3885e",
+      "url": "https://codeload.github.com/DimaKudosh/difflib/tar.gz/f035fb8e656f27119e23eca9d5b996df14f3885e",
+      "file": "rust-notice-upstream/difflib-f035fb8e656f27119e23eca9d5b996df14f3885e.tar.gz",
+      "size": 8882,
+      "sha256": "44b22338d07873669a21f9738a085f2edbdda63892fd1c4bd9025d26af8ff6d3"
+    },
+    "winapi": {
+      "repository": "https://github.com/retep998/winapi-rs",
+      "commit": "9497609ef44cc9bcd16cd2411c0ee6ccaf5483aa",
+      "url": "https://codeload.github.com/retep998/winapi-rs/tar.gz/9497609ef44cc9bcd16cd2411c0ee6ccaf5483aa",
+      "file": "rust-notice-upstream/winapi-9497609ef44cc9bcd16cd2411c0ee6ccaf5483aa.tar.gz",
+      "size": 8126403,
+      "sha256": "a31a5a37536489a2f6136bdbc32a0c6d2d454150c528c081e40fec6c438ca70e"
+    }
+  }
+}

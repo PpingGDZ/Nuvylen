@@ -1,0 +1,15 @@
+prefix=/opt/ffbuild
+exec_prefix=${prefix}
+libdir=/opt/ffbuild/lib
+includedir=/opt/ffbuild/include
+
+Name: libssh
+Description: The SSH Library
+Version: 0.12.0
+Libs: -L${libdir} -lssh
+Cflags: -I${includedir}
+Requires.private: 
+Requires.private: libssl libcrypto zlib
+Cflags.private: -DLIBSSH_STATIC
+Libs.private: -liphlpapi -lws2_32
+Libs.private: -lpthread

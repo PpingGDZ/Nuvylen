@@ -1,0 +1,124 @@
+{
+  "name": "nuvylen",
+  "productName": "Nuvylen",
+  "version": "0.1.2",
+  "private": true,
+  "license": "MIT",
+  "description": "Nuvylen: a Windows video and file download manager for M3U8/HLS, DASH and HTTP/HTTPS.",
+  "author": "pingping",
+  "type": "module",
+  "main": "electron/main.mjs",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "start": "electron .",
+    "test": "node --test --test-isolation=none tests/*.test.mjs",
+    "test:ui": "node scripts/test-ui.mjs",
+    "test:i18n": "node --test --test-isolation=none tests/i18n.test.mjs && node scripts/test-i18n-ui.mjs && node scripts/test-i18n-desktop.mjs",
+    "i18n:installer": "node scripts/sync-installer-languages.mjs",
+    "dist": "npm run engines:setup && node scripts/package-component-assets.mjs && npm run build && electron-builder --win zip nsis --x64 --publish never && node scripts/package-folder.mjs",
+    "engines:setup": "node scripts/setup-engines.mjs",
+    "components:package": "npm run engines:setup && node scripts/package-component-assets.mjs",
+    "engines:build": "node scripts/build-native-engine.mjs",
+    "sources:collect": "node scripts/collect-third-party-sources.mjs",
+    "sources:verify": "node scripts/verify-ffmpeg-provenance.mjs",
+    "source:preview": "node scripts/prepare-source.mjs --preview",
+    "release:check": "node scripts/check-release.mjs",
+    "release:verify": "node scripts/verify-local-package.mjs"
+  },
+  "dependencies": {
+    "undici": "^8.13.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "electron": "45.4.1",
+    "electron-builder": "^26.0.0",
+    "playwright": "^1.65.1",
+    "resedit": "1.7.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.0.0",
+    "lucide-react": "^0.468.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "overrides": {
+    "minimatch": "^11.0.1"
+  },
+  "build": {
+    "appId": "app.nuvylen.downloader",
+    "productName": "Nuvylen",
+    "electronLanguages": [
+      "zh-CN",
+      "zh-TW",
+      "en-US",
+      "ja",
+      "ko",
+      "es",
+      "pt-BR",
+      "fr",
+      "de"
+    ],
+    "afterPack": "scripts/after-pack.cjs",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**",
+      "electron/**",
+      "shared/**",
+      "package.json",
+      "LICENSE",
+      "licenses/**",
+      "patches/re-nuvylen.patch",
+      "native/NuvylenNetworkPolicy.cs",
+      "native/build.json",
+      "!licenses/ffmpeg-distribution/{include,lib,presets}{,/**}",
+      "THIRD_PARTY_NOTICES.md"
+    ],
+    "win": {
+      "icon": "electron/app-icon.ico",
+      "target": [
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signAndEditExecutable": false
+    },
+    "artifactName": "Nuvylen-${version}-win-x64.${ext}",
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Nuvylen",
+      "include": "scripts/installer.nsh",
+      "installerLanguages": [
+        "en_US",
+        "zh_CN",
+        "zh_TW",
+        "ja_JP",
+        "ko_KR",
+        "es_ES",
+        "pt_BR",
+        "fr_FR",
+        "de_DE"
+      ],
+      "displayLanguageSelector": true,
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "Nuvylen-${version}-win-x64-setup.exe"
+    }
+  }
+}

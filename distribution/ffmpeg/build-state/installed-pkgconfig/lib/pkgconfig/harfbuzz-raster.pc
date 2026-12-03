@@ -1,0 +1,10 @@
+prefix=/opt/ffbuild
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: harfbuzz-raster
+Description: HarfBuzz CPU rasterizer
+Version: 15.1.0
+Requires: freetype2 >=  20.0.14, harfbuzz =  15.1.0
+Libs: -L${libdir} -lharfbuzz-raster -lm -lharfbuzz -lusp10 -lgdi32 -lrpcrt4 -luser32
+Cflags: -I${includedir}/harfbuzz

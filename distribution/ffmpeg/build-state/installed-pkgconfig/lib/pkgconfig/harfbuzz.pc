@@ -1,0 +1,11 @@
+prefix=/opt/ffbuild
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: harfbuzz
+Description: HarfBuzz text shaping library
+Version: 15.1.0
+Requires: freetype2 >=  20.0.14
+Libs: -L${libdir} -lharfbuzz -lm -lusp10 -lgdi32 -lrpcrt4 -luser32
+Cflags: -I${includedir}/harfbuzz
+Libs.private: -lpthread

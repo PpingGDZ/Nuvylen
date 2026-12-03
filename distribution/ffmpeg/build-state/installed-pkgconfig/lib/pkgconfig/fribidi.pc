@@ -1,0 +1,9 @@
+prefix=/opt/ffbuild
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: GNU FriBidi
+Description: Unicode Bidirectional Algorithm Library
+Version: 1.0.18
+Libs: -L${libdir} -lfribidi
+Cflags: -DFRIBIDI_LIB_STATIC -I${includedir}/fribidi -DFRIBIDI_LIB_STATIC

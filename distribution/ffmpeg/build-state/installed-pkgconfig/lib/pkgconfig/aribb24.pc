@@ -1,0 +1,18 @@
+prefix=/opt/ffbuild
+exec_prefix=${prefix}
+includedir=${prefix}/include
+datarootdir=${prefix}/share
+libdir=${exec_prefix}/lib
+datadir=${datarootdir}
+pkgincludedir=${prefix}/include/aribb24
+pkgdatadir=${datadir}/aribb24
+pkglibdir=${libdir}/aribb24
+pluginsdir=${pkglibdir}/plugins
+
+Name: ARIB B24 Library
+Description: ARIB B24 Captions decoder
+Version: 1.0.4
+Requires: libpng
+Cflags: -I${includedir}
+Libs.private: -lm
+Libs: -L${libdir} -laribb24

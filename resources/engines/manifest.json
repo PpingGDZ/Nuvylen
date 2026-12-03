@@ -1,0 +1,36 @@
+{
+  "installedAt": "2026-11-22T06:35:21.260Z",
+  "patchedEngine": {
+    "sourceArchive": "https://codeload.github.com/nilaoda/N_m3u8DL-RE/zip/refs/tags/v0.6.0-beta",
+    "sourceSha256": "6062445c423752231e4506965722efef898792d4de6317fa21ce5a2004ae1617",
+    "patch": "patches/re-nuvylen.patch",
+    "binarySha256": "41dc4b1e4a02851bf67c80439d21ef6d6fc12f0e501aa8b80480b358abe31859",
+    "policySource": "native/NuvylenNetworkPolicy.cs",
+    "buildRecipe": "native/build.json",
+    "sdkVersion": "10.0.401",
+    "runtimeVersion": "10.0.12",
+    "patchSha256": "1bdeccd15ed3ca21e9b3aefd68158a7f701e25b6beb848759dabf0a72af7a5ac",
+    "policySha256": "3a2175dd37ce1b159620eed84550db51d2107f86c64800d15f80720d6d190d05",
+    "buildInputs": {
+      "patches/re-nuvylen.patch": "1bdeccd15ed3ca21e9b3aefd68158a7f701e25b6beb848759dabf0a72af7a5ac",
+      "native/NuvylenNetworkPolicy.cs": "3a2175dd37ce1b159620eed84550db51d2107f86c64800d15f80720d6d190d05",
+      "native/build.json": "83a70f9aa6392ab9c84a56a1cc223879db1636f469659e4d97b00f9caa16a982",
+      "native/global.json": "4e7d5022b2a5a8d02bb951bb264a4c8613eabc332572a0af5f9743d23f23d84e",
+      "scripts/build-native-engine.mjs": "8cd53cbc8e3f7a8460caa5c2606a064c1d41e4e95e09aba3c8ed8be8b8f91855",
+      "native/locks/N_m3u8DL-RE/packages.lock.json": "c2626f0ea5a2cd42d944d7e1d9e890d1270d0934bee514eaefbfac38827dd9d5",
+      "native/locks/N_m3u8DL-RE.Parser/packages.lock.json": "9648f790ae58bbaefa3e6c1043fac5a3e83453623ea1c1f7584713cc2a29b6e3",
+      "native/locks/N_m3u8DL-RE.Common/packages.lock.json": "945d53bca9d93e7fbde870b37bfb0f4805032f5fdd10ea0f9764897c1eea00c1"
+    }
+  },
+  "assets": [
+    {
+      "name": "FFmpeg",
+      "file": "ffmpeg-20261121.zip",
+      "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-21-12-37/ffmpeg-n9.0.2-61-gd59078794d-win64-lgpl-shared-9.0.zip",
+      "sha256": "499fa5e468f9ea6a4d38647f81f9ca4a9ac33655f30faf54b7a800ca9f4d6e5f",
+      "license": "LGPL build (see bundled license)",
+      "source": "https://github.com/BtbN/FFmpeg-Builds"
+    }
+  ],
+  "reviewedAt": "2026-12-02"
+}

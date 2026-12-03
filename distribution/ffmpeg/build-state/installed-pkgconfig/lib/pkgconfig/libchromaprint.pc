@@ -1,0 +1,14 @@
+prefix=/opt/ffbuild
+exec_prefix=/opt/ffbuild/bin
+libdir=/opt/ffbuild/lib
+includedir=/opt/ffbuild/include
+
+Name: chromaprint
+Description: Audio fingerprint library
+URL: http://acoustid.org/chromaprint
+Version: 1.6.2
+Libs: -L${libdir} -lchromaprint
+Cflags: -I${includedir}
+
+Libs.private: -lstdc++
+Cflags.private: -DCHROMAPRINT_NODLL

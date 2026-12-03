@@ -1,0 +1,12 @@
+prefix=/opt/ffbuild
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include/libpng18
+
+Name: libpng
+Description: Loads and saves PNG files
+Version: 1.8.0.git
+Requires.private: zlib
+Libs: -L${libdir} -lpng18
+Libs.private: -lm -lz 
+Cflags: -I${includedir}

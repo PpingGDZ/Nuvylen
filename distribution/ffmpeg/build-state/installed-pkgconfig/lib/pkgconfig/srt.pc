@@ -1,0 +1,13 @@
+prefix=/opt/ffbuild
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: srt
+Description: SRT library set
+Version: 1.5.7
+Libs: -L${libdir} -lsrt   
+Libs.private:  -lwsock32 -lws2_32 /opt/ct-ng/x86_64-w64-mingw32/lib/libstdc++.a -lmingw32 -lgcc -lmingwex -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lkernel32
+Cflags: -I${includedir} -I${includedir}/srt
+Requires.private: openssl libcrypto
+Libs.private: -lstdc++

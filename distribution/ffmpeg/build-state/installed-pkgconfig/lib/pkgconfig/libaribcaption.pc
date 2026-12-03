@@ -1,0 +1,15 @@
+prefix=/opt/ffbuild
+exec_prefix=${prefix}
+libdir=/opt/ffbuild/lib
+includedir=/opt/ffbuild/include
+
+Name: libaribcaption
+Description: Portable ARIB STD-B24 Caption Decoder/Renderer
+URL: https://github.com/xqq/libaribcaption
+Version: 1.1.2
+Requires: freetype2
+Requires.private:
+Cflags: -I${includedir}
+Libs: -L${libdir} -laribcaption /opt/ct-ng/x86_64-w64-mingw32/lib/libstdc++.a -lfreetype -lole32 -ld2d1 -ldwrite -lwindowscodecs
+Libs.private:
+Libs.private: -lstdc++

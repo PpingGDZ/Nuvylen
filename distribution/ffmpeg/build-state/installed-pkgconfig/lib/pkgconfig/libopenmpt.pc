@@ -1,0 +1,14 @@
+
+prefix=/opt/ffbuild
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: libopenmpt
+Description: Tracker module player based on OpenMPT
+URL: https://lib.openmpt.org/
+Version: 0.9.0-pre.13+r25936
+Requires.private: zlib  ogg vorbis vorbisfile
+Libs: -L${libdir} -lopenmpt
+Libs.private: -ladvapi32 -lole32 -lrpcrt4 -lstdc++
+Cflags: -I${includedir}

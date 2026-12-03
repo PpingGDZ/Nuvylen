@@ -1,0 +1,10 @@
+prefix=/opt/ffbuild
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+Name: librist
+Description: Reliable Internet Stream Transport (RIST)
+Version: 0.2.20
+Libs: -L${libdir} -lrist -lws2_32 -liphlpapi -lbcrypt -pthread
+Cflags: -I${includedir} -pthread -DCJSON_HIDE_SYMBOLS
+Requires: mbedcrypto

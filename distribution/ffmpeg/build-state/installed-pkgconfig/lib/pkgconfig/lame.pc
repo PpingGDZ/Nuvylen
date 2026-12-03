@@ -1,0 +1,12 @@
+prefix=/opt/ffbuild
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: lame
+Description: high quality MPEG Audio Layer III (MP3) encoder library
+Version: 4.1beta1
+Requires.private: 
+Libs: -L${libdir} -lmp3lame
+Libs.private: 
+Cflags: -I${includedir}/lame

@@ -1,0 +1,14 @@
+prefix=/opt/ffbuild
+exec_prefix=${prefix}
+libdir=/opt/ffbuild/lib
+includedir=/opt/ffbuild/include
+
+Name: OpenAL
+Description: OpenAL is a cross-platform 3D audio API
+Requires: 
+Version: 1.25.2
+Libs: -L${libdir} -lOpenAL32 
+Libs.private: -Wl,--as-needed,--no-copy-dt-needed-entries -latomic -lavrt -lwinmm -lm
+Cflags: -I${includedir} -I${includedir}/AL -DAL_LIBTYPE_STATIC
+Libs.private: -lstdc++
+Libs.private: -lole32 -luuid

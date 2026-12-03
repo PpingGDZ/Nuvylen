@@ -1,0 +1,14 @@
+prefix=/opt/ffbuild
+exec_prefix=${prefix}
+libdir=${prefix}/lib
+includedir=${prefix}/include
+
+Name: libzmq
+Description: 0MQ c++ library
+Version: 4.3.6
+Libs: -L${libdir} -lzmq
+Libs.private: -lstdc++  -lws2_32 -liphlpapi
+Requires.private: 
+Cflags: -I${includedir} 
+Cflags.private: -DZMQ_NO_EXPORT -DZMQ_STATIC
+Libs.private: -lws2_32 -liphlpapi

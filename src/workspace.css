@@ -1,0 +1,133 @@
+/* Geometry only. Visual treatments live in finish.css. */
+.workspace-shell {--sidebar-space:224px; --workspace-gutter:32px; display:block; min-height:100vh}
+.app-sidebar {position:fixed; inset:24px auto 24px 24px; width:184px; z-index:30; display:flex; flex-direction:column; gap:24px}
+.app-sidebar .brand {padding:4px 8px; min-height:40px}
+.sidebar-rail {display:flex; flex-direction:column; flex:1; min-height:200px; padding:16px 4px; background:transparent}
+.sidebar-rail nav {display:flex; flex-direction:column; gap:4px}
+.sidebar-rail nav button,.sidebar-rail .side-settings {display:flex; align-items:center; position:relative; width:100%; border:1px solid transparent; background:transparent; text-align:left; white-space:nowrap}
+.sidebar-rail nav button:hover:not(.selected),.sidebar-rail .side-settings:hover:not(.selected) {background:var(--rail-hover); color:var(--text)}
+.sidebar-rail nav button.selected,.sidebar-rail .side-settings.selected {background:var(--rail-selected); border-color:var(--glass-edge); color:var(--text)}
+.sidebar-rail nav button.selected>svg,.sidebar-rail .side-settings.selected>svg {color:var(--accent)}
+.sidebar-rail .side-settings {margin-top:auto}
+.workspace-shell .workspace {width:calc(100% - var(--sidebar-space)); max-width:none; margin:0 0 0 var(--sidebar-space); padding:32px var(--workspace-gutter) 24px; min-height:100vh}
+.workspace-shell .workspace.list-page {display:flex; flex-direction:column; gap:16px; height:100vh; min-height:0; overflow:hidden}
+.workspace-shell .page-header {height:44px; margin-bottom:24px}
+.workspace-shell .list-page>.page-header {margin-bottom:0; flex-shrink:0}
+.workspace-shell .task-panel {min-height:384px}
+.workspace-shell .list-page>.task-panel {display:flex; flex:1 1 auto; flex-direction:column; min-height:0; overflow:hidden}
+.list-toolbar {padding:0 24px; height:64px}
+.search {width:208px}
+.selection-bar {min-height:48px; padding:8px 24px; gap:16px}
+.selection-bar>.text-button:last-child:not(:nth-child(2)) {margin-left:auto}
+.workspace-shell .list-page .list-toolbar,.workspace-shell .list-page .selection-bar {flex:0 0 auto}
+.workspace-shell .list-page .task-list {flex:1 1 auto; min-height:0; overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin; scrollbar-color:var(--strong-border) transparent}
+.workspace-shell .list-page>.task-panel>.empty-state {flex:1 1 auto; min-height:0}
+.task-item {border-top:1px solid var(--border)}
+.task-item:first-child {border-top:0}
+.workspace-shell .task-row {display:grid; grid-template-columns:20px 40px minmax(0,1fr) max-content; gap:16px; padding:20px 24px; min-height:104px; border:0; align-items:center; background:transparent}
+.task-row>.file-art {width:40px; height:44px}
+.task-content {min-width:0}
+.task-heading {display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:24px}
+.task-heading .filename {display:inline-flex; align-items:center; min-width:0}
+.filename>svg {color:var(--muted); transition:transform .16s var(--ease-out)}
+.is-expanded .filename>svg {transform:rotate(180deg)}
+.filename:hover>svg {color:var(--accent)}
+.task-state {flex-shrink:0}
+.state-tag {display:inline-flex; align-items:center; gap:6px}
+.state-tag:before {content:""; width:4px; height:4px; border-radius:50%; background:var(--muted)}
+.state-tag.downloading:before {background:var(--accent)}
+.progress-numbers>div {display:flex; gap:16px; align-items:center}
+.progress-numbers>div>span {min-width:28px; text-align:right}
+.progress-numbers strong {min-width:88px; text-align:right; color:var(--text)}
+.task-content>.file-size {display:block}
+.row-actions {align-self:center}
+.task-expansion {margin:0 24px 24px 116px; padding:16px 0 0; border-top:1px solid var(--border)}
+.inline-task-details>.dialog-body {padding:0}
+.inline-task-details .full-filename {margin-bottom:16px}
+.inline-task-details .status {display:none}
+.inline-task-details .detail-list {grid-template-columns:72px minmax(0,1fr); margin:0 0 16px; font-size:12px; gap:8px 12px}
+.inline-task-details .detail-shortcuts {margin:12px 0; gap:8px}
+.inline-task-details .button {min-height:32px; padding:6px 12px; font-size:12px}
+.inline-task-details .drawer-footer {padding:16px 0 0; margin-top:16px; gap:8px; justify-content:flex-end}
+.inline-task-details .repair-actions {gap:8px}
+.inline-task-details .technical {margin-top:16px}
+.inline-task-details .technical pre {max-height:180px}
+.inline-task-details .error-summary {padding-top:0}
+.inline-task-details .repair-form {max-width:620px}
+.detail-loading {display:flex; align-items:center; gap:8px; font-size:12px; color:var(--secondary); padding:4px 0 16px}
+.command-dock {position:relative; z-index:1; inset:auto; transform:none; width:auto; max-width:none; min-height:64px; display:flex; flex:0 0 auto; align-items:center; gap:16px; margin:0; padding:12px 16px; border:1px solid var(--glass-edge)}
+.live-transfer {display:flex; align-items:center; gap:8px; flex:1; font-variant-numeric:tabular-nums; white-space:nowrap}
+.live-transfer>svg {color:var(--accent)}
+.live-transfer .transfer-count {font-size:12px; color:var(--secondary); padding-left:12px; border-left:1px solid var(--border); margin-left:4px}
+.transfer-rates {display:flex; align-items:center; gap:12px}
+.transfer-rate {display:inline-flex; align-items:baseline; gap:4px}
+.transfer-rate small {color:var(--secondary)}
+.command-dock .folder-shortcut {min-height:36px; padding:8px}
+.command-dock .pagination {border:0; padding:0 0 0 12px; border-left:1px solid var(--border); gap:4px; flex-shrink:0}
+.pagination>span {margin:0 8px; font-size:12px; min-width:36px; text-align:center}
+.pagination .icon-button {width:32px; height:32px}
+.command-dock .batch-actions {margin-left:0; flex:1; gap:8px}
+.command-dock .batch-actions .button {min-height:32px; padding:6px 12px; font-size:12px}
+.command-dock .selected-count {display:flex; align-items:center; gap:8px; white-space:nowrap; font-size:13px}
+.command-dock .batch-actions>.text-button {margin-left:auto}
+.workspace-shell .settings-layout {display:block; max-width:none; min-height:520px; padding:0 24px 24px}
+.workspace-shell .settings-nav {position:static; display:flex; flex-direction:row; overflow:auto; padding:16px 0; border-bottom:1px solid var(--border); margin-bottom:24px; scrollbar-width:thin}
+.settings-nav button {flex-shrink:0; white-space:nowrap}
+.workspace-shell .settings-content {max-width:800px; margin:0 auto}
+.settings-heading {height:40px; margin-bottom:16px}
+.toast {bottom:104px}
+
+@media(min-width:1600px) {
+ .workspace-shell {--sidebar-space:248px; --workspace-gutter:40px}
+ .app-sidebar {width:200px}
+ .workspace-shell .workspace {padding-top:40px}
+}
+@media(max-width:1100px) {
+ .workspace-shell {--sidebar-space:192px; --workspace-gutter:24px}
+ .app-sidebar {width:160px; left:16px}
+ .app-sidebar .brand {padding-left:4px; gap:8px}
+ .app-sidebar .brand strong {font-size:18px}
+ .sidebar-rail {padding:16px 8px}
+ .workspace-shell .task-row {grid-template-columns:20px 36px minmax(0,1fr) max-content; gap:12px; padding:20px}
+ .task-expansion {margin-left:100px; margin-right:20px}
+ .task-row>.file-art {width:36px; height:40px}
+ .search {width:168px}
+ .workspace-shell .settings-nav {gap:0}
+ .settings-nav button {padding:8px}
+ .live-transfer>span {display:none}
+ .progress-numbers {gap:8px}
+ .progress-numbers>div {gap:8px}
+}
+@media(max-width:760px) {
+ .workspace-shell {--sidebar-space:96px; --workspace-gutter:16px}
+ .app-sidebar {left:16px; top:24px; bottom:24px; width:64px; gap:24px}
+ .app-sidebar .brand {justify-content:center; padding:0}
+ .app-sidebar .brand strong {display:none}
+ .sidebar-rail {padding:12px 4px}
+ .sidebar-rail nav button,.sidebar-rail .side-settings {justify-content:center; gap:0}
+ .sidebar-rail button span {display:none}
+ .workspace-shell .workspace {padding-top:24px; padding-bottom:20px}
+ .list-toolbar {padding:0 16px; gap:12px}
+ .search {width:136px}
+ .selection-bar {padding:8px 16px; gap:8px}
+ .workspace-shell .task-row {grid-template-columns:20px minmax(0,1fr) max-content; gap:12px; padding:20px 16px}
+ .task-row>.file-art {display:none}
+ .task-heading {gap:8px}
+ .progress-numbers {flex-wrap:wrap; gap:4px}
+ .progress-numbers>div {gap:8px; margin-left:auto}
+ .progress-numbers strong {min-width:72px}
+ .task-expansion {margin-left:48px; margin-right:16px}
+ .command-dock {padding:12px; gap:8px}
+ .live-transfer {gap:8px}
+ .command-dock .folder-shortcut span {display:none}
+ .command-dock .folder-shortcut {width:32px; padding:4px}
+ .command-dock .pagination {padding-left:8px}
+ .command-dock .pagination>span {margin:0 4px}
+ .command-dock .batch-actions {gap:4px; flex-wrap:wrap}
+ .command-dock .batch-actions .button {padding:4px 8px}
+ .command-dock .batch-actions>.text-button {margin-left:0; font-size:12px}
+ .command-dock .selected-count {font-size:12px}
+ .workspace-shell .settings-layout {padding:0 16px 20px}
+ .settings-nav button svg {display:block}
+ .toast {bottom:112px}
+}

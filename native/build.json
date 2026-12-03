@@ -1,0 +1,9 @@
+{
+  "runtimeVersion": "10.0.12",
+  "runtimeIdentifier": "win-x64",
+  "patch": "patches/re-nuvylen.patch",
+  "policySource": "native/NuvylenNetworkPolicy.cs",
+  "publishMode": "self-contained-single-file",
+  "publishAot": false,
+  "notes": "Keep SDK, runtime, dependency locks, upstream archive and local source checksums pinned. Validate a clean rebuild before adopting its binary."
+}
