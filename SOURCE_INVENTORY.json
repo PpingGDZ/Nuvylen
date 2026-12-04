@@ -34,18 +34,18 @@
     },
     {
       "file": "README.en.md",
-      "bytes": 11608,
-      "sha256": "52a7fd6129cc95d4993c4c18255676b56de998f143693d2056fb3a8c7b7ace49"
+      "bytes": 11791,
+      "sha256": "8a4f6fc656bd194e19891da1fe3fbc4f3c07997cd3669e28601c3cd63400967d"
     },
     {
       "file": "README.md",
-      "bytes": 10719,
-      "sha256": "273e63c276ea72aab77c9c80815932ff11aa180aa943cfa0d8d572b97a4f2e16"
+      "bytes": 10940,
+      "sha256": "6ad3f133bf0069a4c3d8b4632583cb33b9414cf2d9fbedcfb08effa01cf6db62"
     },
     {
       "file": "SECURITY.md",
-      "bytes": 3199,
-      "sha256": "83901b5fffdf8e19c3e75dc8e0eb3fcd1bc14a60c792ea49e3b2c33b70a4c068"
+      "bytes": 3247,
+      "sha256": "6958fdb337811c770ec319340e4a5cca767204bbc62c42913f449851f0aee7b9"
     },
     {
       "file": "THIRD_PARTY_NOTICES.md",
@@ -11449,8 +11449,8 @@
     },
     {
       "file": "本地发布验收.md",
-      "bytes": 6399,
-      "sha256": "4f67f7dd514d45a73d8f403395394c4d62fef6f3171717c4886d21e75cf89681"
+      "bytes": 6619,
+      "sha256": "b6eaf9b271ac00d16318cfce9bbea3a107ed1681fee8ee0316fd244426795f8c"
     }
   ]
 }

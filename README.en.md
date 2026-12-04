@@ -11,11 +11,11 @@
   <p><a href="#downloads--versions">Choose an edition</a> · <a href="#supported-downloads">Features</a> · <a href="#choose-your-language">Languages</a> · <a href="#questions">Questions</a> · <a href="#contribute">Contribute</a></p>
 </div>
 
-**Release status: the source is open. The 0.1.2 installer and portable edition are undergoing final acceptance and are not officially released yet.**
-Developers can browse the code now. Regular users should wait for files under
-**Releases &amp; downloads**; development caches and component source archives are not required.
-The complete packages include runtime components. Remaining checks cover clean-Windows
-installation and upgrade behavior, public downloads, and live update checks.
+**Nuvylen 0.1.2 is now available. Application source is MIT licensed.**
+[Download installer EXE](https://github.com/PpingGDZ/Nuvylen/releases/download/v0.1.2/Nuvylen-0.1.2-win-x64-setup.exe)
+· [Download portable ZIP](https://github.com/PpingGDZ/Nuvylen/releases/download/v0.1.2/Nuvylen-0.1.2-win-x64.zip)
+· [Release notes &amp; SHA256](https://github.com/PpingGDZ/Nuvylen/releases/tag/v0.1.2).
+Both editions include runtime components. Regular users do not need separate component packages or developer sources.
 
 ![Nuvylen video and file downloader: download workspace](docs/assets/downloads.en.png)
 
@@ -24,13 +24,13 @@ installation and upgrade behavior, public downloads, and live update checks.
 ## Downloads &amp; versions
 
 **Choose the installer for everyday use, or the portable edition to run without installation.**
-Once published, open [GitHub Releases](https://github.com/PpingGDZ/Nuvylen/releases),
+Open [GitHub Releases](https://github.com/PpingGDZ/Nuvylen/releases),
 find the stable version marked **Latest**, and expand **Assets** to choose a file.
 
 | Edition | Choose this file | How to use it |
 | --- | --- | --- |
-| **Installer** | Filename ending in `-setup.exe` | Choose a location, optionally create desktop and Start menu shortcuts, uninstall through Windows |
-| **Portable** | Filename ending in `-win-x64.zip` | Extract to a writable folder and run `Nuvylen.exe` |
+| **Installer** | [Download EXE](https://github.com/PpingGDZ/Nuvylen/releases/download/v0.1.2/Nuvylen-0.1.2-win-x64-setup.exe), about 198 MB | Choose a location, optionally create desktop and Start menu shortcuts, uninstall through Windows |
+| **Portable** | [Download ZIP](https://github.com/PpingGDZ/Nuvylen/releases/download/v0.1.2/Nuvylen-0.1.2-win-x64.zip), about 243 MB | Extract to a writable folder and run `Nuvylen.exe` |
 | **Source** | Repository code, or Source code in a release | For developers: follow the [development guide](CONTRIBUTING.md) to run or build |
 
 **Platform: Windows x64.** Native macOS, Linux and Windows ARM packages are not provided.

@@ -11,9 +11,11 @@
   <p><a href="#下载与版本">选择版本</a> · <a href="#支持哪些下载">功能一览</a> · <a href="#选择熟悉的语言">界面语言</a> · <a href="#常见问题">常见问题</a> · <a href="#参与开发">参与开发</a></p>
 </div>
 
-**当前状态：源码已开源，0.1.2 安装版和免安装版正在进行最后验收，尚未正式发布。**
-开发者可直接查看源码；普通用户请等待上方「版本与下载」出现正式文件，无需下载开发缓存或组件源码。
-完整安装包已包含运行组件，正式发布前仍需完成新电脑的覆盖安装、卸载等验收，以及公开下载和更新检查。
+**Nuvylen 0.1.2 已正式发布，源码采用 MIT 许可证。**
+[下载安装版 EXE](https://github.com/PpingGDZ/Nuvylen/releases/download/v0.1.2/Nuvylen-0.1.2-win-x64-setup.exe)
+· [下载免安装版 ZIP](https://github.com/PpingGDZ/Nuvylen/releases/download/v0.1.2/Nuvylen-0.1.2-win-x64.zip)
+· [版本说明与 SHA256](https://github.com/PpingGDZ/Nuvylen/releases/tag/v0.1.2)。
+两个版本均内置运行组件，普通用户无需另外下载组件包或开发源码。
 
 ![Nuvylen 视频下载器与文件下载器：下载工作区](docs/assets/downloads.zh-Hans.png)
 
@@ -22,13 +24,13 @@
 ## 下载与版本
 
 **普通用户选择安装版；不想安装则选择免安装版。**
-正式发布后，进入 [GitHub Releases](https://github.com/PpingGDZ/Nuvylen/releases)，
+进入 [GitHub Releases](https://github.com/PpingGDZ/Nuvylen/releases)，
 找到标记为 **Latest** 的正式版本，展开 **Assets** 下载对应文件。
 
 | 你需要的版本 | 在发布页选择 | 如何使用 |
 | --- | --- | --- |
-| **安装版** | 文件名以 `-setup.exe` 结尾 | 选择安装位置，可创建桌面和开始菜单快捷方式，通过 Windows 卸载 |
-| **免安装版** | 文件名以 `-win-x64.zip` 结尾 | 解压到可写文件夹，运行 `Nuvylen.exe` |
+| **安装版** | [下载 EXE](https://github.com/PpingGDZ/Nuvylen/releases/download/v0.1.2/Nuvylen-0.1.2-win-x64-setup.exe)，约 198 MB | 选择安装位置，可创建桌面和开始菜单快捷方式，通过 Windows 卸载 |
+| **免安装版** | [下载 ZIP](https://github.com/PpingGDZ/Nuvylen/releases/download/v0.1.2/Nuvylen-0.1.2-win-x64.zip)，约 243 MB | 解压到可写文件夹，运行 `Nuvylen.exe` |
 | **源码** | 仓库代码，或发布页的 Source code | 面向开发者，按[开发说明](CONTRIBUTING.md)运行或构建 |
 
 **系统：Windows x64。** 暂无 macOS、Linux 或 Windows ARM 原生安装包。
