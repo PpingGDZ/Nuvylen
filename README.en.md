@@ -11,9 +11,11 @@
   <p><a href="#downloads--versions">Choose an edition</a> · <a href="#supported-downloads">Features</a> · <a href="#choose-your-language">Languages</a> · <a href="#questions">Questions</a> · <a href="#contribute">Contribute</a></p>
 </div>
 
-**Release status: 0.1.2 is in preparation. No official installer or portable downloads are available yet.**
-Files will appear under **Releases &amp; downloads** after distribution review,
-offline first use and clean-Windows acceptance are complete.
+**Release status: the source is open. The 0.1.2 installer and portable edition are undergoing final acceptance and are not officially released yet.**
+Developers can browse the code now. Regular users should wait for files under
+**Releases &amp; downloads**; development caches and component source archives are not required.
+The complete packages include runtime components. Remaining checks cover clean-Windows
+installation and upgrade behavior, public downloads, and live update checks.
 
 ![Nuvylen video and file downloader: download workspace](docs/assets/downloads.en.png)
 
