@@ -29,4 +29,4 @@ for(const item of manifest.archives){
   await fs.writeFile(file,data);
   console.log(`Verified source: ${item.name}`);
 }
-if(manifest.status!=='complete')console.log('Source collection remains incomplete; see licenses/SOURCE_REQUIREMENTS.md. Do not treat these files as a complete corresponding-source bundle.');
+console.log('This command collects core/recipe archives only. For the complete local source delivery and verification, see distribution/ffmpeg/README.md; this command does not approve release.');

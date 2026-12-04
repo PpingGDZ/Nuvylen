@@ -13,7 +13,7 @@
 
 **Release status: 0.1.2 is in preparation. No official installer or portable downloads are available yet.**
 Files will appear under **Releases &amp; downloads** after distribution review,
-online component setup and clean-Windows acceptance are complete.
+offline first use and clean-Windows acceptance are complete.
 
 ![Nuvylen video and file downloader: download workspace](docs/assets/downloads.en.png)
 
@@ -34,10 +34,12 @@ find the stable version marked **Latest**, and expand **Assets** to choose a fil
 **Platform: Windows x64.** Native macOS, Linux and Windows ARM packages are not provided.
 `Source code` is not a runnable app. Regular users do not need the development cache.
 
-The app and download components are distributed separately. On first launch,
-read and accept the usage declaration, then prepare the required components.
-The app becomes available after integrity checks pass. Install components online
-or import a matching local component package. Packages currently have no commercial
+The default installer and portable edition include the required runtime components.
+The installer automatically extracts them into your chosen installation folder.
+Read and accept the first-run declaration, then start using the app. No separate
+component download, extraction or folder selection is needed. Integrity checks remain enabled.
+Only optional lightweight builds or repair of damaged components may require network access.
+Component archives are repair materials; regular users do not need to download them. Packages currently have no commercial
 code signature; Windows may show an unknown-publisher warning. Compare files
 with the release's SHA256 checksums.
 
@@ -81,7 +83,7 @@ resource, or encrypted stream. It does not bypass DRM.
 
 ## Get started
 
-1. Read the first-run declaration and prepare the required components.
+1. Read and accept the first-run declaration. The default complete edition opens the download workspace directly.
 2. Choose **New download**, paste a complete HTTP / HTTPS resource link, and optionally enter a filename.
 3. Start the download. Pause or resume from the task list; open the result from completed files.
 
@@ -151,7 +153,7 @@ identity validation succeeds.
 <details>
 <summary id="how-do-updates-preserve-my-history"><strong>How do updates preserve my history?</strong></summary>
 
-After you accept the terms and finish component setup, Nuvylen checks for stable
+After you accept the terms and the app passes its integrity checks, Nuvylen checks for stable
 app releases in the background at most once a day. Disable this in
 **Settings → About → Check for updates automatically**, or check manually.
 A dismissible notice offers release notes, a reminder in 24 hours, or skipping

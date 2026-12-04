@@ -1,0 +1,2190 @@
+{
+  "schemaVersion": 1,
+  "passed": true,
+  "releaseCleared": false,
+  "scope": "original-image-chain-and-final-link-arguments-not-linked-object-map",
+  "runId": 44902425207,
+  "recipeCommit": "7f2a6b1050d302144de8366afa37a75e46f326aa",
+  "sourceCacheSha256": "0b75665cb0afb3a8cb7e805f584c4f368dcd833b7a11b4e7ce798203ee04b51c",
+  "logInputs": {
+    "finalHead": {
+      "jobId": 136844601630,
+      "bytes": 262144,
+      "sha256": "d21684f4627ee4bf08220cd7c0f0161946a960accbce31a069ea9f9a3dfb583e",
+      "upstreamPage": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/actions/runs/44902425207/job/136844601630",
+      "localFile": ".runtime/third-party-sources/build-state-44902425207/job-136844601630-head.log",
+      "scope": "bounded-job-log-fragment"
+    },
+    "finalTail": {
+      "jobId": 136844601630,
+      "bytes": 524288,
+      "sha256": "c11ef9fb9290b0b6aa84f3ac9eb994209680a1ae26efd32e2068f30528a64f36",
+      "upstreamPage": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/actions/runs/44902425207/job/136844601630",
+      "localFile": ".runtime/third-party-sources/build-state-44902425207/job-136844601630-tail512.log",
+      "scope": "bounded-job-log-fragment"
+    },
+    "imageMerge": {
+      "jobId": 136843596671,
+      "bytes": 158554,
+      "sha256": "833dbfea40af4356496e7ba5661909542e375e51f5ad3ab73b7c8b10abfe2e99",
+      "upstreamPage": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/actions/runs/44902425207/job/136843596671",
+      "localFile": ".runtime/third-party-sources/build-state-44902425207/job-136843596671-tail512.log",
+      "scope": "full-job-log"
+    },
+    "dependencyTail": {
+      "jobId": 136842541121,
+      "bytes": 262144,
+      "sha256": "07d820eafcd8975f5dd7b6a75f528fa7ab1ec63283e4d21f68f9b93d39ad779f",
+      "upstreamPage": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/actions/runs/44902425207/job/136842541121",
+      "localFile": ".runtime/third-party-sources/build-state-44902425207/job-136842541121-tail.log",
+      "scope": "bounded-job-log-fragment"
+    }
+  },
+  "installedMetadataReportSha256": "7bfba71a80ab5df440d7323f70bc88abcf9c715068bfa489ee802bdf06d43bc1",
+  "imageChain": {
+    "dependencyManifestDigest": "sha256:525e8fcf0928fe41392098aa362c441e867b27c76787ae055e4742564c8a9cfb",
+    "mergedIndexDigest": "sha256:dfa435d7b5ecfa053b0e1c98ac2ab404e09b7517c5f74b17e88d4aab7102dcdd",
+    "finalJobPulledIndexDigest": "sha256:dfa435d7b5ecfa053b0e1c98ac2ab404e09b7517c5f74b17e88d4aab7102dcdd",
+    "basis": "original dependency export, merge copying/pushing and final pull log entries"
+  },
+  "configureLicense": "LGPL version 3 or later",
+  "links": [
+    {
+      "output": "ffmpeg_g.exe",
+      "compilerDriver": "x86_64-w64-mingw32-g++",
+      "shared": false,
+      "commandSha256": "396d661bf292306b516ed447eeb3734fb80e29dcaf0fbe2a71d9ad89896f5e77",
+      "libraries": [
+        ":OpenCL.a",
+        "OpenAL32",
+        "SvtAv1Enc",
+        "advapi32",
+        "aom",
+        "aribb24",
+        "aribcaption",
+        "ass",
+        "atomic",
+        "avcodec",
+        "avdevice",
+        "avfilter",
+        "avformat",
+        "avrt",
+        "avutil",
+        "bcrypt",
+        "bluray",
+        "brotlicommon",
+        "brotlidec",
+        "brotlienc",
+        "cairo",
+        "cairo-gobject",
+        "cfgmgr32",
+        "chromaprint",
+        "crypt32",
+        "crypto",
+        "d2d1",
+        "dav1d",
+        "dbghelp",
+        "dnsapi",
+        "dwrite",
+        "ffi",
+        "fontconfig",
+        "freetype",
+        "fribidi",
+        "gcc",
+        "gdi32",
+        "gio-2.0",
+        "glib-2.0",
+        "gme",
+        "gmodule-2.0",
+        "gmp",
+        "gobject-2.0",
+        "gomp",
+        "harfbuzz",
+        "hwy",
+        "iconv",
+        "intl",
+        "iphlpapi",
+        "jxl",
+        "jxl_cms",
+        "jxl_threads",
+        "kernel32",
+        "kvazaar",
+        "lcevc_dec_api",
+        "lcevc_dec_api_utility",
+        "lcevc_dec_common",
+        "lcevc_dec_enhancement",
+        "lcevc_dec_pipeline",
+        "lcevc_dec_pipeline_cpu",
+        "lcevc_dec_pixel_processing",
+        "lcms2",
+        "lcms2_fast_float",
+        "lcms2_threaded",
+        "lilv-0",
+        "lzma",
+        "m",
+        "mfuuid",
+        "mingw32",
+        "mingwex",
+        "mp3lame",
+        "msimg32",
+        "ncrypt",
+        "ntdll",
+        "oapv",
+        "ogg",
+        "ole32",
+        "oleaut32",
+        "opencore-amrnb",
+        "opencore-amrwb",
+        "openh264",
+        "openjp2",
+        "openmpt",
+        "opus",
+        "pango-1.0",
+        "pangocairo-1.0",
+        "pangoft2-1.0",
+        "pangowin32-1.0",
+        "pcre2-8",
+        "pixman-1",
+        "placebo",
+        "png18",
+        "psapi",
+        "pthread",
+        "rav1e",
+        "rist",
+        "rpcrt4",
+        "rsvg-2",
+        "runtimeobject",
+        "secur32",
+        "serd-0",
+        "shaderc_combined",
+        "sharpyuv",
+        "shcore",
+        "shell32",
+        "shlwapi",
+        "snappy",
+        "sord-0",
+        "soxr",
+        "spirv-cross-c",
+        "spirv-cross-core",
+        "spirv-cross-glsl",
+        "spirv-cross-hlsl",
+        "spirv-cross-msl",
+        "spirv-cross-reflect",
+        "spirv-cross-util",
+        "sratom-0",
+        "srt",
+        "ssh",
+        "ssl",
+        "strmiids",
+        "swresample",
+        "swscale",
+        "synchronization",
+        "tfpsacrypto",
+        "theoradec",
+        "theoraenc",
+        "twolame",
+        "uavs3d",
+        "udfread",
+        "unibreak",
+        "user32",
+        "userenv",
+        "usp10",
+        "uuid",
+        "va",
+        "va_win32",
+        "version",
+        "vfw32",
+        "vmaf",
+        "vorbis",
+        "vorbisenc",
+        "vorbisfile",
+        "vpl",
+        "vpx",
+        "vulkan-1",
+        "vvenc",
+        "webp",
+        "webpmux",
+        "windowscodecs",
+        "winmm",
+        "ws2_32",
+        "wsock32",
+        "xml2",
+        "z",
+        "zimg",
+        "zix-0",
+        "zmq"
+      ],
+      "explicitToolchainArchives": [
+        "libstdc++.a"
+      ],
+      "staticLibgccRequested": true,
+      "staticLibstdcxxRequested": true
+    },
+    {
+      "output": "ffprobe_g.exe",
+      "compilerDriver": "x86_64-w64-mingw32-g++",
+      "shared": false,
+      "commandSha256": "3ed950805c5ee8e66d7eb679b9f61e0f15a5495c5f4ed2a3b5dee8d85a749ac8",
+      "libraries": [
+        ":OpenCL.a",
+        "OpenAL32",
+        "SvtAv1Enc",
+        "advapi32",
+        "aom",
+        "aribb24",
+        "aribcaption",
+        "ass",
+        "atomic",
+        "avcodec",
+        "avdevice",
+        "avfilter",
+        "avformat",
+        "avrt",
+        "avutil",
+        "bcrypt",
+        "bluray",
+        "brotlicommon",
+        "brotlidec",
+        "brotlienc",
+        "cairo",
+        "cairo-gobject",
+        "cfgmgr32",
+        "chromaprint",
+        "crypt32",
+        "crypto",
+        "d2d1",
+        "dav1d",
+        "dbghelp",
+        "dnsapi",
+        "dwrite",
+        "ffi",
+        "fontconfig",
+        "freetype",
+        "fribidi",
+        "gcc",
+        "gdi32",
+        "gio-2.0",
+        "glib-2.0",
+        "gme",
+        "gmodule-2.0",
+        "gmp",
+        "gobject-2.0",
+        "gomp",
+        "harfbuzz",
+        "hwy",
+        "iconv",
+        "intl",
+        "iphlpapi",
+        "jxl",
+        "jxl_cms",
+        "jxl_threads",
+        "kernel32",
+        "kvazaar",
+        "lcevc_dec_api",
+        "lcevc_dec_api_utility",
+        "lcevc_dec_common",
+        "lcevc_dec_enhancement",
+        "lcevc_dec_pipeline",
+        "lcevc_dec_pipeline_cpu",
+        "lcevc_dec_pixel_processing",
+        "lcms2",
+        "lcms2_fast_float",
+        "lcms2_threaded",
+        "lilv-0",
+        "lzma",
+        "m",
+        "mfuuid",
+        "mingw32",
+        "mingwex",
+        "mp3lame",
+        "msimg32",
+        "ncrypt",
+        "ntdll",
+        "oapv",
+        "ogg",
+        "ole32",
+        "oleaut32",
+        "opencore-amrnb",
+        "opencore-amrwb",
+        "openh264",
+        "openjp2",
+        "openmpt",
+        "opus",
+        "pango-1.0",
+        "pangocairo-1.0",
+        "pangoft2-1.0",
+        "pangowin32-1.0",
+        "pcre2-8",
+        "pixman-1",
+        "placebo",
+        "png18",
+        "psapi",
+        "pthread",
+        "rav1e",
+        "rist",
+        "rpcrt4",
+        "rsvg-2",
+        "runtimeobject",
+        "secur32",
+        "serd-0",
+        "shaderc_combined",
+        "sharpyuv",
+        "shcore",
+        "shell32",
+        "shlwapi",
+        "snappy",
+        "sord-0",
+        "soxr",
+        "spirv-cross-c",
+        "spirv-cross-core",
+        "spirv-cross-glsl",
+        "spirv-cross-hlsl",
+        "spirv-cross-msl",
+        "spirv-cross-reflect",
+        "spirv-cross-util",
+        "sratom-0",
+        "srt",
+        "ssh",
+        "ssl",
+        "strmiids",
+        "swresample",
+        "swscale",
+        "synchronization",
+        "tfpsacrypto",
+        "theoradec",
+        "theoraenc",
+        "twolame",
+        "uavs3d",
+        "udfread",
+        "unibreak",
+        "user32",
+        "userenv",
+        "usp10",
+        "uuid",
+        "va",
+        "va_win32",
+        "version",
+        "vfw32",
+        "vmaf",
+        "vorbis",
+        "vorbisenc",
+        "vorbisfile",
+        "vpl",
+        "vpx",
+        "vulkan-1",
+        "vvenc",
+        "webp",
+        "webpmux",
+        "windowscodecs",
+        "winmm",
+        "ws2_32",
+        "wsock32",
+        "xml2",
+        "z",
+        "zimg",
+        "zix-0",
+        "zmq"
+      ],
+      "explicitToolchainArchives": [
+        "libstdc++.a"
+      ],
+      "staticLibgccRequested": true,
+      "staticLibstdcxxRequested": true
+    },
+    {
+      "output": "libavcodec/avcodec-63.dll",
+      "compilerDriver": "x86_64-w64-mingw32-g++",
+      "shared": true,
+      "commandSha256": "d9f8d80ffe1daff4e1d00cf89e32550fa7033ed3665f5a363b11b6d76c333523",
+      "libraries": [
+        ":OpenCL.a",
+        "SvtAv1Enc",
+        "advapi32",
+        "aom",
+        "aribb24",
+        "aribcaption",
+        "atomic",
+        "avutil",
+        "bcrypt",
+        "brotlicommon",
+        "brotlidec",
+        "brotlienc",
+        "cairo",
+        "cairo-gobject",
+        "cfgmgr32",
+        "d2d1",
+        "dav1d",
+        "dbghelp",
+        "dnsapi",
+        "dwrite",
+        "ffi",
+        "fontconfig",
+        "freetype",
+        "fribidi",
+        "gcc",
+        "gdi32",
+        "gio-2.0",
+        "glib-2.0",
+        "gmodule-2.0",
+        "gobject-2.0",
+        "gomp",
+        "harfbuzz",
+        "hwy",
+        "iconv",
+        "intl",
+        "iphlpapi",
+        "jxl",
+        "jxl_cms",
+        "jxl_threads",
+        "kernel32",
+        "kvazaar",
+        "lcevc_dec_api",
+        "lcevc_dec_api_utility",
+        "lcevc_dec_common",
+        "lcevc_dec_enhancement",
+        "lcevc_dec_pipeline",
+        "lcevc_dec_pipeline_cpu",
+        "lcevc_dec_pixel_processing",
+        "lcms2",
+        "lcms2_fast_float",
+        "lcms2_threaded",
+        "lzma",
+        "m",
+        "mfuuid",
+        "mingw32",
+        "mingwex",
+        "mp3lame",
+        "msimg32",
+        "ntdll",
+        "oapv",
+        "ogg",
+        "ole32",
+        "opencore-amrnb",
+        "opencore-amrwb",
+        "openh264",
+        "openjp2",
+        "opus",
+        "pango-1.0",
+        "pangocairo-1.0",
+        "pangoft2-1.0",
+        "pangowin32-1.0",
+        "pcre2-8",
+        "pixman-1",
+        "png18",
+        "pthread",
+        "rav1e",
+        "rpcrt4",
+        "rsvg-2",
+        "runtimeobject",
+        "sharpyuv",
+        "shcore",
+        "shell32",
+        "shlwapi",
+        "snappy",
+        "soxr",
+        "strmiids",
+        "swresample",
+        "synchronization",
+        "theoradec",
+        "theoraenc",
+        "twolame",
+        "uavs3d",
+        "user32",
+        "userenv",
+        "usp10",
+        "uuid",
+        "va",
+        "va_win32",
+        "vmaf",
+        "vorbis",
+        "vorbisenc",
+        "vpl",
+        "vpx",
+        "vvenc",
+        "webp",
+        "webpmux",
+        "windowscodecs",
+        "winmm",
+        "ws2_32",
+        "xml2",
+        "z"
+      ],
+      "explicitToolchainArchives": [
+        "libstdc++.a"
+      ],
+      "staticLibgccRequested": true,
+      "staticLibstdcxxRequested": true
+    },
+    {
+      "output": "libavdevice/avdevice-63.dll",
+      "compilerDriver": "x86_64-w64-mingw32-g++",
+      "shared": true,
+      "commandSha256": "fa9fd2891c5491591097a94aaaa0a67808407b35e5f0b3a30eac5b946cf2de42",
+      "libraries": [
+        ":OpenCL.a",
+        "OpenAL32",
+        "SvtAv1Enc",
+        "advapi32",
+        "aom",
+        "aribb24",
+        "aribcaption",
+        "ass",
+        "atomic",
+        "avcodec",
+        "avfilter",
+        "avformat",
+        "avrt",
+        "avutil",
+        "bcrypt",
+        "bluray",
+        "brotlicommon",
+        "brotlidec",
+        "brotlienc",
+        "cairo",
+        "cairo-gobject",
+        "cfgmgr32",
+        "chromaprint",
+        "crypt32",
+        "crypto",
+        "d2d1",
+        "dav1d",
+        "dbghelp",
+        "dnsapi",
+        "dwrite",
+        "ffi",
+        "fontconfig",
+        "freetype",
+        "fribidi",
+        "gcc",
+        "gdi32",
+        "gio-2.0",
+        "glib-2.0",
+        "gme",
+        "gmodule-2.0",
+        "gmp",
+        "gobject-2.0",
+        "gomp",
+        "harfbuzz",
+        "hwy",
+        "iconv",
+        "intl",
+        "iphlpapi",
+        "jxl",
+        "jxl_cms",
+        "jxl_threads",
+        "kernel32",
+        "kvazaar",
+        "lcevc_dec_api",
+        "lcevc_dec_api_utility",
+        "lcevc_dec_common",
+        "lcevc_dec_enhancement",
+        "lcevc_dec_pipeline",
+        "lcevc_dec_pipeline_cpu",
+        "lcevc_dec_pixel_processing",
+        "lcms2",
+        "lcms2_fast_float",
+        "lcms2_threaded",
+        "lilv-0",
+        "lzma",
+        "m",
+        "mfuuid",
+        "mingw32",
+        "mingwex",
+        "mp3lame",
+        "msimg32",
+        "ncrypt",
+        "ntdll",
+        "oapv",
+        "ogg",
+        "ole32",
+        "oleaut32",
+        "opencore-amrnb",
+        "opencore-amrwb",
+        "openh264",
+        "openjp2",
+        "openmpt",
+        "opus",
+        "pango-1.0",
+        "pangocairo-1.0",
+        "pangoft2-1.0",
+        "pangowin32-1.0",
+        "pcre2-8",
+        "pixman-1",
+        "placebo",
+        "png18",
+        "psapi",
+        "pthread",
+        "rav1e",
+        "rist",
+        "rpcrt4",
+        "rsvg-2",
+        "runtimeobject",
+        "secur32",
+        "serd-0",
+        "shaderc_combined",
+        "sharpyuv",
+        "shcore",
+        "shell32",
+        "shlwapi",
+        "snappy",
+        "sord-0",
+        "soxr",
+        "spirv-cross-c",
+        "spirv-cross-core",
+        "spirv-cross-glsl",
+        "spirv-cross-hlsl",
+        "spirv-cross-msl",
+        "spirv-cross-reflect",
+        "spirv-cross-util",
+        "sratom-0",
+        "srt",
+        "ssh",
+        "ssl",
+        "strmiids",
+        "swresample",
+        "swscale",
+        "synchronization",
+        "tfpsacrypto",
+        "theoradec",
+        "theoraenc",
+        "twolame",
+        "uavs3d",
+        "udfread",
+        "unibreak",
+        "user32",
+        "userenv",
+        "usp10",
+        "uuid",
+        "va",
+        "va_win32",
+        "version",
+        "vfw32",
+        "vmaf",
+        "vorbis",
+        "vorbisenc",
+        "vorbisfile",
+        "vpl",
+        "vpx",
+        "vulkan-1",
+        "vvenc",
+        "webp",
+        "webpmux",
+        "windowscodecs",
+        "winmm",
+        "ws2_32",
+        "wsock32",
+        "xml2",
+        "z",
+        "zimg",
+        "zix-0",
+        "zmq"
+      ],
+      "explicitToolchainArchives": [
+        "libstdc++.a"
+      ],
+      "staticLibgccRequested": true,
+      "staticLibstdcxxRequested": true
+    },
+    {
+      "output": "libavfilter/avfilter-12.dll",
+      "compilerDriver": "x86_64-w64-mingw32-g++",
+      "shared": true,
+      "commandSha256": "30bca688650566be00c3fdd93a21ac5412f2b73e8f25f47432d410fe1bc29458",
+      "libraries": [
+        ":OpenCL.a",
+        "SvtAv1Enc",
+        "advapi32",
+        "aom",
+        "aribb24",
+        "aribcaption",
+        "ass",
+        "atomic",
+        "avcodec",
+        "avformat",
+        "avutil",
+        "bcrypt",
+        "bluray",
+        "brotlicommon",
+        "brotlidec",
+        "brotlienc",
+        "cairo",
+        "cairo-gobject",
+        "cfgmgr32",
+        "chromaprint",
+        "crypt32",
+        "crypto",
+        "d2d1",
+        "dav1d",
+        "dbghelp",
+        "dnsapi",
+        "dwrite",
+        "ffi",
+        "fontconfig",
+        "freetype",
+        "fribidi",
+        "gcc",
+        "gdi32",
+        "gio-2.0",
+        "glib-2.0",
+        "gme",
+        "gmodule-2.0",
+        "gmp",
+        "gobject-2.0",
+        "gomp",
+        "harfbuzz",
+        "hwy",
+        "iconv",
+        "intl",
+        "iphlpapi",
+        "jxl",
+        "jxl_cms",
+        "jxl_threads",
+        "kernel32",
+        "kvazaar",
+        "lcevc_dec_api",
+        "lcevc_dec_api_utility",
+        "lcevc_dec_common",
+        "lcevc_dec_enhancement",
+        "lcevc_dec_pipeline",
+        "lcevc_dec_pipeline_cpu",
+        "lcevc_dec_pixel_processing",
+        "lcms2",
+        "lcms2_fast_float",
+        "lcms2_threaded",
+        "lilv-0",
+        "lzma",
+        "m",
+        "mfuuid",
+        "mingw32",
+        "mingwex",
+        "mp3lame",
+        "msimg32",
+        "ncrypt",
+        "ntdll",
+        "oapv",
+        "ogg",
+        "ole32",
+        "opencore-amrnb",
+        "opencore-amrwb",
+        "openh264",
+        "openjp2",
+        "openmpt",
+        "opus",
+        "pango-1.0",
+        "pangocairo-1.0",
+        "pangoft2-1.0",
+        "pangowin32-1.0",
+        "pcre2-8",
+        "pixman-1",
+        "placebo",
+        "png18",
+        "pthread",
+        "rav1e",
+        "rist",
+        "rpcrt4",
+        "rsvg-2",
+        "runtimeobject",
+        "secur32",
+        "serd-0",
+        "shaderc_combined",
+        "sharpyuv",
+        "shcore",
+        "shell32",
+        "shlwapi",
+        "snappy",
+        "sord-0",
+        "soxr",
+        "spirv-cross-c",
+        "spirv-cross-core",
+        "spirv-cross-glsl",
+        "spirv-cross-hlsl",
+        "spirv-cross-msl",
+        "spirv-cross-reflect",
+        "spirv-cross-util",
+        "sratom-0",
+        "srt",
+        "ssh",
+        "ssl",
+        "strmiids",
+        "swresample",
+        "swscale",
+        "synchronization",
+        "tfpsacrypto",
+        "theoradec",
+        "theoraenc",
+        "twolame",
+        "uavs3d",
+        "udfread",
+        "unibreak",
+        "user32",
+        "userenv",
+        "usp10",
+        "uuid",
+        "va",
+        "va_win32",
+        "version",
+        "vmaf",
+        "vorbis",
+        "vorbisenc",
+        "vorbisfile",
+        "vpl",
+        "vpx",
+        "vulkan-1",
+        "vvenc",
+        "webp",
+        "webpmux",
+        "windowscodecs",
+        "winmm",
+        "ws2_32",
+        "wsock32",
+        "xml2",
+        "z",
+        "zimg",
+        "zix-0",
+        "zmq"
+      ],
+      "explicitToolchainArchives": [
+        "libstdc++.a"
+      ],
+      "staticLibgccRequested": true,
+      "staticLibstdcxxRequested": true
+    },
+    {
+      "output": "libavformat/avformat-63.dll",
+      "compilerDriver": "x86_64-w64-mingw32-g++",
+      "shared": true,
+      "commandSha256": "59be738b33ba6dec74700097ee2fdfbad8cd06c05611eea0fad10262763f0190",
+      "libraries": [
+        ":OpenCL.a",
+        "SvtAv1Enc",
+        "advapi32",
+        "aom",
+        "aribb24",
+        "aribcaption",
+        "atomic",
+        "avcodec",
+        "avutil",
+        "bcrypt",
+        "bluray",
+        "brotlicommon",
+        "brotlidec",
+        "brotlienc",
+        "cairo",
+        "cairo-gobject",
+        "cfgmgr32",
+        "chromaprint",
+        "crypt32",
+        "crypto",
+        "d2d1",
+        "dav1d",
+        "dbghelp",
+        "dnsapi",
+        "dwrite",
+        "ffi",
+        "fontconfig",
+        "freetype",
+        "fribidi",
+        "gcc",
+        "gdi32",
+        "gio-2.0",
+        "glib-2.0",
+        "gme",
+        "gmodule-2.0",
+        "gmp",
+        "gobject-2.0",
+        "gomp",
+        "harfbuzz",
+        "hwy",
+        "iconv",
+        "intl",
+        "iphlpapi",
+        "jxl",
+        "jxl_cms",
+        "jxl_threads",
+        "kernel32",
+        "kvazaar",
+        "lcevc_dec_api",
+        "lcevc_dec_api_utility",
+        "lcevc_dec_common",
+        "lcevc_dec_enhancement",
+        "lcevc_dec_pipeline",
+        "lcevc_dec_pipeline_cpu",
+        "lcevc_dec_pixel_processing",
+        "lcms2",
+        "lcms2_fast_float",
+        "lcms2_threaded",
+        "lzma",
+        "m",
+        "mfuuid",
+        "mingw32",
+        "mingwex",
+        "mp3lame",
+        "msimg32",
+        "ncrypt",
+        "ntdll",
+        "oapv",
+        "ogg",
+        "ole32",
+        "opencore-amrnb",
+        "opencore-amrwb",
+        "openh264",
+        "openjp2",
+        "openmpt",
+        "opus",
+        "pango-1.0",
+        "pangocairo-1.0",
+        "pangoft2-1.0",
+        "pangowin32-1.0",
+        "pcre2-8",
+        "pixman-1",
+        "png18",
+        "pthread",
+        "rav1e",
+        "rist",
+        "rpcrt4",
+        "rsvg-2",
+        "runtimeobject",
+        "secur32",
+        "sharpyuv",
+        "shcore",
+        "shell32",
+        "shlwapi",
+        "snappy",
+        "soxr",
+        "srt",
+        "ssh",
+        "ssl",
+        "strmiids",
+        "swresample",
+        "synchronization",
+        "tfpsacrypto",
+        "theoradec",
+        "theoraenc",
+        "twolame",
+        "uavs3d",
+        "udfread",
+        "user32",
+        "userenv",
+        "usp10",
+        "uuid",
+        "va",
+        "va_win32",
+        "vmaf",
+        "vorbis",
+        "vorbisenc",
+        "vorbisfile",
+        "vpl",
+        "vpx",
+        "vvenc",
+        "webp",
+        "webpmux",
+        "windowscodecs",
+        "winmm",
+        "ws2_32",
+        "wsock32",
+        "xml2",
+        "z",
+        "zmq"
+      ],
+      "explicitToolchainArchives": [
+        "libstdc++.a"
+      ],
+      "staticLibgccRequested": true,
+      "staticLibstdcxxRequested": true
+    },
+    {
+      "output": "libavutil/avutil-61.dll",
+      "compilerDriver": "x86_64-w64-mingw32-g++",
+      "shared": true,
+      "commandSha256": "98be535a90c33d057a61da28f9f66106dc93d25e1a1bd7a013922fcbf333136a",
+      "libraries": [
+        ":OpenCL.a",
+        "atomic",
+        "bcrypt",
+        "cfgmgr32",
+        "gdi32",
+        "gomp",
+        "m",
+        "ole32",
+        "shlwapi",
+        "user32",
+        "uuid",
+        "va",
+        "va_win32",
+        "vpl",
+        "z"
+      ],
+      "explicitToolchainArchives": [],
+      "staticLibgccRequested": true,
+      "staticLibstdcxxRequested": true
+    },
+    {
+      "output": "libswresample/swresample-7.dll",
+      "compilerDriver": "x86_64-w64-mingw32-g++",
+      "shared": true,
+      "commandSha256": "217a78c5008b4be23e1d4fd6082fa33bc9aedc0064a380ee4cb955202ccb2484",
+      "libraries": [
+        ":OpenCL.a",
+        "atomic",
+        "avutil",
+        "bcrypt",
+        "cfgmgr32",
+        "gdi32",
+        "gomp",
+        "m",
+        "ole32",
+        "shlwapi",
+        "soxr",
+        "user32",
+        "uuid",
+        "va",
+        "va_win32",
+        "vpl",
+        "z"
+      ],
+      "explicitToolchainArchives": [],
+      "staticLibgccRequested": true,
+      "staticLibstdcxxRequested": true
+    },
+    {
+      "output": "libswscale/swscale-10.dll",
+      "compilerDriver": "x86_64-w64-mingw32-g++",
+      "shared": true,
+      "commandSha256": "e5ed2be6bc05ad6ed8e68676e226babc87892afb6aef5ae2d9782d3a691771f9",
+      "libraries": [
+        ":OpenCL.a",
+        "atomic",
+        "avutil",
+        "bcrypt",
+        "cfgmgr32",
+        "gdi32",
+        "gomp",
+        "m",
+        "ole32",
+        "shlwapi",
+        "user32",
+        "uuid",
+        "va",
+        "va_win32",
+        "vpl",
+        "z"
+      ],
+      "explicitToolchainArchives": [],
+      "staticLibgccRequested": true,
+      "staticLibstdcxxRequested": true
+    }
+  ],
+  "requestedLibraryCount": 158,
+  "requestedLibraries": [
+    {
+      "library": ":OpenCL.a",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/OpenCL.pc"
+      ]
+    },
+    {
+      "library": "OpenAL32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/openal.pc"
+      ]
+    },
+    {
+      "library": "SvtAv1Enc",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/SvtAv1Enc.pc"
+      ]
+    },
+    {
+      "library": "advapi32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/haisrt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libjxl.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libjxl_threads.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libopenmpt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libvvenc.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sdl2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/srt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vulkan.pc"
+      ]
+    },
+    {
+      "library": "aom",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/aom.pc"
+      ]
+    },
+    {
+      "library": "aribb24",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/aribb24.pc"
+      ]
+    },
+    {
+      "library": "aribcaption",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libaribcaption.pc"
+      ]
+    },
+    {
+      "library": "ass",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libass.pc"
+      ]
+    },
+    {
+      "library": "atomic",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/glib-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/openal.pc"
+      ]
+    },
+    {
+      "library": "avcodec",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "avdevice",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "avfilter",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "avformat",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "avrt",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/openal.pc"
+      ]
+    },
+    {
+      "library": "avutil",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "bcrypt",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/librist.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libxml-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/mbedcrypto.pc"
+      ]
+    },
+    {
+      "library": "bluray",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libbluray.pc"
+      ]
+    },
+    {
+      "library": "brotlicommon",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libbrotlicommon.pc"
+      ]
+    },
+    {
+      "library": "brotlidec",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libbrotlidec.pc"
+      ]
+    },
+    {
+      "library": "brotlienc",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libbrotlienc.pc"
+      ]
+    },
+    {
+      "library": "cairo",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo.pc"
+      ]
+    },
+    {
+      "library": "cairo-gobject",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-gobject.pc"
+      ]
+    },
+    {
+      "library": "cfgmgr32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/OpenCL.pc"
+      ]
+    },
+    {
+      "library": "chromaprint",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libchromaprint.pc"
+      ]
+    },
+    {
+      "library": "crypt32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libcrypto.pc"
+      ]
+    },
+    {
+      "library": "crypto",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libcrypto.pc"
+      ]
+    },
+    {
+      "library": "d2d1",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-dwrite-font.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-gobject.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-script-interpreter.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libaribcaption.pc"
+      ]
+    },
+    {
+      "library": "dav1d",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/dav1d.pc"
+      ]
+    },
+    {
+      "library": "dbghelp",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/librsvg-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/rav1e.pc"
+      ]
+    },
+    {
+      "library": "dnsapi",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/gio-2.0.pc"
+      ]
+    },
+    {
+      "library": "dwrite",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-dwrite-font.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-gobject.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-script-interpreter.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libaribcaption.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/pangowin32.pc"
+      ]
+    },
+    {
+      "library": "ffi",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libffi.pc"
+      ]
+    },
+    {
+      "library": "fontconfig",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/fontconfig.pc"
+      ]
+    },
+    {
+      "library": "freetype",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/freetype2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libaribcaption.pc"
+      ]
+    },
+    {
+      "library": "fribidi",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/fribidi.pc"
+      ]
+    },
+    {
+      "library": "gcc",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/haisrt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libgme.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libvvenc.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/srt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vulkan.pc"
+      ]
+    },
+    {
+      "library": "gdi32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-gobject.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-script-interpreter.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-win32-font.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-win32.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-gpu.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-raster.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-vector.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libass.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libbluray.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libcrypto.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/mbedcrypto.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/pangocairo.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/pangowin32.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sdl2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vpl.pc"
+      ]
+    },
+    {
+      "library": "gio-2.0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/gio-2.0.pc"
+      ]
+    },
+    {
+      "library": "glib-2.0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/glib-2.0.pc"
+      ]
+    },
+    {
+      "library": "gme",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libgme.pc"
+      ]
+    },
+    {
+      "library": "gmodule-2.0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/gmodule-no-export-2.0.pc"
+      ]
+    },
+    {
+      "library": "gmp",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/gmp.pc"
+      ]
+    },
+    {
+      "library": "gobject-2.0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/gobject-2.0.pc"
+      ]
+    },
+    {
+      "library": "gomp",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/soxr.pc"
+      ]
+    },
+    {
+      "library": "harfbuzz",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/freetype2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-gpu.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-raster.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-vector.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz.pc"
+      ]
+    },
+    {
+      "library": "hwy",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libhwy.pc"
+      ]
+    },
+    {
+      "library": "iconv",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/fontconfig.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libass.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libxml-2.0.pc"
+      ]
+    },
+    {
+      "library": "intl",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/gio-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/girepository-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/glib-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/gmodule-no-export-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/gobject-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/gthread-2.0.pc"
+      ]
+    },
+    {
+      "library": "iphlpapi",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/gio-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/librist.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libssh.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libzmq.pc"
+      ]
+    },
+    {
+      "library": "jxl",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libjxl.pc"
+      ]
+    },
+    {
+      "library": "jxl_cms",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libjxl_cms.pc"
+      ]
+    },
+    {
+      "library": "jxl_threads",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libjxl_threads.pc"
+      ]
+    },
+    {
+      "library": "kernel32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/haisrt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/librsvg-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libvvenc.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/rav1e.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sdl2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/srt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vulkan.pc"
+      ]
+    },
+    {
+      "library": "kvazaar",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/kvazaar.pc"
+      ]
+    },
+    {
+      "library": "lcevc_dec_api",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/lcevc_dec.pc"
+      ]
+    },
+    {
+      "library": "lcevc_dec_api_utility",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/lcevc_dec.pc"
+      ]
+    },
+    {
+      "library": "lcevc_dec_common",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/lcevc_dec.pc"
+      ]
+    },
+    {
+      "library": "lcevc_dec_enhancement",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/lcevc_dec.pc"
+      ]
+    },
+    {
+      "library": "lcevc_dec_pipeline",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/lcevc_dec.pc"
+      ]
+    },
+    {
+      "library": "lcevc_dec_pipeline_cpu",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/lcevc_dec.pc"
+      ]
+    },
+    {
+      "library": "lcevc_dec_pixel_processing",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/lcevc_dec.pc"
+      ]
+    },
+    {
+      "library": "lcms2",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/lcms2.pc"
+      ]
+    },
+    {
+      "library": "lcms2_fast_float",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/lcms2.pc"
+      ]
+    },
+    {
+      "library": "lcms2_threaded",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/lcms2.pc"
+      ]
+    },
+    {
+      "library": "lilv-0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/lilv-0.pc"
+      ]
+    },
+    {
+      "library": "lzma",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/liblzma.pc"
+      ]
+    },
+    {
+      "library": "m",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/aom.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/aribb24.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-gobject.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-script-interpreter.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/fontconfig.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/girepository-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/glib-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-gpu.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-raster.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-subset.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-vector.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/lcevc_dec.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/lcms2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libass.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libbrotlicommon.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libjxl.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libjxl_cms.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libjxl_threads.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libplacebo.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libpng18.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/librsvg-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libsharpyuv.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libvmaf.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libwebp.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libwebpmux.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/lilv-0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/oapv.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/openal.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/pango.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/pangocairo.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/pangoft2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/pangowin32.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/pixman-1.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sdl2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/serd-0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sord-0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sratom-0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/uavs3d.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vorbis.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vpx.pc"
+      ]
+    },
+    {
+      "library": "mfuuid",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "mingw32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/haisrt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libvvenc.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sdl2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/srt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vulkan.pc"
+      ]
+    },
+    {
+      "library": "mingwex",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/haisrt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libvvenc.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/srt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vulkan.pc"
+      ]
+    },
+    {
+      "library": "mp3lame",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/lame.pc"
+      ]
+    },
+    {
+      "library": "msimg32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-gobject.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-script-interpreter.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-win32-font.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-win32.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo.pc"
+      ]
+    },
+    {
+      "library": "ncrypt",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "ntdll",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/librsvg-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/rav1e.pc"
+      ]
+    },
+    {
+      "library": "oapv",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/oapv.pc"
+      ]
+    },
+    {
+      "library": "ogg",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/ogg.pc"
+      ]
+    },
+    {
+      "library": "ole32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/OpenCL.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/glib-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libaribcaption.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libopenmpt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/openal.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sdl2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vpl.pc"
+      ]
+    },
+    {
+      "library": "oleaut32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/sdl2.pc"
+      ]
+    },
+    {
+      "library": "opencore-amrnb",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/opencore-amrnb.pc"
+      ]
+    },
+    {
+      "library": "opencore-amrwb",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/opencore-amrwb.pc"
+      ]
+    },
+    {
+      "library": "openh264",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/openh264.pc"
+      ]
+    },
+    {
+      "library": "openjp2",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libopenjp2.pc"
+      ]
+    },
+    {
+      "library": "openmpt",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libopenmpt.pc"
+      ]
+    },
+    {
+      "library": "opus",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/opus.pc"
+      ]
+    },
+    {
+      "library": "pango-1.0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/pango.pc"
+      ]
+    },
+    {
+      "library": "pangocairo-1.0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/pangocairo.pc"
+      ]
+    },
+    {
+      "library": "pangoft2-1.0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/pangoft2.pc"
+      ]
+    },
+    {
+      "library": "pangowin32-1.0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/pangowin32.pc"
+      ]
+    },
+    {
+      "library": "pcre2-8",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libpcre2-8.pc"
+      ]
+    },
+    {
+      "library": "pixman-1",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/pixman-1.pc"
+      ]
+    },
+    {
+      "library": "placebo",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libplacebo.pc"
+      ]
+    },
+    {
+      "library": "png18",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libpng18.pc"
+      ]
+    },
+    {
+      "library": "psapi",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "pthread",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/haisrt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/kvazaar.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libgme.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libssh.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libvvenc.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/srt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/uavs3d.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vpx.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vulkan.pc"
+      ]
+    },
+    {
+      "library": "rav1e",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/rav1e.pc"
+      ]
+    },
+    {
+      "library": "rist",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/librist.pc"
+      ]
+    },
+    {
+      "library": "rpcrt4",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-gpu.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-raster.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-vector.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libopenmpt.pc"
+      ]
+    },
+    {
+      "library": "rsvg-2",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/librsvg-2.0.pc"
+      ]
+    },
+    {
+      "library": "runtimeobject",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/gio-2.0.pc"
+      ]
+    },
+    {
+      "library": "secur32",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "serd-0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/serd-0.pc"
+      ]
+    },
+    {
+      "library": "shaderc_combined",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/shaderc.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/shaderc_combined.pc"
+      ]
+    },
+    {
+      "library": "sharpyuv",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libsharpyuv.pc"
+      ]
+    },
+    {
+      "library": "shcore",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/gio-2.0.pc"
+      ]
+    },
+    {
+      "library": "shell32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/haisrt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libvvenc.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sdl2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/srt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vulkan.pc"
+      ]
+    },
+    {
+      "library": "shlwapi",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/OpenCL.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/gio-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/glib-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libplacebo.pc"
+      ]
+    },
+    {
+      "library": "snappy",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "sord-0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/sord-0.pc"
+      ]
+    },
+    {
+      "library": "soxr",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/soxr.pc"
+      ]
+    },
+    {
+      "library": "spirv-cross-c",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/spirv-cross-c-shared.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/spirv-cross-c.pc"
+      ]
+    },
+    {
+      "library": "spirv-cross-core",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/spirv-cross-c-shared.pc"
+      ]
+    },
+    {
+      "library": "spirv-cross-glsl",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/spirv-cross-c-shared.pc"
+      ]
+    },
+    {
+      "library": "spirv-cross-hlsl",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/spirv-cross-c-shared.pc"
+      ]
+    },
+    {
+      "library": "spirv-cross-msl",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/spirv-cross-c-shared.pc"
+      ]
+    },
+    {
+      "library": "spirv-cross-reflect",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/spirv-cross-c-shared.pc"
+      ]
+    },
+    {
+      "library": "spirv-cross-util",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/spirv-cross-c-shared.pc"
+      ]
+    },
+    {
+      "library": "sratom-0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/sratom-0.pc"
+      ]
+    },
+    {
+      "library": "srt",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/haisrt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/srt.pc"
+      ]
+    },
+    {
+      "library": "ssh",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libssh.pc"
+      ]
+    },
+    {
+      "library": "ssl",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libssl.pc"
+      ]
+    },
+    {
+      "library": "strmiids",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "swresample",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "swscale",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "synchronization",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/librsvg-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/rav1e.pc"
+      ]
+    },
+    {
+      "library": "tfpsacrypto",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/mbedcrypto.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/tfpsacrypto.pc"
+      ]
+    },
+    {
+      "library": "theoradec",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/theoradec.pc"
+      ]
+    },
+    {
+      "library": "theoraenc",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/theoraenc.pc"
+      ]
+    },
+    {
+      "library": "twolame",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/twolame.pc"
+      ]
+    },
+    {
+      "library": "uavs3d",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/uavs3d.pc"
+      ]
+    },
+    {
+      "library": "udfread",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libudfread.pc"
+      ]
+    },
+    {
+      "library": "unibreak",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libunibreak.pc"
+      ]
+    },
+    {
+      "library": "user32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/haisrt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-gpu.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-raster.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-vector.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libvvenc.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sdl2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/srt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vulkan.pc"
+      ]
+    },
+    {
+      "library": "userenv",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/librsvg-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/rav1e.pc"
+      ]
+    },
+    {
+      "library": "usp10",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-gpu.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-raster.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz-vector.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/harfbuzz.pc"
+      ]
+    },
+    {
+      "library": "uuid",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/glib-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/openal.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sdl2.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/vpl.pc"
+      ]
+    },
+    {
+      "library": "va",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libva.pc"
+      ]
+    },
+    {
+      "library": "va_win32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libva-win32.pc"
+      ]
+    },
+    {
+      "library": "version",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libplacebo.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sdl2.pc"
+      ]
+    },
+    {
+      "library": "vfw32",
+      "matchingPkgconfigFiles": []
+    },
+    {
+      "library": "vmaf",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libvmaf.pc"
+      ]
+    },
+    {
+      "library": "vorbis",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/vorbis.pc"
+      ]
+    },
+    {
+      "library": "vorbisenc",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/vorbisenc.pc"
+      ]
+    },
+    {
+      "library": "vorbisfile",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/vorbisfile.pc"
+      ]
+    },
+    {
+      "library": "vpl",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/vpl.pc"
+      ]
+    },
+    {
+      "library": "vpx",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/vpx.pc"
+      ]
+    },
+    {
+      "library": "vulkan-1",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/vulkan.pc"
+      ]
+    },
+    {
+      "library": "vvenc",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libvvenc.pc"
+      ]
+    },
+    {
+      "library": "webp",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libwebp.pc"
+      ]
+    },
+    {
+      "library": "webpmux",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libwebpmux.pc"
+      ]
+    },
+    {
+      "library": "windowscodecs",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-dwrite-font.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-gobject.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo-script-interpreter.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/cairo.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libaribcaption.pc"
+      ]
+    },
+    {
+      "library": "winmm",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/glib-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/mbedcrypto.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/openal.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/sdl2.pc"
+      ]
+    },
+    {
+      "library": "ws2_32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/gio-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/glib-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/haisrt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libcrypto.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/librist.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/librsvg-2.0.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libssh.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libzmq.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/mbedcrypto.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/rav1e.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/srt.pc"
+      ]
+    },
+    {
+      "library": "wsock32",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/haisrt.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/srt.pc"
+      ]
+    },
+    {
+      "library": "xml2",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libxml-2.0.pc"
+      ]
+    },
+    {
+      "library": "z",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libcrypto.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/libpng18.pc",
+        "build-state/installed-pkgconfig/lib/pkgconfig/zlib.pc"
+      ]
+    },
+    {
+      "library": "zimg",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/zimg.pc"
+      ]
+    },
+    {
+      "library": "zix-0",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/zix-0.pc"
+      ]
+    },
+    {
+      "library": "zmq",
+      "matchingPkgconfigFiles": [
+        "build-state/installed-pkgconfig/lib/pkgconfig/libzmq.pc"
+      ]
+    }
+  ],
+  "limitations": [
+    "Raw logs and temporary download URLs stay local; only selected facts are distributed.",
+    "Collected log hashes pin these copies; GitHub job logs are not a cryptographic build signature.",
+    "The old registry manifest is unavailable; the image chain is established by the retained original logs.",
+    "A requested library can be discarded by the linker; these arguments are not a member-level link map.",
+    "Pkg-config matches do not by themselves decide applicable licenses or resolve system/toolchain libraries.",
+    "Final Cargo features, license choices and compiler/runtime source review remain separate."
+  ]
+}

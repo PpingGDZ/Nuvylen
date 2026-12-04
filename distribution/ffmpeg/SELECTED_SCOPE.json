@@ -7,7 +7,7 @@
   "recipeCommit": "7f2a6b1050d302144de8366afa37a75e46f326aa",
   "sourceCacheSha256": "0b75665cb0afb3a8cb7e805f584c4f368dcd833b7a11b4e7ce798203ee04b51c",
   "inputSha256": {
-    "licenses/source-manifest.json": "29a906e9ff859b21b285d2de6bcd2445e9cd966f9f49ae3df8a3631b3dd860f3",
+    "licenses/source-manifest.json": "9418f8e9d9dbde368fe04a91a41caf2e62bb0495e45df692d01d255646830020",
     "electron/component-catalog.json": "cbeaf22dd6b7a0a4cbd96e0155e636ed95b6e4c28ffa9627990a67755ad26567",
     "test-results/ffmpeg-source-cache.json": "2ff42be1ce2dc69294788c120d0ec707344ed0b21344e4d6cb075d3eadcd1304",
     "test-results/ffmpeg-source-review.json": "d49493f01dd3be73d89974d03d32cfd8d3d581d16ec1660a13cc742710ea77a6",

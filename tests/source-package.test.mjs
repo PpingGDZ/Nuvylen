@@ -63,3 +63,32 @@ test('a linked root document is rejected',async()=>fixture(async({root,invoke})=
  catch(error){if(error.code==='EPERM'){await fs.mkdir(readme);}else throw error;}
  const result=invoke();assert.notEqual(result.status,0);assert.match(result.stderr,/regular file/);
 }));
+
+test('source staging preserves nested reviewed notices and checkers while excluding raw build artifacts',async()=>fixture(async({root,write,invoke})=>{
+ const retained=[
+  'distribution/ffmpeg/SOURCE_INDEX.json',
+  'distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/compiler-builtins/LICENSE.txt',
+  'distribution/ffmpeg/notice-candidates/example/include/COPYING',
+  'distribution/ffmpeg/notice-candidates/example/COPYING.LIB',
+  'distribution/ffmpeg/build-state/installed-pkgconfig/lib/pkgconfig/example.pc',
+  'distribution/ffmpeg/generated-source/LAME_PREPARATION.patch',
+  'scripts/verify-ffmpeg-generated.py','scripts/verify-ffmpeg-final-build.py','scripts/verify-ffmpeg-rust-runtime.py',
+  'tests/ffmpeg_generated_test.py','tests/ffmpeg_final_build_test.py',
+  'tests/ffmpeg_delivery_test.py','scripts/prepare-ffmpeg-delivery.py',
+  'scripts/verify-ffmpeg-delivery.py','licenses/ffmpeg-dependencies/SOURCE_ACCESS.md',
+  'licenses/ffmpeg-dependencies/THIRD_PARTY_NOTICES.txt'
+ ];
+ const excluded=[
+  'distribution/ffmpeg/raw/runner.log','distribution/ffmpeg/raw/librav1e.a',
+  'distribution/ffmpeg/raw/libstd.rlib','distribution/ffmpeg/raw/rust-src.tar.xz',
+  'distribution/ffmpeg/raw/original.dockerbuild','distribution/ffmpeg/raw/private.crate',
+  'distribution/ffmpeg/raw/__pycache__/probe.pyc'
+ ];
+ for(const file of [...retained,...excluded])await write(file,'review fixture');
+ const result=invoke();assert.equal(result.status,0,result.stderr);
+ const report=JSON.parse(await fs.readFile(path.join(root,'test-results/source-repository-staging.json')));
+ const inventory=JSON.parse(await fs.readFile(path.join(report.folder,'SOURCE_INVENTORY.json')));
+ const files=new Set(inventory.files.map(item=>item.file));
+ for(const file of retained)assert.ok(files.has(file),`Missing reviewed material: ${file}`);
+ for(const file of excluded)assert.ok(!files.has(file),`Unexpected raw artifact: ${file}`);
+}));

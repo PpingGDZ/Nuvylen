@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "upstreamSources": {
+    "block": {
+      "repository": "https://github.com/SSheldon/rust-block",
+      "commit": "47178790cfc9d4a8b092051d8b413b78bd31254a",
+      "url": "https://codeload.github.com/SSheldon/rust-block/tar.gz/47178790cfc9d4a8b092051d8b413b78bd31254a",
+      "file": "release-notice-upstream/block-47178790cfc9d4a8b092051d8b413b78bd31254a.tar.gz",
+      "size": 5618,
+      "sha256": "41307468f6ea30759b6397441af749aa23666863c894a6cfbd996cda0e4056d3"
+    },
+    "objc_id": {
+      "repository": "https://github.com/SSheldon/rust-objc-id",
+      "commit": "6527cdf28fef2b155c67c1681f548ecfd794003c",
+      "url": "https://codeload.github.com/SSheldon/rust-objc-id/tar.gz/6527cdf28fef2b155c67c1681f548ecfd794003c",
+      "file": "release-notice-upstream/objc_id-6527cdf28fef2b155c67c1681f548ecfd794003c.tar.gz",
+      "size": 3047,
+      "sha256": "a6d6adf9f3afed35520e648199cfe9273b251b840fb05ab0bbe189bed7cfeb3f"
+    },
+    "malloc_buf": {
+      "repository": "https://github.com/SSheldon/malloc_buf",
+      "commit": "a7811e5f4c6f9685dd57ad9bfe34e9bf6b0ba4f9",
+      "url": "https://codeload.github.com/SSheldon/malloc_buf/tar.gz/a7811e5f4c6f9685dd57ad9bfe34e9bf6b0ba4f9",
+      "file": "release-notice-upstream/malloc_buf-a7811e5f4c6f9685dd57ad9bfe34e9bf6b0ba4f9.tar.gz",
+      "size": 1384,
+      "sha256": "9149a293334084c8adda5a139f3b882d0a564f6953d1b2ea5216a10974b21352"
+    },
+    "objc-foundation": {
+      "repository": "https://github.com/SSheldon/rust-objc-foundation",
+      "commit": "0c157a59b7931430ed5ac7839381470b0c516d3c",
+      "url": "https://codeload.github.com/SSheldon/rust-objc-foundation/tar.gz/0c157a59b7931430ed5ac7839381470b0c516d3c",
+      "file": "release-notice-upstream/objc-foundation-0c157a59b7931430ed5ac7839381470b0c516d3c.tar.gz",
+      "size": 9265,
+      "sha256": "e8dcb8550d94b6c9dab6c229c01703df1d39288023899e893f7f447efe6d8481"
+    },
+    "r-efi": {
+      "repository": "https://github.com/r-efi/r-efi",
+      "commit": "7e1b0322d31d625f81a5656096330934f9cd835d",
+      "url": "https://codeload.github.com/r-efi/r-efi/tar.gz/7e1b0322d31d625f81a5656096330934f9cd835d",
+      "file": "release-notice-upstream/r-efi-7e1b0322d31d625f81a5656096330934f9cd835d.tar.gz",
+      "size": 65426,
+      "sha256": "c4c0ce4a68412706de70ba2b5711e0f521aee82f6e72fdc1a6e0a7a89dc017cf"
+    },
+    "mutants": {
+      "repository": "https://github.com/sourcefrog/cargo-mutants",
+      "commit": "14011d08c42a7cd368698fe28f77eb4cd0b65bf0",
+      "url": "https://codeload.github.com/sourcefrog/cargo-mutants/tar.gz/14011d08c42a7cd368698fe28f77eb4cd0b65bf0",
+      "file": "release-notice-upstream/mutants-14011d08c42a7cd368698fe28f77eb4cd0b65bf0.tar.gz",
+      "size": 240142,
+      "sha256": "41494529c202148912cecedcfbe5bba1936dbb49931765daad5ae9dca372a0d9"
+    },
+    "selectors": {
+      "repository": "https://github.com/servo/stylo",
+      "commit": "67faaab3ff7aa66780ec1d0f51ca47e177b812d3",
+      "url": "https://codeload.github.com/servo/stylo/tar.gz/67faaab3ff7aa66780ec1d0f51ca47e177b812d3",
+      "file": "release-notice-upstream/selectors-67faaab3ff7aa66780ec1d0f51ca47e177b812d3.tar.gz",
+      "size": 1252286,
+      "sha256": "8185f07582f4e22ca4ec393fc5a7aaa205b3791c7d99e7f9e89969c4ddb1b6f8"
+    }
+  },
+  "officialLicenseTexts": [
+    {
+      "file": "supplemental-notices/gcc-runtime/COPYING.RUNTIME",
+      "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/releases/gcc-14.2.0/COPYING.RUNTIME",
+      "bytes": 3324,
+      "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74"
+    },
+    {
+      "file": "supplemental-notices/gcc-runtime/COPYING3",
+      "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/releases/gcc-14.2.0/COPYING3",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "file": "supplemental-notices/gcc-runtime/GCC-RUNTIME-LIBRARY-EXCEPTION.html",
+      "url": "https://www.gnu.org/licenses/gcc-exception-3.1.html",
+      "bytes": 15747,
+      "sha256": "986a5e64105f19e3e2ef1530fd1264b16807f8deadf56d6e826bbacf3edd4523"
+    },
+    {
+      "file": "supplemental-notices/standard-license-texts/MIT.txt",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt",
+      "bytes": 1078,
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    },
+    {
+      "file": "supplemental-notices/standard-license-texts/MPL-2.0.txt",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MPL-2.0.txt",
+      "bytes": 16727,
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+    }
+  ]
+}

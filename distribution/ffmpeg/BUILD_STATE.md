@@ -1,6 +1,6 @@
 # Selected dependency build record
 
-Reviewed locally on 2026-12-02. No application binary was changed.
+Reviewed locally on 2026-12-03. No application binary was changed.
 
 ## What is now retained
 
@@ -46,7 +46,14 @@ and `resolvedDependencies: false` in its completeness metadata. Embedded
 provenance is not an independently verified signature or proof that the
 final FFmpeg executable was reproduced.
 
-## What remains unresolved
+## Historical build-state limits
+
+The subsequent original-log review now connects the dependency manifest
+through the merge job to the index pulled by the final job. Nine final link
+commands and their requested libraries are retained in `FINAL_BUILD.json`.
+LAME's exact prepared-source delta and matching Rust standard-library source
+are also retained; see `PREPARATION_AND_FINAL_BUILD.md` and `RUST_RUNTIME.md`.
+These records supplement the dependency record rather than replacing it.
 
 - The recorded rav1e execution uses the known source archive and recipe,
   but the recipe updates `cc` before compilation. Its original layer now
@@ -58,35 +65,21 @@ final FFmpeg executable was reproduced.
 - `cachedUninitializedModuleScope` identifies which previously recorded
   absent modules have stages declared here. It does not establish the
   outcome of each stage's build-time source fetch.
-- Final linked dependencies, selected features/license alternatives,
-  generated-file differences, and compiler/runtime source coverage still
-  require correspondence review. Toolchain command history does not
-  establish exact installed package versions.
+- No exact retained archive-member map or complete toolchain image is claimed.
+  The LAME preparation delta and compiler identifiers are retained separately.
 
-## Next resolution path
+## Local source-delivery resolution
 
-1. Review the recovered registry sources and installed-library metadata.
-   Resolve the nine registry archives without standalone notice candidates
-   and map selected license alternatives and final dependency scope.
-   Seek any remaining original lock/link/toolchain evidence only where it
-   answers an actual distribution question. Do not fetch the entire image
-   merely to duplicate source already verified; some layers exceed 1 GiB.
-2. If original inputs cannot be recovered, prepare a separate candidate
-   build. Keep the same required FFmpeg capabilities, select and record
-   every source revision/patch and toolchain input, resolve Cargo once,
-   retain the resulting sources and lockfiles, then compile with locked
-   dependencies. Do not run an unpinned dependency update during build.
-3. Review the candidate's actual dependencies and notices and compare its
-   capabilities with the current component. Run media/security/package
-   regression only after a candidate exists. Do not silently replace the
-   currently trusted files, component catalog or installed program.
-4. Bundle or otherwise supply the reviewed corresponding sources and
-   notices through the chosen distribution channel, then perform the
-   final unified package check.
+The later review uses a conservative complete selected-source superset rather
+than requiring every static linker member to be identified. `LICENSE_REVIEW.json`
+records stage and Rust package license selections, the applicable GCC runtime
+exception scope, full notice conditions and explicit limits.
+`SUPPLEMENTAL_NOTICES.json` resolves the selected libjxl optional module scope
+and remaining vendor notice bindings. `SOURCE_ACCESS.md` and `REBUILD.md`
+provide delivery and modification instructions.
 
-This is a practical plan to resolve this project's remaining evidence
-gaps. Exact bit-for-bit reproducibility is a separate engineering goal,
-not asserted here as a universal license requirement. Obtaining every
-build-machine package is not equated with distributing every package.
-The release gate continues to reflect the unresolved source/license
-review and the independent online-installation/clean-Windows checks.
+The original final rav1e root lockfile remains absent; the original 275 registry
+archives and update/build recipe are supplied. No newly generated lockfile or
+bit-identical build is represented as original evidence. Full source attachments
+must still be made publicly accessible with the matching component release.
+Final binary packaging and Windows/online acceptance are separate checks.

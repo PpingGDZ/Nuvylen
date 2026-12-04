@@ -61,6 +61,16 @@ assert.equal(bundledPackage.author, pkg.author);
 // checking its published identity fields separately.
 inputSha256['package.json'] = sha256(await fs.readFile(path.join(root, 'package.json')));
 
+const engineDirectory=path.join(application,'resources/engines');
+assert.deepEqual((await fs.readdir(engineDirectory)).sort(),catalog.files.map(file=>file.name).sort(),
+  'The default distribution must include only the ten reviewed runtime components');
+for(const item of catalog.files){
+  const file=path.join(engineDirectory,item.name),stat=await fs.lstat(file),bytes=await fs.readFile(file);
+  assert.equal(stat.isFile()&&!stat.isSymbolicLink(),true);
+  assert.equal(bytes.length,item.size,`Bundled component size: ${item.name}`);
+  assert.equal(sha256(bytes),item.sha256,`Bundled component checksum: ${item.name}`);
+}
+
 const prefix = `Nuvylen-components-${catalog.version.slice(0, 12)}`;
 const componentZip = path.join(root, 'release', `${prefix}.zip`);
 for (const file of catalog.files) {
@@ -70,6 +80,17 @@ for (const file of catalog.files) {
   });
   assert.equal(payload.length, file.packedSize, `Packed component size: ${file.name}`);
   assert.equal(sha256(payload), file.packedSha256, `Packed component checksum: ${file.name}`);
+}
+// The recovery archive redistributes the same components, so notices and
+// corresponding-source instructions must travel with it too.
+const recoveryNotices = checked.filter(file =>
+  file.startsWith('licenses/') || ['LICENSE', 'THIRD_PARTY_NOTICES.md'].includes(file));
+for (const file of recoveryNotices) {
+  const payload = execFileSync('tar.exe', ['-xOf', componentZip, file], {
+    windowsHide: true, maxBuffer: 16 * 1024 * 1024,
+  });
+  assert.equal(sha256(payload), sha256(await fs.readFile(path.join(root, file))),
+    `Missing or outdated component-recovery notice: ${file}`);
 }
 
 async function directorySize(dir) {
@@ -104,6 +125,9 @@ const report = {
   componentVersion: catalog.version,
   applicationAsarSha256: sha256(await fs.readFile(archive)),
   checkedFiles: checked.length,
+  recoveryNoticeFiles: recoveryNotices.length,
+  bundledComponentFiles:catalog.files.length,
+  distribution:'complete',
   inputSha256,
   sizes,
   artifacts,

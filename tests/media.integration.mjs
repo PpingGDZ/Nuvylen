@@ -1,7 +1,7 @@
 import fs from 'node:fs';import path from 'node:path';import http from 'node:http';import {spawnSync} from 'node:child_process';import assert from 'node:assert/strict';
 import {Store,defaults,ownedWorkDir} from '../electron/core.mjs';import {DownloadEngine} from '../electron/engine.mjs';
 import {createHash} from 'node:crypto';
-const root=path.resolve('.runtime/media-test');fs.mkdirSync(root,{recursive:true});const tools=Object.fromEntries([['re','N_m3u8DL-RE.exe'],['ffmpeg','ffmpeg.exe'],['ffprobe','ffprobe.exe']].map(([k,v])=>[k,path.resolve('resources/engines',v)]));
+const root=path.resolve('.runtime/media-test');fs.mkdirSync(root,{recursive:true});const tools=Object.fromEntries([['re','N_m3u8DL-RE.exe'],['ffmpeg','ffmpeg.exe'],['ffprobe','ffprobe.exe']].map(([k,v])=>[k,path.resolve(process.env.NUVYLEN_TEST_TOOLS||'resources/engines',v)]));
 if(process.env.NUVYLEN_TEST_ENGINE)tools.re=path.resolve(process.env.NUVYLEN_TEST_ENGINE);
 for(const bin of Object.values(tools))assert.ok(fs.existsSync(bin),`Missing ${bin}`);
 function ff(args){const r=spawnSync(tools.ffmpeg,['-hide_banner','-loglevel','error','-y',...args],{windowsHide:true,encoding:'utf8',cwd:fixture});assert.equal(r.status,0,r.stderr);}

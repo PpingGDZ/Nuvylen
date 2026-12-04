@@ -1,0 +1,1659 @@
+{
+  "schemaVersion": 1,
+  "passed": true,
+  "releaseCleared": false,
+  "scope": "supplemental-source-notices-and-static-module-review",
+  "sources": {
+    "block": {
+      "repository": "https://github.com/SSheldon/rust-block",
+      "commit": "47178790cfc9d4a8b092051d8b413b78bd31254a",
+      "url": "https://codeload.github.com/SSheldon/rust-block/tar.gz/47178790cfc9d4a8b092051d8b413b78bd31254a",
+      "file": "release-notice-upstream/block-47178790cfc9d4a8b092051d8b413b78bd31254a.tar.gz",
+      "size": 5618,
+      "sha256": "41307468f6ea30759b6397441af749aa23666863c894a6cfbd996cda0e4056d3"
+    },
+    "objc_id": {
+      "repository": "https://github.com/SSheldon/rust-objc-id",
+      "commit": "6527cdf28fef2b155c67c1681f548ecfd794003c",
+      "url": "https://codeload.github.com/SSheldon/rust-objc-id/tar.gz/6527cdf28fef2b155c67c1681f548ecfd794003c",
+      "file": "release-notice-upstream/objc_id-6527cdf28fef2b155c67c1681f548ecfd794003c.tar.gz",
+      "size": 3047,
+      "sha256": "a6d6adf9f3afed35520e648199cfe9273b251b840fb05ab0bbe189bed7cfeb3f"
+    },
+    "malloc_buf": {
+      "repository": "https://github.com/SSheldon/malloc_buf",
+      "commit": "a7811e5f4c6f9685dd57ad9bfe34e9bf6b0ba4f9",
+      "url": "https://codeload.github.com/SSheldon/malloc_buf/tar.gz/a7811e5f4c6f9685dd57ad9bfe34e9bf6b0ba4f9",
+      "file": "release-notice-upstream/malloc_buf-a7811e5f4c6f9685dd57ad9bfe34e9bf6b0ba4f9.tar.gz",
+      "size": 1384,
+      "sha256": "9149a293334084c8adda5a139f3b882d0a564f6953d1b2ea5216a10974b21352"
+    },
+    "objc-foundation": {
+      "repository": "https://github.com/SSheldon/rust-objc-foundation",
+      "commit": "0c157a59b7931430ed5ac7839381470b0c516d3c",
+      "url": "https://codeload.github.com/SSheldon/rust-objc-foundation/tar.gz/0c157a59b7931430ed5ac7839381470b0c516d3c",
+      "file": "release-notice-upstream/objc-foundation-0c157a59b7931430ed5ac7839381470b0c516d3c.tar.gz",
+      "size": 9265,
+      "sha256": "e8dcb8550d94b6c9dab6c229c01703df1d39288023899e893f7f447efe6d8481"
+    },
+    "r-efi": {
+      "repository": "https://github.com/r-efi/r-efi",
+      "commit": "7e1b0322d31d625f81a5656096330934f9cd835d",
+      "url": "https://codeload.github.com/r-efi/r-efi/tar.gz/7e1b0322d31d625f81a5656096330934f9cd835d",
+      "file": "release-notice-upstream/r-efi-7e1b0322d31d625f81a5656096330934f9cd835d.tar.gz",
+      "size": 65426,
+      "sha256": "c4c0ce4a68412706de70ba2b5711e0f521aee82f6e72fdc1a6e0a7a89dc017cf"
+    },
+    "mutants": {
+      "repository": "https://github.com/sourcefrog/cargo-mutants",
+      "commit": "14011d08c42a7cd368698fe28f77eb4cd0b65bf0",
+      "url": "https://codeload.github.com/sourcefrog/cargo-mutants/tar.gz/14011d08c42a7cd368698fe28f77eb4cd0b65bf0",
+      "file": "release-notice-upstream/mutants-14011d08c42a7cd368698fe28f77eb4cd0b65bf0.tar.gz",
+      "size": 240142,
+      "sha256": "41494529c202148912cecedcfbe5bba1936dbb49931765daad5ae9dca372a0d9"
+    },
+    "selectors": {
+      "repository": "https://github.com/servo/stylo",
+      "commit": "67faaab3ff7aa66780ec1d0f51ca47e177b812d3",
+      "url": "https://codeload.github.com/servo/stylo/tar.gz/67faaab3ff7aa66780ec1d0f51ca47e177b812d3",
+      "file": "release-notice-upstream/selectors-67faaab3ff7aa66780ec1d0f51ca47e177b812d3.tar.gz",
+      "size": 1252286,
+      "sha256": "8185f07582f4e22ca4ec393fc5a7aaa205b3791c7d99e7f9e89969c4ddb1b6f8"
+    }
+  },
+  "notices": [
+    {
+      "file": "supplemental-notices/10-glib/LICENSES/MPL-1.1.txt.txt",
+      "bytes": 23669,
+      "sha256": "6214f8b1300bb9f37b16ebc146f8f61af0187e0025042ff95c8b3030744a8795",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "LICENSES/MPL-1.1.txt"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/LICENSES/LGPL-2.1-or-later.txt.txt",
+      "bytes": 25967,
+      "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "LICENSES/LGPL-2.1-or-later.txt"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/LICENSES/AFL-2.0.txt.txt",
+      "bytes": 8987,
+      "sha256": "7ecc7db84298adb05d2cf10339c63a5315a1c5c270a68d97d7d40a53b508ccde",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "LICENSES/AFL-2.0.txt"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/LICENSES/CC-BY-SA-3.0.txt.txt",
+      "bytes": 22240,
+      "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "LICENSES/CC-BY-SA-3.0.txt"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/LICENSES/LLVM-exception.txt.txt",
+      "bytes": 919,
+      "sha256": "e34c58338bd89d43e709e226610d8f32b3e3c47f4ad9a99a8dc1d4ac7842488e",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "LICENSES/LLVM-exception.txt"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/LICENSES/LicenseRef-old-glib-tests.txt.txt",
+      "bytes": 841,
+      "sha256": "fb261b2d5dbe76c4850f90da763210bc385e52428df6bbfd7b06295ac8a32914",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "LICENSES/LicenseRef-old-glib-tests.txt"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/LICENSES/CC0-1.0.txt.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "LICENSES/CC0-1.0.txt"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/LICENSES/MIT.txt.txt",
+      "bytes": 1078,
+      "sha256": "b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "LICENSES/MIT.txt"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/LICENSES/Apache-2.0.txt.txt",
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "LICENSES/Apache-2.0.txt"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/LICENSES/LGPL-2.1-only.txt.txt",
+      "bytes": 25967,
+      "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "LICENSES/LGPL-2.1-only.txt"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/LICENSES/GPL-2.0-or-later.txt.txt",
+      "bytes": 17337,
+      "sha256": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "LICENSES/GPL-2.0-or-later.txt"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/glib/glib.h.txt",
+      "bytes": 856,
+      "sha256": "392623a67bf70719b80d48a45489674e6423dfdaa489a4a058693f2bf906ad24",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "glib/glib.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/subprojects/gvdb/LICENSES/LGPL-2.1-or-later.txt.txt",
+      "bytes": 26001,
+      "sha256": "5749785c8bdefafcb5d798270ed0a967036fe2ca63dcedade1627565dfef81d2",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "subprojects/gvdb/LICENSES/LGPL-2.1-or-later.txt"
+      }
+    },
+    {
+      "file": "supplemental-notices/10-glib/subprojects/proxy-libintl-0.5/COPYING.txt",
+      "bytes": 25292,
+      "sha256": "d245807f90032872d1438d741ed21e2490e1175dc8aa3afa5ddb6c8e529b58e5",
+      "source": {
+        "archiveSha256": "90eb6a6496a04749e528d02fc11aa196edad4e0a48b1d4d80c1afb7c77f70871",
+        "path": "subprojects/proxy-libintl-0.5/COPYING"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/dynlink_cuviddec.h.txt",
+      "bytes": 1199,
+      "sha256": "72b60be67644d841bfd54a042875b5846294d357040dd7ac8e38bde20d9e8f97",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec2/include/ffnvcodec/dynlink_cuviddec.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/nvEncodeAPI.h.txt",
+      "bytes": 1199,
+      "sha256": "72b60be67644d841bfd54a042875b5846294d357040dd7ac8e38bde20d9e8f97",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec2/include/ffnvcodec/nvEncodeAPI.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/dynlink_nvcuvid.h.txt",
+      "bytes": 1199,
+      "sha256": "72b60be67644d841bfd54a042875b5846294d357040dd7ac8e38bde20d9e8f97",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec2/include/ffnvcodec/dynlink_nvcuvid.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/dynlink_loader.h.txt",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec2/include/ffnvcodec/dynlink_loader.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/dynlink_cuda.h.txt",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec2/include/ffnvcodec/dynlink_cuda.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/dynlink_cuviddec.h.txt",
+      "bytes": 1199,
+      "sha256": "d513d306639f4511a54494dbed295f7a1234d4ad55ca48ac9662f4ad543d6fc3",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec3/include/ffnvcodec/dynlink_cuviddec.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/nvEncodeAPI.h.txt",
+      "bytes": 1199,
+      "sha256": "d513d306639f4511a54494dbed295f7a1234d4ad55ca48ac9662f4ad543d6fc3",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec3/include/ffnvcodec/nvEncodeAPI.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/dynlink_nvcuvid.h.txt",
+      "bytes": 1199,
+      "sha256": "d513d306639f4511a54494dbed295f7a1234d4ad55ca48ac9662f4ad543d6fc3",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec3/include/ffnvcodec/dynlink_nvcuvid.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/dynlink_loader.h.txt",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec3/include/ffnvcodec/dynlink_loader.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/dynlink_cuda.h.txt",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec3/include/ffnvcodec/dynlink_cuda.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec/include/ffnvcodec/dynlink_nvml.h.txt",
+      "bytes": 1175,
+      "sha256": "c3323ec6cd1a6c7e93b6b7e93840a773cb57da7a1f55fc875fde7708ce3f418f",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec/include/ffnvcodec/dynlink_nvml.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec/include/ffnvcodec/dynlink_cuviddec.h.txt",
+      "bytes": 1199,
+      "sha256": "8f115901902ad05ce3a1ba48ae15393a1853ac0a3e7835ebe986cc80e1039b19",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec/include/ffnvcodec/dynlink_cuviddec.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec/include/ffnvcodec/nvEncodeAPI.h.txt",
+      "bytes": 1199,
+      "sha256": "8f115901902ad05ce3a1ba48ae15393a1853ac0a3e7835ebe986cc80e1039b19",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec/include/ffnvcodec/nvEncodeAPI.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec/include/ffnvcodec/dynlink_nvcuvid.h.txt",
+      "bytes": 1199,
+      "sha256": "8f115901902ad05ce3a1ba48ae15393a1853ac0a3e7835ebe986cc80e1039b19",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec/include/ffnvcodec/dynlink_nvcuvid.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec/include/ffnvcodec/dynlink_loader.h.txt",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec/include/ffnvcodec/dynlink_loader.h"
+      }
+    },
+    {
+      "file": "supplemental-notices/50-ffnvcodec/ffnvcodec/include/ffnvcodec/dynlink_cuda.h.txt",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d",
+      "source": {
+        "archiveSha256": "49e939852a05a0f7907a673834e4f7adafe6737d2f324cdc45143ba70ae395cc",
+        "path": "ffnvcodec/include/ffnvcodec/dynlink_cuda.h"
+      }
+    }
+  ],
+  "packageBindings": [
+    {
+      "package": "anes-0.1.6",
+      "basis": "byte-matched-registry-binding",
+      "matchedFiles": 30,
+      "notices": [
+        {
+          "file": "rust-upstream-notices/anes-0.1.6/LICENSE-APACHE",
+          "bytes": 10847,
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+        },
+        {
+          "file": "rust-upstream-notices/anes-0.1.6/LICENSE-MIT",
+          "bytes": 1023,
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+        }
+      ]
+    },
+    {
+      "package": "block-0.1.6",
+      "basis": "byte-matched-fixed-upstream",
+      "source": "block",
+      "matchedFiles": 3,
+      "matchedSource": [
+        {
+          "file": "src/lib.rs",
+          "upstreamFile": "src/lib.rs",
+          "bytes": 12647,
+          "sha256": "eb31678adf63b53109d9b94eba23699fd5f9ebfdb950f6e1a57ad51bb6a146fa"
+        },
+        {
+          "file": "src/test_utils.rs",
+          "upstreamFile": "src/test_utils.rs",
+          "bytes": 754,
+          "sha256": "271bd579b67e2440134227cf8ee52c1b8c22854eb0c7923b46306b51810c2cf1"
+        },
+        {
+          "file": "README.md",
+          "upstreamFile": "README.md",
+          "bytes": 1264,
+          "sha256": "01c56329fa14f48ea1c9c7986c3660c41beeff2477f61c2d36bd8e666b9fc562"
+        }
+      ],
+      "packagingMetadata": [
+        {
+          "file": "Cargo.toml",
+          "reason": "Cargo packaging metadata"
+        }
+      ],
+      "notices": [
+        {
+          "file": "supplemental-notices/rust-vendor/block-0.1.6/Cargo.toml.txt",
+          "bytes": 531,
+          "sha256": "24df2f33b48c9e756a4f864f882c1ab07a159b6c2b790f45af2e8162499b6719",
+          "source": {
+            "source": "block",
+            "path": "Cargo.toml"
+          }
+        },
+        {
+          "file": "supplemental-notices/standard-license-texts/MIT.txt",
+          "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt",
+          "bytes": 1078,
+          "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+          "role": "standard-license-text-not-an-upstream-copyright-notice"
+        }
+      ]
+    },
+    {
+      "package": "difflib-0.4.0",
+      "basis": "byte-matched-registry-binding",
+      "matchedFiles": 7,
+      "notices": [
+        {
+          "file": "rust-upstream-notices/difflib-0.4.0/LICENSE",
+          "bytes": 1086,
+          "sha256": "6725d1437fc6c77301f2ff0e7d52914cf4f9509213e1078dc77d9356dbe6eac5"
+        }
+      ]
+    },
+    {
+      "package": "malloc_buf-0.0.6",
+      "basis": "byte-matched-fixed-upstream",
+      "source": "malloc_buf",
+      "matchedFiles": 1,
+      "matchedSource": [
+        {
+          "file": "src/lib.rs",
+          "upstreamFile": "src/lib.rs",
+          "bytes": 2288,
+          "sha256": "1130dacbe045a20c1ea1e65e00976f18eb7513da492b07d538e7b1b5c64b8842"
+        }
+      ],
+      "packagingMetadata": [
+        {
+          "file": "Cargo.toml",
+          "reason": "Cargo packaging metadata"
+        }
+      ],
+      "notices": [
+        {
+          "file": "supplemental-notices/rust-vendor/malloc_buf-0.0.6/Cargo.toml.txt",
+          "bytes": 323,
+          "sha256": "1c70c91688d9850272e43cee9b189ffe3fe667151d7caf576a36a720f8b28194",
+          "source": {
+            "source": "malloc_buf",
+            "path": "Cargo.toml"
+          }
+        },
+        {
+          "file": "supplemental-notices/standard-license-texts/MIT.txt",
+          "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt",
+          "bytes": 1078,
+          "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+          "role": "standard-license-text-not-an-upstream-copyright-notice"
+        }
+      ]
+    },
+    {
+      "package": "mutants-0.0.4",
+      "basis": "byte-matched-fixed-upstream",
+      "source": "mutants",
+      "matchedFiles": 4,
+      "matchedSource": [
+        {
+          "file": "src/lib.rs",
+          "upstreamFile": "mutants_attrs/src/lib.rs",
+          "bytes": 789,
+          "sha256": "aa7edf6f9b7b655eb93651604ab81980f972b841f85e39790dabcd28d6b2b4f5"
+        },
+        {
+          "file": "README.md",
+          "upstreamFile": "mutants_attrs/README.md",
+          "bytes": 331,
+          "sha256": "e8f8b2e3fbedcf0bc85c6c8559042b74aac1e405e171d7251c7c81e151b609ba"
+        },
+        {
+          "file": "NEWS.md",
+          "upstreamFile": "mutants_attrs/NEWS.md",
+          "bytes": 251,
+          "sha256": "b4dff82e5fdfc8914a93b19dfc02fc11933b33c369fe3625dc60eee03e3aeeff"
+        },
+        {
+          "file": "Cargo.toml.orig",
+          "upstreamFile": "mutants_attrs/Cargo.toml",
+          "bytes": 273,
+          "sha256": "23cbbe6340b1579bf367c8778d633ee5a5e814a2bac4e30f226b647db973b244"
+        }
+      ],
+      "packagingMetadata": [
+        {
+          "file": ".cargo_vcs_info.json",
+          "reason": "Cargo packaging metadata"
+        },
+        {
+          "file": "Cargo.toml",
+          "reason": "Cargo packaging metadata"
+        },
+        {
+          "file": "Cargo.lock",
+          "sha256": "b6f12ae41ae9897f6e11836149ce28a9d4e7fb0c818ee7376ddea8df680ae68f",
+          "reason": "Packaged lockfile absent upstream; not a source match"
+        }
+      ],
+      "notices": [
+        {
+          "file": "supplemental-notices/rust-vendor/mutants-0.0.4/LICENSE.txt",
+          "bytes": 1068,
+          "sha256": "479cbeb2506157776cf80abe31df18065d0fe50b5816ff77bfd75d5deb04ab5c",
+          "source": {
+            "source": "mutants",
+            "path": "LICENSE"
+          }
+        }
+      ]
+    },
+    {
+      "package": "objc-foundation-0.1.1",
+      "basis": "byte-matched-fixed-upstream",
+      "source": "objc-foundation",
+      "matchedFiles": 11,
+      "matchedSource": [
+        {
+          "file": "src/lib.rs",
+          "upstreamFile": "src/lib.rs",
+          "bytes": 836,
+          "sha256": "f6dd421ba10b1a0e57fa10609ce2819ae491f63c08ee4b78a6884dcc5e742389"
+        },
+        {
+          "file": "src/string.rs",
+          "upstreamFile": "src/string.rs",
+          "bytes": 2415,
+          "sha256": "aeffa50feb90c50e11979780a67ced5c7458f8d164d668d271c0aaafe64d8025"
+        },
+        {
+          "file": "src/enumerator.rs",
+          "upstreamFile": "src/enumerator.rs",
+          "bytes": 4578,
+          "sha256": "62f77fb4ccc7b9306c0d6564589d25234368d88b63d319e813622846fe0e5f47"
+        },
+        {
+          "file": "src/dictionary.rs",
+          "upstreamFile": "src/dictionary.rs",
+          "bytes": 6372,
+          "sha256": "b42dcb6f280211ef674f9018559eb768138f4a6a382410706278f2bcff3164b9"
+        },
+        {
+          "file": "src/value.rs",
+          "upstreamFile": "src/value.rs",
+          "bytes": 1940,
+          "sha256": "ee8168e2b45a3094b08a604e84e2d80c38454bb8ffbb859a24baf04725894be1"
+        },
+        {
+          "file": "src/data.rs",
+          "upstreamFile": "src/data.rs",
+          "bytes": 5477,
+          "sha256": "9ae4e7fe1bd92a40edd700f364ce60a18467387d360459e04e6933e6b6d20cfc"
+        },
+        {
+          "file": "src/object.rs",
+          "upstreamFile": "src/object.rs",
+          "bytes": 2247,
+          "sha256": "c6deba06b351936ed2264cdb56755685cdf0b92e37fcf4f6ba56e6021cd00384"
+        },
+        {
+          "file": "src/macros.rs",
+          "upstreamFile": "src/macros.rs",
+          "bytes": 1570,
+          "sha256": "7c03375b7efa17b2a58f9c9821a61581b4b6eaa1e0185f2468e6d5ded57aef59"
+        },
+        {
+          "file": "src/array.rs",
+          "upstreamFile": "src/array.rs",
+          "bytes": 12583,
+          "sha256": "c3b7038821a5ecb10b043152cfc1ab0520ef5f923ea77b1e6a1c54ddf4586d96"
+        },
+        {
+          "file": "examples/custom_class.rs",
+          "upstreamFile": "examples/custom_class.rs",
+          "bytes": 2091,
+          "sha256": "44fab02b2eb974cbfd35e649872044457fa50c61148a13b02a71395fe6e44f3f"
+        },
+        {
+          "file": "examples/example.rs",
+          "upstreamFile": "examples/example.rs",
+          "bytes": 1200,
+          "sha256": "1f05e488809d0356b3658ac2bce12def26ac9518f4774dc599a216ddc719cd65"
+        }
+      ],
+      "packagingMetadata": [
+        {
+          "file": "Cargo.toml",
+          "reason": "Cargo packaging metadata"
+        }
+      ],
+      "notices": [
+        {
+          "file": "supplemental-notices/rust-vendor/objc-foundation-0.1.1/Cargo.toml.txt",
+          "bytes": 446,
+          "sha256": "27c851b122617cfbf263603bcf05d637aaddbc87c12c2e78f8f91675739928a8",
+          "source": {
+            "source": "objc-foundation",
+            "path": "Cargo.toml"
+          }
+        },
+        {
+          "file": "supplemental-notices/standard-license-texts/MIT.txt",
+          "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt",
+          "bytes": 1078,
+          "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+          "role": "standard-license-text-not-an-upstream-copyright-notice"
+        }
+      ]
+    },
+    {
+      "package": "objc_id-0.1.1",
+      "basis": "byte-matched-fixed-upstream",
+      "source": "objc_id",
+      "matchedFiles": 4,
+      "matchedSource": [
+        {
+          "file": "src/lib.rs",
+          "upstreamFile": "src/lib.rs",
+          "bytes": 1336,
+          "sha256": "fdc6a052f18cc8d96f24848e107c73eac0ddf12882b69f6d40f09f4652c7fc73"
+        },
+        {
+          "file": "src/id.rs",
+          "upstreamFile": "src/id.rs",
+          "bytes": 6474,
+          "sha256": "d5034fbefbd59e18cacc00ee20dbab087e2b1cb7a47780789dc25efc83f7918b"
+        },
+        {
+          "file": "README.md",
+          "upstreamFile": "README.md",
+          "bytes": 1087,
+          "sha256": "09ef009a08879a901c3bbfa2aeb35813e084d841b721905e5ae2d1cd84f6063c"
+        },
+        {
+          "file": "Cargo.toml.orig",
+          "upstreamFile": "Cargo.toml",
+          "bytes": 400,
+          "sha256": "8a219f5fdd84d366e0298e543d5a0c537d68ff2aceb0459698c047c4ffc082dc"
+        }
+      ],
+      "packagingMetadata": [
+        {
+          "file": "Cargo.toml",
+          "reason": "Cargo packaging metadata"
+        }
+      ],
+      "notices": [
+        {
+          "file": "supplemental-notices/rust-vendor/objc_id-0.1.1/Cargo.toml.txt",
+          "bytes": 400,
+          "sha256": "8a219f5fdd84d366e0298e543d5a0c537d68ff2aceb0459698c047c4ffc082dc",
+          "source": {
+            "source": "objc_id",
+            "path": "Cargo.toml"
+          }
+        },
+        {
+          "file": "supplemental-notices/standard-license-texts/MIT.txt",
+          "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt",
+          "bytes": 1078,
+          "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+          "role": "standard-license-text-not-an-upstream-copyright-notice"
+        }
+      ]
+    },
+    {
+      "package": "r-efi-6.0.0",
+      "basis": "byte-matched-fixed-upstream",
+      "source": "r-efi",
+      "matchedFiles": 65,
+      "matchedSource": [
+        {
+          "file": "AUTHORS",
+          "upstreamFile": "AUTHORS",
+          "bytes": 3733,
+          "sha256": "d027e91dbc9cdbb2f1190068e498bd6b61cff022b6a032b191021ba658d96111"
+        },
+        {
+          "file": "src/lib.rs",
+          "upstreamFile": "src/lib.rs",
+          "bytes": 10091,
+          "sha256": "6215dd213f39f5180f7cfad599df1d17d50f089dc1ad0c840bc647a0bc421953"
+        },
+        {
+          "file": "src/base.rs",
+          "upstreamFile": "src/base.rs",
+          "bytes": 42649,
+          "sha256": "864924a118f60edcdc9eaf8bdab31879ab1143166905e6eb0657f6f08d17b9a1"
+        },
+        {
+          "file": "src/protocols.rs",
+          "upstreamFile": "src/protocols.rs",
+          "bytes": 1393,
+          "sha256": "a8f1c0d9abf2af2d7962fce68160a3bf8083165bb70861808423afedadee6602"
+        },
+        {
+          "file": "src/hii.rs",
+          "upstreamFile": "src/hii.rs",
+          "bytes": 27873,
+          "sha256": "d0b19b7cc7b0c2c4d70e2891554ed6d7f941388709476eab6fa7bad129c583ed"
+        },
+        {
+          "file": "src/vendor/intel/console_control.rs",
+          "upstreamFile": "src/vendor/intel/console_control.rs",
+          "bytes": 1029,
+          "sha256": "05363b80feb22aa585cbe16ec4a1c8e1ef592e8e57b1a676de0562723c729275"
+        },
+        {
+          "file": "src/vendor.rs",
+          "upstreamFile": "src/vendor.rs",
+          "bytes": 346,
+          "sha256": "6cc53fe0e98220fe627d82c9b27f1468095358bb26634a8c19274495888138af"
+        },
+        {
+          "file": "src/system.rs",
+          "upstreamFile": "src/system.rs",
+          "bytes": 33857,
+          "sha256": "54ebb9a3842fc62a7dd4a2240490f6563c66904a14c1f81961a3677a54d85390"
+        },
+        {
+          "file": "src/protocols/bus_specific_driver_override.rs",
+          "upstreamFile": "src/protocols/bus_specific_driver_override.rs",
+          "bytes": 1238,
+          "sha256": "e482a908e9d5027f10e449f5039a66db035fdef18329778a5ae97a094586888a"
+        },
+        {
+          "file": "src/protocols/graphics_output.rs",
+          "upstreamFile": "src/protocols/graphics_output.rs",
+          "bytes": 2588,
+          "sha256": "7c185179a32558f506eb84402c26e3bdb8bee795c1403d493fd24c7d9c3a07a9"
+        },
+        {
+          "file": "src/protocols/debug_support.rs",
+          "upstreamFile": "src/protocols/debug_support.rs",
+          "bytes": 22007,
+          "sha256": "16f17179ef274ef45c65d2fc8ff5db1e2131d8b3b4c86b9b531926642009a468"
+        },
+        {
+          "file": "src/protocols/load_file.rs",
+          "upstreamFile": "src/protocols/load_file.rs",
+          "bytes": 607,
+          "sha256": "e8c845eb1812c3967bb026ef60ab40826e35e6fa3185007357b19311cef67eaf"
+        },
+        {
+          "file": "src/protocols/simple_network.rs",
+          "upstreamFile": "src/protocols/simple_network.rs",
+          "bytes": 5537,
+          "sha256": "fd12bd27444634064fe5e2308b0504d452b18092d5f6e0fcba2e35cc40998b54"
+        },
+        {
+          "file": "src/protocols/driver_diagnostics2.rs",
+          "upstreamFile": "src/protocols/driver_diagnostics2.rs",
+          "bytes": 951,
+          "sha256": "dcbcd95b327768d70637ded79140e609a36aa1369f16c58764c8d161d072e615"
+        },
+        {
+          "file": "src/protocols/ip4.rs",
+          "upstreamFile": "src/protocols/ip4.rs",
+          "bytes": 5405,
+          "sha256": "09290d2a5a2cafd2b834ce86b59917d0f25d7d16f4f329aeedc171a8147ebef7"
+        },
+        {
+          "file": "src/protocols/tcp4.rs",
+          "upstreamFile": "src/protocols/tcp4.rs",
+          "bytes": 5968,
+          "sha256": "90facae493a4a5ca192c45cc323528613398f076b5d4449ac9ad617a32217f4d"
+        },
+        {
+          "file": "src/protocols/shell.rs",
+          "upstreamFile": "src/protocols/shell.rs",
+          "bytes": 8134,
+          "sha256": "e9fb2ab62988067d13ee839c10aacf47d94f5e92c213e1670530fe1c472925f8"
+        },
+        {
+          "file": "src/protocols/disk_io2.rs",
+          "upstreamFile": "src/protocols/disk_io2.rs",
+          "bytes": 1310,
+          "sha256": "645a83979e91679036ebc90fd8ab584158055a6c8316aaf620300470aac4ba2d"
+        },
+        {
+          "file": "src/protocols/shell_parameters.rs",
+          "upstreamFile": "src/protocols/shell_parameters.rs",
+          "bytes": 504,
+          "sha256": "fb88c63822a14dc94e96f7912fa5409f68b669105fb81459b969ec066002e352"
+        },
+        {
+          "file": "src/protocols/hii_font.rs",
+          "upstreamFile": "src/protocols/hii_font.rs",
+          "bytes": 2300,
+          "sha256": "d8a418f8b0776cd2cce0c60b457f8c09b63aadd64e6f9ce75526ddc1c5c32b80"
+        },
+        {
+          "file": "src/protocols/load_file2.rs",
+          "upstreamFile": "src/protocols/load_file2.rs",
+          "bytes": 380,
+          "sha256": "5be9c5d501b4f10a44ba91448fce5d4a20c01eab9a8f7fb3c63eaa62cbb1c2f4"
+        },
+        {
+          "file": "src/protocols/disk_io.rs",
+          "upstreamFile": "src/protocols/disk_io.rs",
+          "bytes": 1043,
+          "sha256": "831e774ddd1a75839c5d89cd704c2d59bb0adce554eecdc8bb12e9569b7a8747"
+        },
+        {
+          "file": "src/protocols/mp_services.rs",
+          "upstreamFile": "src/protocols/mp_services.rs",
+          "bytes": 2947,
+          "sha256": "d98a27d29f835b011a09eafaf276dd921328dc7b676713c1c437f4adef5409a6"
+        },
+        {
+          "file": "src/protocols/rng.rs",
+          "upstreamFile": "src/protocols/rng.rs",
+          "bytes": 1915,
+          "sha256": "a9f4854fa54acab7e8638d37e9c0b71ce36d02fcdc37b2d43726ba9686e8a3a9"
+        },
+        {
+          "file": "src/protocols/timestamp.rs",
+          "upstreamFile": "src/protocols/timestamp.rs",
+          "bytes": 761,
+          "sha256": "ea8e5ed87c9fce83c037038bdee5daf92946631cc41774b288e6dfc5811cb64f"
+        },
+        {
+          "file": "src/protocols/driver_family_override.rs",
+          "upstreamFile": "src/protocols/driver_family_override.rs",
+          "bytes": 620,
+          "sha256": "42ae2f96a94ea516f9696162d12e65613f4acc3cb78831be22d868846574d231"
+        },
+        {
+          "file": "src/protocols/device_path_from_text.rs",
+          "upstreamFile": "src/protocols/device_path_from_text.rs",
+          "bytes": 721,
+          "sha256": "9a4bb364b57e3dc39b40b93e2096e82a10b3251643e81de9f2c8abd40e705005"
+        },
+        {
+          "file": "src/protocols/device_path_to_text.rs",
+          "upstreamFile": "src/protocols/device_path_to_text.rs",
+          "bytes": 805,
+          "sha256": "b2b1325aed4a4fcf142fae8208308590f2fa53eea999bb1bf22f592bf25109eb"
+        },
+        {
+          "file": "src/protocols/file.rs",
+          "upstreamFile": "src/protocols/file.rs",
+          "bytes": 4774,
+          "sha256": "a4136bedb02272296b2246a9b4bee1096456d4c2e078bed5d1330c77d8666a6d"
+        },
+        {
+          "file": "src/protocols/driver_binding.rs",
+          "upstreamFile": "src/protocols/driver_binding.rs",
+          "bytes": 1166,
+          "sha256": "60bf714b8bb5d2ed183335e1d745a7150eb59d0d59241eb29251682ec1224434"
+        },
+        {
+          "file": "src/protocols/service_binding.rs",
+          "upstreamFile": "src/protocols/service_binding.rs",
+          "bytes": 540,
+          "sha256": "7c3b7c4256499451efc922d00f021479ae743706b5ed36c86aaf55c225612675"
+        },
+        {
+          "file": "src/protocols/absolute_pointer.rs",
+          "upstreamFile": "src/protocols/absolute_pointer.rs",
+          "bytes": 1977,
+          "sha256": "b486324e1d2e352ca15e865afe97132a4b260609541f327c041bc947b2ddcd09"
+        },
+        {
+          "file": "src/protocols/udp6.rs",
+          "upstreamFile": "src/protocols/udp6.rs",
+          "bytes": 3511,
+          "sha256": "806ed1cbd53874f8a171aa3f86fdd40f2fcaa493dc2eadb0c286d8e4d67078e8"
+        },
+        {
+          "file": "src/protocols/hii_database.rs",
+          "upstreamFile": "src/protocols/hii_database.rs",
+          "bytes": 10545,
+          "sha256": "4af0d8ab357faffd568c12f2ce8df518dd3e186c1da980fbe2198f20e3ce0ac5"
+        },
+        {
+          "file": "src/protocols/simple_file_system.rs",
+          "upstreamFile": "src/protocols/simple_file_system.rs",
+          "bytes": 640,
+          "sha256": "019910e8f5c44ba6a98ff9848eafa31e05c32833a69fbee108f2dd322bdb1748"
+        },
+        {
+          "file": "src/protocols/hii_font_ex.rs",
+          "upstreamFile": "src/protocols/hii_font_ex.rs",
+          "bytes": 2876,
+          "sha256": "f856de80e759a9c503ce5d3cca5092ec12739ab0b157f4bac8819b5275b730e9"
+        },
+        {
+          "file": "src/protocols/block_io.rs",
+          "upstreamFile": "src/protocols/block_io.rs",
+          "bytes": 1870,
+          "sha256": "7fc213e8c07897b9318982e1d1f8b7c492ce0c881c4cd1d38d3eb91e590585ed"
+        },
+        {
+          "file": "src/protocols/hii_string.rs",
+          "upstreamFile": "src/protocols/hii_string.rs",
+          "bytes": 1804,
+          "sha256": "e8e725fae9860fdcdd777a0b99e48b7e4a5f5f464827414bb0aeed139ea5b993"
+        },
+        {
+          "file": "src/protocols/memory_attribute.rs",
+          "upstreamFile": "src/protocols/memory_attribute.rs",
+          "bytes": 992,
+          "sha256": "1aa7a99ed6fd268e1921dc073634cf9346759c048f5c90bef2928ac27e56a125"
+        },
+        {
+          "file": "src/protocols/shell_dynamic_command.rs",
+          "upstreamFile": "src/protocols/shell_dynamic_command.rs",
+          "bytes": 793,
+          "sha256": "e13f152c2ca57988d1b2b476b45cd6e6dc899e76359ecb2d8e04aeb55ca480ca"
+        },
+        {
+          "file": "src/protocols/managed_network.rs",
+          "upstreamFile": "src/protocols/managed_network.rs",
+          "bytes": 4139,
+          "sha256": "f1acc8d727fa9a1fba7b376ed093c129dd8fddc8d164ca59c201e37f276e0525"
+        },
+        {
+          "file": "src/protocols/decompress.rs",
+          "upstreamFile": "src/protocols/decompress.rs",
+          "bytes": 872,
+          "sha256": "d10500f1f155ade02164e87c42ea81e7a767f20888a1f6ef189291492196ddbc"
+        },
+        {
+          "file": "src/protocols/pci_io.rs",
+          "upstreamFile": "src/protocols/pci_io.rs",
+          "bytes": 5854,
+          "sha256": "4b7ad8d7b9ee0d5e50e09b6ca12467ec4b43dfb3e455cfdd1e6e10617e26d171"
+        },
+        {
+          "file": "src/protocols/udp4.rs",
+          "upstreamFile": "src/protocols/udp4.rs",
+          "bytes": 4027,
+          "sha256": "bc85ba588df857a233132c42b7fb3418acb6d89581a5b4ab2d6156e18bb17547"
+        },
+        {
+          "file": "src/protocols/loaded_image.rs",
+          "upstreamFile": "src/protocols/loaded_image.rs",
+          "bytes": 1075,
+          "sha256": "64447c64a0a4ac3b79263bf2564ff1a930b2424ca2fd93e37d714c16c31a7205"
+        },
+        {
+          "file": "src/protocols/tcp6.rs",
+          "upstreamFile": "src/protocols/tcp6.rs",
+          "bytes": 5311,
+          "sha256": "cf99e4cb9cadcd9ea4ef349afbb343090cae71a1324bb4e7812834f465a5b8c6"
+        },
+        {
+          "file": "src/protocols/device_path.rs",
+          "upstreamFile": "src/protocols/device_path.rs",
+          "bytes": 2000,
+          "sha256": "1a8c897f8e392fd7fe60d829b7852d22dd847f5f64bf1382e58e7776d9a176a2"
+        },
+        {
+          "file": "src/protocols/simple_text_output.rs",
+          "upstreamFile": "src/protocols/simple_text_output.rs",
+          "bytes": 2303,
+          "sha256": "835f5ec786c1a688384b3280dcc5f75383f7822938b9ea16c9e9b802a183d293"
+        },
+        {
+          "file": "src/protocols/platform_driver_override.rs",
+          "upstreamFile": "src/protocols/platform_driver_override.rs",
+          "bytes": 1596,
+          "sha256": "5eb7cbc2609b0369cf380fa54be963f331124cae3fc5fd19fe75212dba4d3d9c"
+        },
+        {
+          "file": "src/protocols/simple_text_input_ex.rs",
+          "upstreamFile": "src/protocols/simple_text_input_ex.rs",
+          "bytes": 2585,
+          "sha256": "b9514fe34f105dc88b9241c88adeefc18e33cbd692acc164fa0a25dbaee24c6d"
+        },
+        {
+          "file": "src/protocols/device_path_utilities.rs",
+          "upstreamFile": "src/protocols/device_path_utilities.rs",
+          "bytes": 2337,
+          "sha256": "36960de844fcf2634a9180ffd621f0b9771ffb4acc364d74c34680bbf58ee224"
+        },
+        {
+          "file": "src/protocols/hii_package_list.rs",
+          "upstreamFile": "src/protocols/hii_package_list.rs",
+          "bytes": 478,
+          "sha256": "6bb29d076697bb3b672913b98f55995f9efcba830b4ab6bfed29bd8402aa70ab"
+        },
+        {
+          "file": "src/protocols/simple_text_input.rs",
+          "upstreamFile": "src/protocols/simple_text_input.rs",
+          "bytes": 970,
+          "sha256": "673944368289c1f11313944416512169a461a8703cef039e50e1414e291152b1"
+        },
+        {
+          "file": "src/protocols/loaded_image_device_path.rs",
+          "upstreamFile": "src/protocols/loaded_image_device_path.rs",
+          "bytes": 393,
+          "sha256": "66e8fe3477785dadf96401da10e203ba729e54d7eddedaffc4d17acc9a0daf7f"
+        },
+        {
+          "file": "src/protocols/debugport.rs",
+          "upstreamFile": "src/protocols/debugport.rs",
+          "bytes": 898,
+          "sha256": "abe5b09e2192e6b8290205538947a79f433529ba2bb57708f74ea2b6f4172f6b"
+        },
+        {
+          "file": "src/protocols/ip6.rs",
+          "upstreamFile": "src/protocols/ip6.rs",
+          "bytes": 7315,
+          "sha256": "511de9f36af4c320f74e424c64433a70f1bd66e8b6fc9daa0e1744a0b46b1a5d"
+        },
+        {
+          "file": "README.md",
+          "upstreamFile": "README.md",
+          "bytes": 2919,
+          "sha256": "420f65fec3ba2e89d49da51b222d2881d26959037a7b7d3794143db4bd4627b1"
+        },
+        {
+          "file": "NEWS.md",
+          "upstreamFile": "NEWS.md",
+          "bytes": 11669,
+          "sha256": "e815ccc6fb453ed64d5e1b73fb4ca6204a3f8f65e3ab0afdb86da65b5209e33d"
+        },
+        {
+          "file": "examples/gop-query.rs",
+          "upstreamFile": "examples/gop-query.rs",
+          "bytes": 6711,
+          "sha256": "3257c55d6ae4572db1bfcaf20bc05990ea92d46c5d292eb99c278242f1007e2c"
+        },
+        {
+          "file": "examples/hello-world.rs",
+          "upstreamFile": "examples/hello-world.rs",
+          "bytes": 1896,
+          "sha256": "1a398f93a54bfddaab6ba3e0145cf70496266c44b9748a11ff569a9a18063bc4"
+        },
+        {
+          "file": "examples/freestanding.rs",
+          "upstreamFile": "examples/freestanding.rs",
+          "bytes": 1386,
+          "sha256": "0be5eb60397228306aa9f8afc533e32926d210205a7359e14da903159482416d"
+        },
+        {
+          "file": "Makefile",
+          "upstreamFile": "Makefile",
+          "bytes": 1650,
+          "sha256": "b445cfadd750b564ba8ef072754a4eed5aa127f12faa6e5b15a35b748d28b6fb"
+        },
+        {
+          "file": "Cargo.toml.orig",
+          "upstreamFile": "Cargo.toml",
+          "bytes": 1107,
+          "sha256": "b8e89c393831c2161b6d390bd40422910ac34f02903ad39edd85ec38d4513fef"
+        },
+        {
+          "file": ".github/workflows/publish.yml",
+          "upstreamFile": ".github/workflows/publish.yml",
+          "bytes": 808,
+          "sha256": "431c68b9d566180134e8771ea9cb9339d72ec77c3010b4cedfd423e271dc7386"
+        },
+        {
+          "file": ".github/workflows/rust-tests.yml",
+          "upstreamFile": ".github/workflows/rust-tests.yml",
+          "bytes": 3190,
+          "sha256": "ca7ba173da0a6510676770b103119ce57029d424afe9e1027541d529af6c7f3f"
+        }
+      ],
+      "packagingMetadata": [
+        {
+          "file": ".cargo_vcs_info.json",
+          "reason": "Cargo packaging metadata"
+        },
+        {
+          "file": "Cargo.toml",
+          "reason": "Cargo packaging metadata"
+        },
+        {
+          "file": "Cargo.lock",
+          "sha256": "78ff5baf710cdea584efe5a5178a658f368a4de740bd53d8733347d004767c4c",
+          "reason": "Packaged lockfile absent upstream; not a source match"
+        }
+      ],
+      "notices": [
+        {
+          "file": "supplemental-notices/rust-vendor/r-efi-6.0.0/AUTHORS.txt",
+          "bytes": 3733,
+          "sha256": "d027e91dbc9cdbb2f1190068e498bd6b61cff022b6a032b191021ba658d96111",
+          "source": {
+            "source": "r-efi",
+            "path": "AUTHORS"
+          }
+        }
+      ]
+    },
+    {
+      "package": "selectors-0.40.0",
+      "basis": "byte-matched-fixed-upstream",
+      "source": "selectors",
+      "matchedFiles": 19,
+      "matchedSource": [
+        {
+          "file": "context.rs",
+          "upstreamFile": "selectors/context.rs",
+          "bytes": 17280,
+          "sha256": "ae29c12c063fcfd4f1b121d84688a2c4d16291d6247a0e03f104e57a6361d575"
+        },
+        {
+          "file": "lib.rs",
+          "upstreamFile": "selectors/lib.rs",
+          "bytes": 643,
+          "sha256": "d54c6e13e9e952dac17d209171df8657e3cae93beaddace4906150cdec8d02e9"
+        },
+        {
+          "file": "tree.rs",
+          "upstreamFile": "selectors/tree.rs",
+          "bytes": 6347,
+          "sha256": "257a2b30dcdd07bcf0d2519301c4e0678b8ae1a0ba22ad122a7a9132027b62ee"
+        },
+        {
+          "file": "nth_index_cache.rs",
+          "upstreamFile": "selectors/nth_index_cache.rs",
+          "bytes": 3176,
+          "sha256": "2f4e94a1010c867ce4b96619e90f1574449769fc5f3f419a2b84e4613d4ab39c"
+        },
+        {
+          "file": "matching.rs",
+          "upstreamFile": "selectors/matching.rs",
+          "bytes": 57248,
+          "sha256": "3a12424ee5d63fa81d6b5348d1b7d2688c393ac2be300b4e3f54170a0aa1826c"
+        },
+        {
+          "file": "CHANGES.md",
+          "upstreamFile": "selectors/CHANGES.md",
+          "bytes": 184,
+          "sha256": "582a5cbd17faa7ebecf4d43d360bc67f8ee4cc419d056336a0dc64a1c8a1ad02"
+        },
+        {
+          "file": "attr.rs",
+          "upstreamFile": "selectors/attr.rs",
+          "bytes": 6686,
+          "sha256": "cfb9ba3ae47538a05b218ed63cc1360ebcf7ba448cb910f2af638f66244c1ae6"
+        },
+        {
+          "file": "build.rs",
+          "upstreamFile": "selectors/build.rs",
+          "bytes": 1446,
+          "sha256": "36ba09a8d2089d0cae8e310829ecf0e94bcbaa87e775a6578c7d2f0459a5b6ca"
+        },
+        {
+          "file": "builder.rs",
+          "upstreamFile": "selectors/builder.rs",
+          "bytes": 16711,
+          "sha256": "be4ce2818710343d2f6841a78013a26c86ca72d8ca62e68f8b580435a92bfc19"
+        },
+        {
+          "file": "sink.rs",
+          "upstreamFile": "selectors/sink.rs",
+          "bytes": 950,
+          "sha256": "34d4cd4127a6e4979eba11f8e6c41dbc527c0a996be78bd2e3167916c025a04b"
+        },
+        {
+          "file": "README.md",
+          "upstreamFile": "selectors/README.md",
+          "bytes": 1171,
+          "sha256": "74030a4dc8cf91e4c7d8eee9cfaff241860671724b70a346d74e3a997ebcf9ab"
+        },
+        {
+          "file": "bloom.rs",
+          "upstreamFile": "selectors/bloom.rs",
+          "bytes": 11810,
+          "sha256": "3ce89fe5366a0f3e493ad00cdca426be1d4cdd8fa9d3e995759cb794eb794f33"
+        },
+        {
+          "file": "relative_selector/cache.rs",
+          "upstreamFile": "selectors/relative_selector/cache.rs",
+          "bytes": 2743,
+          "sha256": "c6460f5db8c74421af0890c4c69119450397258f64be169c91d0320e2d8626f4"
+        },
+        {
+          "file": "relative_selector/mod.rs",
+          "upstreamFile": "selectors/relative_selector/mod.rs",
+          "bytes": 238,
+          "sha256": "29e305635f471d8467a6eca83ef83dcbda769ecc62976a708c98afa418ab76a6"
+        },
+        {
+          "file": "relative_selector/filter.rs",
+          "upstreamFile": "selectors/relative_selector/filter.rs",
+          "bytes": 6078,
+          "sha256": "7ea15f5d310fca2254ac36989bfeee06dd0e9897ccec0b886b75b550e0225177"
+        },
+        {
+          "file": "parser.rs",
+          "upstreamFile": "selectors/parser.rs",
+          "bytes": 179434,
+          "sha256": "ec2d873871b9af4fe1ab34c8e151f9a539bd15ad34964d1f150515899c2d3032"
+        },
+        {
+          "file": "Cargo.toml.orig",
+          "upstreamFile": "selectors/Cargo.toml",
+          "bytes": 868,
+          "sha256": "db73828f4113fa8204f173e5b42b505e2bb1d800e88e83734944796590fbcb1f"
+        },
+        {
+          "file": "kleene_value.rs",
+          "upstreamFile": "selectors/kleene_value.rs",
+          "bytes": 3577,
+          "sha256": "1932450194f7114d89151a09efa79130f34961e2556fb79b92d4c5e174adb823"
+        },
+        {
+          "file": "visitor.rs",
+          "upstreamFile": "selectors/visitor.rs",
+          "bytes": 4884,
+          "sha256": "3b39f678c2f89c720d2d4fe9bb9064e283609ed49c190cc5a657705522f91dfd"
+        }
+      ],
+      "packagingMetadata": [
+        {
+          "file": ".cargo_vcs_info.json",
+          "reason": "Cargo packaging metadata"
+        },
+        {
+          "file": "Cargo.toml",
+          "reason": "Cargo packaging metadata"
+        },
+        {
+          "file": "Cargo.lock",
+          "sha256": "95d39f59105e5e4bddd756e1a587c60bb004b4ff91a6af78afccbb31f6a0d3c4",
+          "reason": "Packaged lockfile absent upstream; not a source match"
+        }
+      ],
+      "notices": [
+        {
+          "file": "supplemental-notices/rust-vendor/selectors-0.40.0/selectors/lib.rs.txt",
+          "bytes": 206,
+          "sha256": "766674381e88a468d55e07de3596987391cf0e8beebe51baf4fddf11078785b3",
+          "source": {
+            "source": "selectors",
+            "path": "selectors/lib.rs"
+          }
+        },
+        {
+          "file": "supplemental-notices/standard-license-texts/MPL-2.0.txt",
+          "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MPL-2.0.txt",
+          "bytes": 16727,
+          "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+          "role": "standard-license-text-not-an-upstream-copyright-notice"
+        }
+      ]
+    },
+    {
+      "package": "winapi-i686-pc-windows-gnu-0.4.0",
+      "basis": "byte-matched-registry-binding",
+      "matchedFiles": 1390,
+      "notices": [
+        {
+          "file": "rust-upstream-notices/winapi-i686-pc-windows-gnu-0.4.0/LICENSE-APACHE",
+          "bytes": 11357,
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+        },
+        {
+          "file": "rust-upstream-notices/winapi-i686-pc-windows-gnu-0.4.0/LICENSE-MIT",
+          "bytes": 1068,
+          "sha256": "5b19674a1db628a475850a131956ed49521b744e3dda8f5a94141f9aba681219"
+        }
+      ]
+    },
+    {
+      "package": "winapi-x86_64-pc-windows-gnu-0.4.0",
+      "basis": "byte-matched-registry-binding",
+      "matchedFiles": 1419,
+      "notices": [
+        {
+          "file": "rust-upstream-notices/winapi-x86_64-pc-windows-gnu-0.4.0/LICENSE-APACHE",
+          "bytes": 11357,
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+        },
+        {
+          "file": "rust-upstream-notices/winapi-x86_64-pc-windows-gnu-0.4.0/LICENSE-MIT",
+          "bytes": 1068,
+          "sha256": "5b19674a1db628a475850a131956ed49521b744e3dda8f5a94141f9aba681219"
+        }
+      ]
+    }
+  ],
+  "moduleReview": {
+    "stage": "50-libjxl",
+    "archiveSha256": "4118e0ca9d4f9271c5db1daab84aeb3bc70905b66c997c81a5979a50c73de34f",
+    "cmakeAndPreparationInputs": [
+      {
+        "file": "lib/jxl_cms.cmake",
+        "bytes": 2751,
+        "sha256": "fd49b54c363665db7b1cd3fc33394e7a0c8325233d667f0ef1b5495e027febf9"
+      },
+      {
+        "file": "lib/jxl_benchmark.cmake",
+        "bytes": 1329,
+        "sha256": "9c61c4ea43049007cbdfa05509b972ceb9965729d0a72700db685cb0ffc08634"
+      },
+      {
+        "file": "lib/jxl_tests.cmake",
+        "bytes": 3125,
+        "sha256": "814e4c109654e75a746d7c212f4da76fd20550fb4a925811e8f8d332450afb25"
+      },
+      {
+        "file": "lib/jxl_lists.cmake",
+        "bytes": 14005,
+        "sha256": "40065dce175d6575e0d9a356662679d106c228df724fb058513cc62bdcd495fc"
+      },
+      {
+        "file": "lib/CMakeLists.txt",
+        "bytes": 6437,
+        "sha256": "db4913096a9ab8f1f187398f2614c7b045ab3213858e183c20d72aca1fa486a5"
+      },
+      {
+        "file": "lib/jxl_extras.cmake",
+        "bytes": 6349,
+        "sha256": "a7d7ac13266f6d55c1be1f9e31c09c55234e7b9d22bef3b6f1a9f6aaa7196e8a"
+      },
+      {
+        "file": "lib/jxl_threads.cmake",
+        "bytes": 3348,
+        "sha256": "cfdfa74fbb8af5a23f196bed2538557f00ef93c8c76d512cfce7040fd7e01e3e"
+      },
+      {
+        "file": "lib/jxl.cmake",
+        "bytes": 10873,
+        "sha256": "6af7b0cd05b6a29ed2b8adfdb5cfc8148c095cf55e3ed7c43aa780624da1a5b8"
+      },
+      {
+        "file": "plugins/mime/CMakeLists.txt",
+        "bytes": 233,
+        "sha256": "aa2360f973e722f9f4e40120289a02a50e277146bbacd4b032c498da2e6439ea"
+      },
+      {
+        "file": "plugins/CMakeLists.txt",
+        "bytes": 521,
+        "sha256": "023c974e3c2e7e70a3152a9af2d92fdd10f95896e028a77e47543e4777aed6e3"
+      },
+      {
+        "file": "plugins/gdk-pixbuf/CMakeLists.txt",
+        "bytes": 3691,
+        "sha256": "375a333e53283a48255183e628a67a0ed3d88ecd407292ce5b1fcbb5e934ec2c"
+      },
+      {
+        "file": "ci.sh",
+        "bytes": 52984,
+        "sha256": "76447901538a462d0d44ea325ceccd611883757f6a66a257cf5294dee2a044c9"
+      },
+      {
+        "file": "deps.sh",
+        "bytes": 2991,
+        "sha256": "0010d52a01c91f1159d8212cfd6b1788a94845f09bedb90ab5efc19a496d20ee"
+      },
+      {
+        "file": "cmake/FindBrotli.cmake",
+        "bytes": 2674,
+        "sha256": "7fc9c30dda913c46ed1ab9fac7525847341bc1dd51a4908ff3139e9ccc5a67ac"
+      },
+      {
+        "file": "cmake/FindLCMS2.cmake",
+        "bytes": 2416,
+        "sha256": "84b419ab8b73e9b4c9d7c765acda699f00ae502f5aabc6f8cf71b5d409311878"
+      },
+      {
+        "file": "cmake/FindHWY.cmake",
+        "bytes": 2953,
+        "sha256": "1dba48cc97d9ada2000d485c5193fe559e314232dc9363efb5f0be6d2b58c53a"
+      },
+      {
+        "file": "cmake/FindAtomics.cmake",
+        "bytes": 1699,
+        "sha256": "41dbd52dca0f30e05fca9a55592ff830b1097817cddf2be5077eac1f00318ebb"
+      },
+      {
+        "file": "third_party/lcms2.cmake",
+        "bytes": 2281,
+        "sha256": "0410110f59ec6b0cda75f5c9e9b02bf6bced4e1c1e8df83f90f430fa945f4332"
+      },
+      {
+        "file": "third_party/testing.cmake",
+        "bytes": 2686,
+        "sha256": "508a24ff74746e64532a4857e64506d553d770ea2dba594da8ff8f1f30c10dc1"
+      },
+      {
+        "file": "third_party/highway/cmake/FindAtomics.cmake",
+        "bytes": 1808,
+        "sha256": "35f86b9832bff2cb8226c92c9c7d1c640e937a181088d19387a38729b6b6f382"
+      },
+      {
+        "file": "third_party/highway/run_tests.sh",
+        "bytes": 5482,
+        "sha256": "acbca1b52afd0fbda612d0a03b37e3ba7a7eb305c25232e78c6ca2118a816cbe"
+      },
+      {
+        "file": "third_party/highway/docs/buildDocs.sh",
+        "bytes": 4795,
+        "sha256": "ec70929235c546577606bb846a055a0e7efdcd9c4214fb386dfe79e783d956e6"
+      },
+      {
+        "file": "third_party/highway/CMakeLists.txt",
+        "bytes": 26738,
+        "sha256": "99d47f7cdc6b98ca9458f1dbdc182f9338afaeee2e3b1f39e2955c98e7ce4532"
+      },
+      {
+        "file": "third_party/sjpeg.cmake",
+        "bytes": 1214,
+        "sha256": "342572520a288246e9a3337f3d73f5e1635a204f5a0562f09fc0b631fc591d4d"
+      },
+      {
+        "file": "third_party/CMakeLists.txt",
+        "bytes": 8203,
+        "sha256": "629222e0bef67216891cb06c119cbdde3af151f4ab644afba21a48841690b615"
+      },
+      {
+        "file": "third_party/skcms.cmake",
+        "bytes": 2918,
+        "sha256": "5785529509296e833e0e5b0cb5720fbe25a325bbe3ebde557b53f7b0c5e0a3dc"
+      },
+      {
+        "file": ".gitmodules",
+        "bytes": 1045,
+        "sha256": "4e56aaf545cd1ff5ebfe891ee689ff92de99c42141a3a83074f2ca80e1faa464"
+      },
+      {
+        "file": "CMakeLists.txt",
+        "bytes": 20514,
+        "sha256": "a01eb54ed6c4191cae69d8f664c5c9a1359dc1b6afdae0d13220fc2068cfac66"
+      },
+      {
+        "file": "examples/examples.cmake",
+        "bytes": 729,
+        "sha256": "77a47b13cc45cc5bda8c312834865bcb301cbf421eba66475eeb88c1088a6b57"
+      },
+      {
+        "file": "examples/CMakeLists.txt",
+        "bytes": 955,
+        "sha256": "07a1da50affe6e69978355f2731570f54b2794c35ecf15e64330df00a37b522e"
+      },
+      {
+        "file": "doc/CMakeLists.txt",
+        "bytes": 2034,
+        "sha256": "1b28f487c2a001bbc1ef6592375d8b51d37c91f30e64d8cf4301d8582af0d6f3"
+      },
+      {
+        "file": "bash_test.sh",
+        "bytes": 9514,
+        "sha256": "0e7c80440355569140019eb5804942b47650f7a961594f96ab79d5c0e8892890"
+      },
+      {
+        "file": "tools/comparison_viewer/mac/CMakeLists.txt",
+        "bytes": 589,
+        "sha256": "84c9a0341853015e7b66691cea11ef0c5acc824fd329c52a9afc464ef665e7b8"
+      },
+      {
+        "file": "tools/comparison_viewer/CMakeLists.txt",
+        "bytes": 1882,
+        "sha256": "ecbca324d2957528eb383542f2f6e9c10c3d1154260a31d3bc6f6f395dd043e3"
+      },
+      {
+        "file": "tools/benchmark/hm/decode.sh",
+        "bytes": 2253,
+        "sha256": "0bceb5e837482ed1689ffe5e051484766d8b53ead8cfce18e0f68e0497277d21"
+      },
+      {
+        "file": "tools/benchmark/hm/encode.sh",
+        "bytes": 2093,
+        "sha256": "cd5ee788d0cab86e557bbec486872f28e471a60af7b7cefda2ae5d6542f88917"
+      },
+      {
+        "file": "tools/benchmark/metrics/vmaf.sh",
+        "bytes": 1633,
+        "sha256": "1d3fab8c38f3b4c6c61af1e15626c5364f75d08881aa7bc89768a39940f4fc22"
+      },
+      {
+        "file": "tools/benchmark/metrics/pupsnr.sh",
+        "bytes": 371,
+        "sha256": "5d51e5011de27426246106c8745aa47a269a9395f1155ee13ca62815675c007a"
+      },
+      {
+        "file": "tools/benchmark/metrics/mrse.sh",
+        "bytes": 1025,
+        "sha256": "9fad53cd910bc030288880a5c54c17de855d149fa889525b40aa9be84bdcb440"
+      },
+      {
+        "file": "tools/benchmark/metrics/hdr_plots.sh",
+        "bytes": 411,
+        "sha256": "c0aa25f131126fe86b32c182b9837a967e3b83dad8ecd93b4c83cb9f87dc5cbf"
+      },
+      {
+        "file": "tools/benchmark/metrics/run_all_sdr_metrics.sh",
+        "bytes": 1070,
+        "sha256": "dd8edef46bfe0169482e5d08c45ab67861b1e133f87672f14946ea7aa59f80b4"
+      },
+      {
+        "file": "tools/benchmark/metrics/run_all_hdr_metrics.sh",
+        "bytes": 678,
+        "sha256": "57b6366d2def170ffa239f237bfa143313ea0a2891930911ef1215a953f681d4"
+      },
+      {
+        "file": "tools/benchmark/metrics/prepare_metrics.sh",
+        "bytes": 1586,
+        "sha256": "4eb07e5c5b3ad035fa8fe480fa290cb08edbcb1bdc45f06e53e70d33a0b3bf9a"
+      },
+      {
+        "file": "tools/benchmark/metrics/compute_octave_metric.sh",
+        "bytes": 1126,
+        "sha256": "e7dadee2fbfe42c9b08fe634a4b3627d7fbedaf9c1203b9744ad5c64eb5ae8f3"
+      },
+      {
+        "file": "tools/benchmark/metrics/sdr_plots.sh",
+        "bytes": 411,
+        "sha256": "8743e9f14697ad7d24705fe809d1895ec79cd1672350d38678dd8bf012775923"
+      },
+      {
+        "file": "tools/benchmark/metrics/hdrvdp.sh",
+        "bytes": 371,
+        "sha256": "b1a086b907c7e8673ebf40b4cc04b8a3c480d0f170d2a3fe6a8bf91128eebe8b"
+      },
+      {
+        "file": "tools/benchmark/metrics/pussim.sh",
+        "bytes": 371,
+        "sha256": "300a1a789e4dcaa6d0368013c88c4d7da42803de1954b1292fbc9f1d3df8ad49"
+      },
+      {
+        "file": "tools/benchmark/metrics/iqa_wrapper.sh",
+        "bytes": 278,
+        "sha256": "e62836634b38ed129d6b28f2463fe0512766ad1784b73a67c747e662063aee1d"
+      },
+      {
+        "file": "tools/benchmark/metrics/ssimulacra.sh",
+        "bytes": 318,
+        "sha256": "21b4f3e2a35df5b39ce4638d20359005aab997084e67f4630d6d682801a09c5d"
+      },
+      {
+        "file": "tools/viewer/CMakeLists.txt",
+        "bytes": 919,
+        "sha256": "c2e65fed7d23f6fb04d8f342b4d8388b73831b178eefdbb7f5c120b05f9592db"
+      },
+      {
+        "file": "tools/conformance/tooling_test.sh",
+        "bytes": 1521,
+        "sha256": "3c648ff9d9c4e040abc3c4f090175b6afea2369714aa3f647920df146af7206b"
+      },
+      {
+        "file": "tools/conformance/CMakeLists.txt",
+        "bytes": 813,
+        "sha256": "843edba048feaffe9cfce8af3dc499ba46ef6b07bf1d9177ca413d53fa3f5a60"
+      },
+      {
+        "file": "tools/wasm_demo/CMakeLists.txt",
+        "bytes": 2002,
+        "sha256": "80696f2226a77410955f9fbbfd1749a20baee3bfb90097a0437f8013199bb286"
+      },
+      {
+        "file": "tools/scripts/roundtrip_test.sh",
+        "bytes": 5148,
+        "sha256": "cc2579d168173619f5d43892f988bd221c7ba5964289a51f17b3c15bff4d3ae8"
+      },
+      {
+        "file": "tools/scripts/jxl-eval.sh",
+        "bytes": 3060,
+        "sha256": "565af90fbb07408a45dbf273a76d177fda4ff0585afee1991dde18c73605bce8"
+      },
+      {
+        "file": "tools/scripts/progressive_sizes.sh",
+        "bytes": 758,
+        "sha256": "b55669c3ad15362e4050d765ddaa214f93d0e9eb626b567cda22f0c3c0f342c4"
+      },
+      {
+        "file": "tools/scripts/ossfuzz-build.sh",
+        "bytes": 2008,
+        "sha256": "e95a106376f6e64e0dd412b217b7f33465ce3ced3d04a1cb830a564a0fa16973"
+      },
+      {
+        "file": "tools/scripts/fix_headers.sh",
+        "bytes": 1076,
+        "sha256": "16517729561f34c4e5a182ddd69669dd280379d2ec422b73442b49258304636b"
+      },
+      {
+        "file": "tools/scripts/reference_zip.sh",
+        "bytes": 1806,
+        "sha256": "bd2e2be3fbf93cfe5fc1c82874f44304bb9aee8608fa597cba628af5a17c4b92"
+      },
+      {
+        "file": "tools/scripts/install_deps.sh",
+        "bytes": 3123,
+        "sha256": "23e5cdd092afcc0dd1ac1d1f352dd96c626487e5abc6338d5409caa562499fcb"
+      },
+      {
+        "file": "tools/CMakeLists.txt",
+        "bytes": 17574,
+        "sha256": "993bd2a32a6fcc297a60bb5ba234a704f07d93356b62af2c6b753e650c7b33c8"
+      },
+      {
+        "file": "tools/fast_lossless/build-android.sh",
+        "bytes": 1058,
+        "sha256": "45871001ed00249e6e14fc7c0f968c23bc296622617d96b8a0ea1b84a6d35e9f"
+      },
+      {
+        "file": "tools/fast_lossless/build.sh",
+        "bytes": 1012,
+        "sha256": "489bd90989426b580e688be5ac9026417c78c803fa333ed66b30d8771c80cebc"
+      },
+      {
+        "file": "tools/fast_lossless/cross_compile_aarch64.sh",
+        "bytes": 982,
+        "sha256": "452be9895d1bfeb4bcd100e88ea54ba1a38f5e1f7d2e293eb3bdf6441f413ff2"
+      },
+      {
+        "file": "tools/demo_vardct_select.sh",
+        "bytes": 2437,
+        "sha256": "5c9adc3c6a8693d2b50baf44edb36ac271edaad799074630ad7e3c3719fc232f"
+      },
+      {
+        "file": "tools/git_version.cmake",
+        "bytes": 1110,
+        "sha256": "763e4dd9671150e5dd40c621fda3a90fe9b3615bed7ce1942b8a4c6e3ded29d8"
+      },
+      {
+        "file": "tools/flicker_test/CMakeLists.txt",
+        "bytes": 857,
+        "sha256": "0bb5e4753a0efa85264fdb41aaec02b8673424ab5cf3a3f49378bb7eab316770"
+      }
+    ],
+    "references": [
+      "deps.sh",
+      ".gitmodules",
+      "tools/scripts/install_deps.sh"
+    ],
+    "conclusion": "libjpeg-turbo is not a selected CMake input; the pinned recipe initializes highway only and invokes neither deps.sh nor tools/scripts/install_deps.sh. Documentation/CI packages do not establish a linked dependency."
+  },
+  "officialLicenseTexts": [
+    {
+      "file": "supplemental-notices/gcc-runtime/COPYING.RUNTIME",
+      "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/releases/gcc-14.2.0/COPYING.RUNTIME",
+      "bytes": 3324,
+      "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74"
+    },
+    {
+      "file": "supplemental-notices/gcc-runtime/COPYING3",
+      "url": "https://raw.githubusercontent.com/gcc-mirror/gcc/releases/gcc-14.2.0/COPYING3",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "file": "supplemental-notices/gcc-runtime/GCC-RUNTIME-LIBRARY-EXCEPTION.html",
+      "url": "https://www.gnu.org/licenses/gcc-exception-3.1.html",
+      "bytes": 15747,
+      "sha256": "986a5e64105f19e3e2ef1530fd1264b16807f8deadf56d6e826bbacf3edd4523"
+    },
+    {
+      "file": "supplemental-notices/standard-license-texts/MIT.txt",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MIT.txt",
+      "bytes": 1078,
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    },
+    {
+      "file": "supplemental-notices/standard-license-texts/MPL-2.0.txt",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/MPL-2.0.txt",
+      "bytes": 16727,
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+    }
+  ]
+}

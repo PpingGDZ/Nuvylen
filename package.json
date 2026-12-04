@@ -18,6 +18,7 @@
     "test:i18n": "node --test --test-isolation=none tests/i18n.test.mjs && node scripts/test-i18n-ui.mjs && node scripts/test-i18n-desktop.mjs",
     "i18n:installer": "node scripts/sync-installer-languages.mjs",
     "dist": "npm run engines:setup && node scripts/package-component-assets.mjs && npm run build && electron-builder --win zip nsis --x64 --publish never && node scripts/package-folder.mjs",
+    "dist:lite": "npm run build && electron-builder --config scripts/electron-builder-lite.cjs --win zip nsis --x64 --publish never",
     "engines:setup": "node scripts/setup-engines.mjs",
     "components:package": "npm run engines:setup && node scripts/package-component-assets.mjs",
     "engines:build": "node scripts/build-native-engine.mjs",
@@ -50,6 +51,7 @@
   "build": {
     "appId": "app.nuvylen.downloader",
     "productName": "Nuvylen",
+    "compression": "maximum",
     "electronLanguages": [
       "zh-CN",
       "zh-TW",
@@ -62,6 +64,24 @@
       "de"
     ],
     "afterPack": "scripts/after-pack.cjs",
+    "extraResources": [
+      {
+        "from": "resources/engines",
+        "to": "engines",
+        "filter": [
+          "N_m3u8DL-RE.exe",
+          "ffmpeg.exe",
+          "ffprobe.exe",
+          "avcodec-63.dll",
+          "avdevice-63.dll",
+          "avfilter-12.dll",
+          "avformat-63.dll",
+          "avutil-61.dll",
+          "swresample-7.dll",
+          "swscale-10.dll"
+        ]
+      }
+    ],
     "directories": {
       "output": "release"
     },

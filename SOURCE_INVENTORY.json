@@ -34,13 +34,13 @@
     },
     {
       "file": "README.en.md",
-      "bytes": 10863,
-      "sha256": "4e551a4154f0e8a428ace260844d4f50e2a4ea7fa67d9cdd4841eb062abd097d"
+      "bytes": 11366,
+      "sha256": "f2dd601a0c461fc40e0fff5e59198b1a30db21a706604bc7ce690b5bce9bbd17"
     },
     {
       "file": "README.md",
-      "bytes": 10122,
-      "sha256": "e844fa92cb98a4051d9d03a8cd03cf2b19dd98bd47a147bd36bb171314816e03"
+      "bytes": 10504,
+      "sha256": "ea5e12a4a790132afbcd49ea443bd63b5e8a26106c156de23f07735d17559428"
     },
     {
       "file": "SECURITY.md",
@@ -49,8 +49,8 @@
     },
     {
       "file": "THIRD_PARTY_NOTICES.md",
-      "bytes": 4036,
-      "sha256": "1515c90c46cf28368fb9ecad39e0833a0c9668a93eb8c2142937a4a34cb47bbb"
+      "bytes": 4302,
+      "sha256": "507c97619a05e35efae4e769089df7360501c6258aae58aedba4e1b6b30cc350"
     },
     {
       "file": "distribution/ffmpeg/BUILD_CACHE.md",
@@ -59,18 +59,43 @@
     },
     {
       "file": "distribution/ffmpeg/BUILD_STATE.md",
-      "bytes": 5258,
-      "sha256": "8e2741899c570830994d6247d6665163b47ef05c99e20d50887e6437752220a2"
+      "bytes": 4932,
+      "sha256": "d58fab8496096e4fb216b5b275e2a6da5f37168a0332725f699f03b0563dbeaf"
+    },
+    {
+      "file": "distribution/ffmpeg/FINAL_BUILD.json",
+      "bytes": 62717,
+      "sha256": "5aa41b21e8d6478460417508fc0e74f9bbd5ae51de887ae6030feb4f4249edee"
+    },
+    {
+      "file": "distribution/ffmpeg/LICENSE_REVIEW.json",
+      "bytes": 255064,
+      "sha256": "8e68cfdb7a03d4a70cfe98daec986049f07cd9a597ede917e727be6ff25f9e20"
     },
     {
       "file": "distribution/ffmpeg/MODULE_SCOPE.md",
-      "bytes": 7316,
-      "sha256": "902bacc3a505d6b660221383d4c7934ae2de1642435f8775e737bf4ed3bdf371"
+      "bytes": 7596,
+      "sha256": "ca78b8d66997d6cd5611c732f550e79e16d63989dcc4e66c63fa86ca85ae72c1"
+    },
+    {
+      "file": "distribution/ffmpeg/PREPARATION_AND_FINAL_BUILD.md",
+      "bytes": 2574,
+      "sha256": "14f774d43897e5332c70aa4a26e831d6d7ed75d9d2ed6c64e11fd2e2c9914a86"
     },
     {
       "file": "distribution/ffmpeg/README.md",
-      "bytes": 7853,
-      "sha256": "79ac2059926cc021ae54ebf60f42e89dd20659400e996d1f7b96cb97aec8e6dd"
+      "bytes": 4213,
+      "sha256": "a5ef3978bb3cdad29b08861ed43ca9c39b0cbb75720c4cd27f2020eed18c1a96"
+    },
+    {
+      "file": "distribution/ffmpeg/REBUILD.md",
+      "bytes": 6109,
+      "sha256": "9f7da5cc64544096528d6fd05482456a2aa16190d3a83578869aac9de9b4cd4f"
+    },
+    {
+      "file": "distribution/ffmpeg/RELEASE_NOTICE_INPUTS.json",
+      "bytes": 4798,
+      "sha256": "ab6c8669a79558b92fbcf185d18f20c7e3e3bcc24c18280ccca0f76d94797b6e"
     },
     {
       "file": "distribution/ffmpeg/RUST_NOTICE_BINDINGS.md",
@@ -78,14 +103,34 @@
       "sha256": "872564b87c2a5f7bb9fa6087e762910f0f3000e6fd33fee109c73edaf7c8a1de"
     },
     {
+      "file": "distribution/ffmpeg/RUST_RUNTIME.json",
+      "bytes": 47749,
+      "sha256": "cf1d54bea1512fc72dd55d449cf239806e27678a69896f6a60812667d9cf5174"
+    },
+    {
+      "file": "distribution/ffmpeg/RUST_RUNTIME.md",
+      "bytes": 2205,
+      "sha256": "53f78b647bea98678ed3c43187759bd27a1276eede7a56b2b4e72f5a774fea78"
+    },
+    {
       "file": "distribution/ffmpeg/SELECTED_SCOPE.json",
       "bytes": 313583,
-      "sha256": "5bb2a93693c226f93f939436c56e6f088a21e285060250dcdc7dbe798ea6f299"
+      "sha256": "d246b5917d055dc88900aa0cef68d2c47e265e95745f68c443f33578e768c1b5"
+    },
+    {
+      "file": "distribution/ffmpeg/SOURCE_ACCESS.md",
+      "bytes": 4608,
+      "sha256": "7ba5ecc8c08b80ef66f4a48f418f14104555da0b55082235b45f9c384c7840d4"
     },
     {
       "file": "distribution/ffmpeg/SOURCE_INDEX.json",
-      "bytes": 2792288,
-      "sha256": "e35c8c767d4fc4f86bdfb599fbca1d9a9174b60a5d30652e3f1c0cb4e734dfba"
+      "bytes": 3017109,
+      "sha256": "826c6b2b83bc956b5bdb70573e044317835a9322de5f2b798192d40e58642cdd"
+    },
+    {
+      "file": "distribution/ffmpeg/SUPPLEMENTAL_NOTICES.json",
+      "bytes": 64157,
+      "sha256": "11268335511f68b7fb6fa69fa2dc1642e3fb700e69059763d30a1446136d089d"
     },
     {
       "file": "distribution/ffmpeg/additional-source-notices/dlg/LICENSE",
@@ -96,6 +141,11 @@
       "file": "distribution/ffmpeg/additional-source-notices/greatest/greatest.h",
       "bytes": 42375,
       "sha256": "ff7cb575671f6b1766b3d85ef43585fc6a8de627cb379c7bad49b1a3ce8ec3a0"
+    },
+    {
+      "file": "distribution/ffmpeg/build-recipes/.github/actions/merge-images/action.yml",
+      "bytes": 1276,
+      "sha256": "938cad6005748117ff7e709b4f56b196b8e6b9cde5f1017233dc6345a09c066b"
     },
     {
       "file": "distribution/ffmpeg/build-recipes/.github/workflows/build.yml",
@@ -1598,6 +1648,16 @@
       "sha256": "ddf11a743c83b7c078a230d20f095aeec4df837fe4540e156e3e23a8c6889a84"
     },
     {
+      "file": "distribution/ffmpeg/generated-source/LAME_PREPARATION.json",
+      "bytes": 85136,
+      "sha256": "9ee942c20d2585c679720b4473b935d0eefc1503c3415c207a76e56b2fa27661"
+    },
+    {
+      "file": "distribution/ffmpeg/generated-source/LAME_PREPARATION.patch",
+      "bytes": 52510,
+      "sha256": "7bd8a4fbcdba4def7ae8eb54c0ecfcda04edd0de257ca214599eca3b7fcfccba"
+    },
+    {
       "file": "distribution/ffmpeg/notice-candidates/10-glib/docs/reference/COPYING",
       "bytes": 1698,
       "sha256": "b1ec1d0e5947f81e815d8771f7d4d90671a94bb10a42dc687fb566de461a57aa"
@@ -2398,6 +2458,11 @@
       "sha256": "58cc3fc8c6d6cb2485ab35eb5918e849b5bf1e56522974e106d7a39a88d61dcd"
     },
     {
+      "file": "distribution/ffmpeg/notice-candidates/40-nghttp3/lib/sfparse/COPYING",
+      "bytes": 1081,
+      "sha256": "cd6d5feeacf9406fe915d3c23b85a6bf86deecfa1661396b63d2d2188b90beda"
+    },
+    {
       "file": "distribution/ffmpeg/notice-candidates/40-ngtcp2/AUTHORS",
       "bytes": 1030,
       "sha256": "f3fdbfc78fa879e892c6f91944585ed0e8d8c8f82dbcdf15e3c8243c67cb5dad"
@@ -2708,6 +2773,51 @@
       "sha256": "bf3e762249027586195def2b2e904901b42c8b7fab455fc66bf365f70d08de6d"
     },
     {
+      "file": "distribution/ffmpeg/notice-candidates/50-ffnvcodec/ffnvcodec/include/ffnvcodec/dynlink_cuda.h",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-ffnvcodec/ffnvcodec/include/ffnvcodec/dynlink_cuviddec.h",
+      "bytes": 1199,
+      "sha256": "8f115901902ad05ce3a1ba48ae15393a1853ac0a3e7835ebe986cc80e1039b19"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-ffnvcodec/ffnvcodec/include/ffnvcodec/nvEncodeAPI.h",
+      "bytes": 1199,
+      "sha256": "8f115901902ad05ce3a1ba48ae15393a1853ac0a3e7835ebe986cc80e1039b19"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/dynlink_cuda.h",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/dynlink_cuviddec.h",
+      "bytes": 1199,
+      "sha256": "72b60be67644d841bfd54a042875b5846294d357040dd7ac8e38bde20d9e8f97"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/nvEncodeAPI.h",
+      "bytes": 1199,
+      "sha256": "72b60be67644d841bfd54a042875b5846294d357040dd7ac8e38bde20d9e8f97"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/dynlink_cuda.h",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/dynlink_cuviddec.h",
+      "bytes": 1199,
+      "sha256": "d513d306639f4511a54494dbed295f7a1234d4ad55ca48ac9662f4ad543d6fc3"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/nvEncodeAPI.h",
+      "bytes": 1199,
+      "sha256": "d513d306639f4511a54494dbed295f7a1234d4ad55ca48ac9662f4ad543d6fc3"
+    },
+    {
       "file": "distribution/ffmpeg/notice-candidates/50-freetype/LICENSE.TXT",
       "bytes": 2149,
       "sha256": "bd36c8b474855fa294c2ec5c184544478ef3720aad37d65a6296a4f264fd2d3b"
@@ -2866,6 +2976,11 @@
       "file": "distribution/ffmpeg/notice-candidates/50-libjxl/debian/copyright",
       "bytes": 10405,
       "sha256": "ec6f5bc1043fba8ffa648157b5beee8915865a54f25c5f3201b0e910cd09ebde"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-libjxl/lib/extras/LICENSE.apngdis",
+      "bytes": 1017,
+      "sha256": "4319c422c3bf10168877a83cd9ff848684b9e53dce9a68de0a3f454a825933f6"
     },
     {
       "file": "distribution/ffmpeg/notice-candidates/50-libjxl/third_party/highway/LICENSE",
@@ -3231,6 +3346,121 @@
       "file": "distribution/ffmpeg/notice-candidates/50-openmpt/contrib/libmodplug-0.8.9.2/LICENSE",
       "bytes": 1621,
       "sha256": "2c999e99533c10a347916a72e075bacf10fcedeff793bd90d41d812b46161da2"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/ancient/LICENSE",
+      "bytes": 1323,
+      "sha256": "92b1bae3691d85f84908a3f3eaf3a46ddadd603b2bf90f9e787177adceb9cc77"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/ancient/LICENSE.bzip2",
+      "bytes": 1945,
+      "sha256": "eeaa743b773d4fd56f5955fbf7da0ee2fb2082cd4efa7e9d4af95204907a23a4"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/cryptopp/License.txt",
+      "bytes": 3948,
+      "sha256": "9f3af322ff503edfa605f8559a704b6e2f0ea78227841917a3729ec0fbeb42f4"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/flac/COPYING.Xiph",
+      "bytes": 1509,
+      "sha256": "7866ee98760fc1f0156b4fe6bf530257e02be487ab3fd94e2b63799dd32d6b2c"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/lame/COPYING",
+      "bytes": 25281,
+      "sha256": "e64f9c5a18f56828c10a575df13ade641aa3af4512a7afe6c411256943b57aaf"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/lhasa/COPYING.md",
+      "bytes": 752,
+      "sha256": "bf7b055c63205cfc1fea175ea7638f7e7f237bab3eabf2a9fd2bb5c8872edefb"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/minimp3/LICENSE",
+      "bytes": 6556,
+      "sha256": "6a1ee543e5282cd9061881edf462e6fdab181f328da71fc2c9a6950a80e94d01"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/miniz/LICENSE",
+      "bytes": 1184,
+      "sha256": "0115478d567121238cf6cc1c0c361926cf07a49d9e4c9e66da97fac6a01646b3"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/mpg123/COPYING",
+      "bytes": 40718,
+      "sha256": "c22482728a634a8dfdb4ff72a96d4c1ed64cd8f3e79335c401751ac591609366"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/nlohmann-json/LICENSE.MIT",
+      "bytes": 1076,
+      "sha256": "46a65cffd1ea955132d95a8dd921640714a8d6b537d2e4e482d31145ae95b603"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/ogg/COPYING",
+      "bytes": 1466,
+      "sha256": "d2ab5758336489da61c12cc5bb757da5339c4ae9001f9bb0562b4370249af814"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/opus/COPYING",
+      "bytes": 1945,
+      "sha256": "01e1167d54a096d123cf6dfbbeb19587278845c6481d2d66d545669846079551"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/opusenc/COPYING",
+      "bytes": 1522,
+      "sha256": "93b17ab56b8230127fea532be0dcb4e6d71e66ab5e8ce5d6ae8785d7288b164f"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/opusfile/COPYING",
+      "bytes": 1487,
+      "sha256": "0267ae795ab744c4e0f9c45e249440fdf2e75dac8c804f36066b28649bf74aaf"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/portaudio/LICENSE.txt",
+      "bytes": 3524,
+      "sha256": "ec52a1952d701f94e5135719a47376da4ee0b4a0201f1cafb49f61db6480ac3d"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/premake/LICENSE.txt",
+      "bytes": 1534,
+      "sha256": "e95a86849e468c3db4611acee90c788c6d5a5b4ba8cf50c27024dd880e17c66d"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/pugixml/LICENSE.md",
+      "bytes": 1079,
+      "sha256": "90974fbb120e966b452654eaae3ba6ee55f3647db3b28918a7649733ee99da97"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/r8brain/LICENSE",
+      "bytes": 1076,
+      "sha256": "7c5a4a097ede04a72f3fd444cfe9c788433f46c2b539b152de8921521eeac877"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/rtaudio/LICENSE",
+      "bytes": 1360,
+      "sha256": "73eb32613a621c134b33fbe3c661562dcf5f81f0558af13d483fc241eb21be7b"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/rtmidi/LICENSE",
+      "bytes": 1349,
+      "sha256": "7fa091d9c1aa492ebfcafa9f919d27bbce61e4f048ece2dfc3b7f93181e9e364"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/unrar/license.txt",
+      "bytes": 1976,
+      "sha256": "6ecc1687808b7d66b24f874755abfed7464d9751ed0001cd4e8e5d9bf397ff8a"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/vorbis/COPYING",
+      "bytes": 1470,
+      "sha256": "ec1815db59fcd302846df949d7424876cb2e2dc5ed1606c5fb0b36787b1cf43a"
+    },
+    {
+      "file": "distribution/ffmpeg/notice-candidates/50-openmpt/include/zlib/LICENSE",
+      "bytes": 1002,
+      "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
     },
     {
       "file": "distribution/ffmpeg/notice-candidates/50-openmpt/src/mpt/LICENSE.BSD-3-Clause.txt",
@@ -9343,6 +9573,406 @@
       "sha256": "f367c1b8e1aa262435251e442901da4607b4650e0e63a026f5044473ecfb90f2"
     },
     {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/COPYRIGHT",
+      "bytes": 1571,
+      "sha256": "172020dbfd5b53a226dfde77616190a48dcff519b0bc0e6deb91a8450782c4af"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/LICENSE-MIT",
+      "bytes": 1068,
+      "sha256": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/backtrace/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/backtrace/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/compiler-builtins/LICENSE.txt",
+      "bytes": 15078,
+      "sha256": "ab6eec6caf0fa5775e411c7a8bc6a45c4ef2956b0980b157ab74fc5cd62a928b"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/compiler-builtins/libm/LICENSE.txt",
+      "bytes": 14088,
+      "sha256": "3823dda7cf046602f4b4e77ec8e227863dc4736037cc85bb33d9f19febe16bb7"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/portable-simd/LICENSE-APACHE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/portable-simd/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "eb07d497d26e6d68fbc76e793f5e5c9cfa197df2a580e47383569c287a55edf9"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/portable-simd/crates/core_simd/LICENSE-APACHE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/portable-simd/crates/core_simd/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "eb07d497d26e6d68fbc76e793f5e5c9cfa197df2a580e47383569c287a55edf9"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/stdarch/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/stdarch/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "29662666b44dff84977b46e05642cdef910bc3a93a17b5fd86e632bafa59cf21"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/stdarch/crates/core_arch/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/stdarch/crates/core_arch/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "29662666b44dff84977b46e05642cdef910bc3a93a17b5fd86e632bafa59cf21"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/stdarch/crates/intrinsic-test/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/stdarch/crates/intrinsic-test/LICENSE-MIT",
+      "bytes": 1076,
+      "sha256": "8bc20184c0ddf3006df05e89fdf7193b33dbe4c751ae59d6bb1835f71bbe70da"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/addr2line-0.27.1/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/addr2line-0.27.1/LICENSE-MIT",
+      "bytes": 1069,
+      "sha256": "e99d88d232bf57d70f0fb87f6b496d44b6653f99f8a63d250a54c61ea4bcde40"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/adler2-2.0.1/LICENSE-0BSD",
+      "bytes": 665,
+      "sha256": "861399f8c21c042b110517e76dc6b63a2b334276c8cf17412fc3c8908ca8dc17"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/adler2-2.0.1/LICENSE-APACHE",
+      "bytes": 10860,
+      "sha256": "8ada45cd9f843acf64e4722ae262c622a2b3b3007c7310ef36ac1061a30f6adb"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/adler2-2.0.1/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/cc-1.4.3/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/cc-1.4.3/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/cfg-if-1.0.4/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/cfg-if-1.0.4/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/dlmalloc-0.2.14/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/dlmalloc-0.2.14/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/find-msvc-tools-0.1.11/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/find-msvc-tools-0.1.11/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/foldhash-0.2.0/LICENSE",
+      "bytes": 856,
+      "sha256": "b1181a40b2a7b25cf66fd01481713bc1005df082c53ef73e851e55071b102744"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/getopts-0.2.24/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/getopts-0.2.24/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/gimli-0.34.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/gimli-0.34.0/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/hashbrown-0.17.1/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/hashbrown-0.17.1/LICENSE-MIT",
+      "bytes": 1060,
+      "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/hermit-abi-0.5.3/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/hermit-abi-0.5.3/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/libc-0.2.189/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/libc-0.2.189/LICENSE-MIT",
+      "bytes": 1066,
+      "sha256": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/memchr-2.8.3/COPYING",
+      "bytes": 126,
+      "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/memchr-2.8.3/LICENSE-MIT",
+      "bytes": 1081,
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/miniz_oxide-0.9.1/LICENSE",
+      "bytes": 1213,
+      "sha256": "4108245a1f2df9d4e94df8abed5b4ba0759bb2f9b40a6b939f1be141077ae50b"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/miniz_oxide-0.9.1/LICENSE-APACHE.md",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/miniz_oxide-0.9.1/LICENSE-MIT.md",
+      "bytes": 1212,
+      "sha256": "799e9ca9d179295ef372f25d3769cdda7d25bb2668add6a6a1e22d1e4c678b8d"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/miniz_oxide-0.9.1/LICENSE-ZLIB.md",
+      "bytes": 984,
+      "sha256": "0a54e647fe54104658b5e563c04c6f9edf251710e47bce692e0bd990a4ddaa39"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/moto-rt-0.17.4/LICENSE-APACHE",
+      "bytes": 10851,
+      "sha256": "69fef7b0f322a65554156141f2bc6256ed0bb78cba7e49f0d8829d7ec4ee62cd"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/moto-rt-0.17.4/LICENSE-MIT",
+      "bytes": 1075,
+      "sha256": "a7c936ff1ed8fa340172d42a98185afee078f818e907da69f3a8e336b1623b4b"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/object-0.39.1/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/object-0.39.1/LICENSE-MIT",
+      "bytes": 1064,
+      "sha256": "0b74dfa0bcee5c420c6b7f67b4b2658f9ab8388c97b8e733975f2cecbdd668a6"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/r-efi-5.3.0/AUTHORS",
+      "bytes": 3693,
+      "sha256": "ff92bed461f50338dd703a9ba9aee496a425957873df1d91192776e4bdf5dda7"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/r-efi-alloc-2.1.0/AUTHORS",
+      "bytes": 3067,
+      "sha256": "fba3318d0c600380177edf7ba4778ff6588faa8d106c679ac5dfee620011239c"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand-0.9.5/COPYRIGHT",
+      "bytes": 569,
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand-0.9.5/LICENSE-APACHE",
+      "bytes": 9724,
+      "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand-0.9.5/LICENSE-MIT",
+      "bytes": 1117,
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand_core-0.9.5/COPYRIGHT",
+      "bytes": 569,
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand_core-0.9.5/LICENSE-APACHE",
+      "bytes": 10282,
+      "sha256": "6df43f6f4b5d4587f3d8d71e45532c688fd168afa5fe89d571cb32fa09c4ef51"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand_core-0.9.5/LICENSE-MIT",
+      "bytes": 1117,
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand_xorshift-0.4.0/COPYRIGHT",
+      "bytes": 569,
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand_xorshift-0.4.0/LICENSE-APACHE",
+      "bytes": 9724,
+      "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand_xorshift-0.4.0/LICENSE-MIT",
+      "bytes": 1117,
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rustc-demangle-0.1.28/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rustc-demangle-0.1.28/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rustc-literal-escaper-0.0.8/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rustc-literal-escaper-0.0.8/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/shlex-2.0.1/LICENSE-APACHE",
+      "bytes": 566,
+      "sha256": "553fffcd9b1cb158bc3e9edc35da85ca5c3b3d7d2e61c883ebcfa8a65814b583"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/shlex-2.0.1/LICENSE-MIT",
+      "bytes": 1092,
+      "sha256": "4455bf75a91154108304cb283e0fea9948c14f13e20d60887cf2552449dea3b1"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/unwinding-0.2.10/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/unwinding-0.2.10/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wasip2-2.0.1+wasi-0.2.12/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wasip2-2.0.1+wasi-0.2.12/LICENSE-Apache-2.0_WITH_LLVM-exception",
+      "bytes": 12243,
+      "sha256": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wasip2-2.0.1+wasi-0.2.12/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wasip3-0.9.0+wasi-0.3.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wasip3-0.9.0+wasi-0.3.0/LICENSE-Apache-2.0_WITH_LLVM-exception",
+      "bytes": 12243,
+      "sha256": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wasip3-0.9.0+wasi-0.3.0/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wit-bindgen-0.62.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wit-bindgen-0.62.0/LICENSE-Apache-2.0_WITH_LLVM-exception",
+      "bytes": 12243,
+      "sha256": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wit-bindgen-0.62.0/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "file": "distribution/ffmpeg/rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/src/llvm-project/libunwind/LICENSE.TXT",
+      "bytes": 16706,
+      "sha256": "b5efebcaca80879234098e52d1725e6d9eb8fb96a19fce625d39184b705f7b6d"
+    },
+    {
       "file": "distribution/ffmpeg/rust-upstream-notices/anes-0.1.6/LICENSE-APACHE",
       "bytes": 10847,
       "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
@@ -9423,9 +10053,219 @@
       "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
     },
     {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/LICENSES/AFL-2.0.txt.txt",
+      "bytes": 8987,
+      "sha256": "7ecc7db84298adb05d2cf10339c63a5315a1c5c270a68d97d7d40a53b508ccde"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/LICENSES/Apache-2.0.txt.txt",
+      "bytes": 10280,
+      "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/LICENSES/CC-BY-SA-3.0.txt.txt",
+      "bytes": 22240,
+      "sha256": "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/LICENSES/CC0-1.0.txt.txt",
+      "bytes": 7048,
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/LICENSES/GPL-2.0-or-later.txt.txt",
+      "bytes": 17337,
+      "sha256": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/LICENSES/LGPL-2.1-only.txt.txt",
+      "bytes": 25967,
+      "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/LICENSES/LGPL-2.1-or-later.txt.txt",
+      "bytes": 25967,
+      "sha256": "fa6f36630bb1e0c571d34b2bbdf188d08495c9dbf58f28cac112f303fc1f58fb"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/LICENSES/LLVM-exception.txt.txt",
+      "bytes": 919,
+      "sha256": "e34c58338bd89d43e709e226610d8f32b3e3c47f4ad9a99a8dc1d4ac7842488e"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/LICENSES/LicenseRef-old-glib-tests.txt.txt",
+      "bytes": 841,
+      "sha256": "fb261b2d5dbe76c4850f90da763210bc385e52428df6bbfd7b06295ac8a32914"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/LICENSES/MIT.txt.txt",
+      "bytes": 1078,
+      "sha256": "b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/LICENSES/MPL-1.1.txt.txt",
+      "bytes": 23669,
+      "sha256": "6214f8b1300bb9f37b16ebc146f8f61af0187e0025042ff95c8b3030744a8795"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/glib/glib.h.txt",
+      "bytes": 856,
+      "sha256": "392623a67bf70719b80d48a45489674e6423dfdaa489a4a058693f2bf906ad24"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/subprojects/gvdb/LICENSES/LGPL-2.1-or-later.txt.txt",
+      "bytes": 26001,
+      "sha256": "5749785c8bdefafcb5d798270ed0a967036fe2ca63dcedade1627565dfef81d2"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/10-glib/subprojects/proxy-libintl-0.5/COPYING.txt",
+      "bytes": 25292,
+      "sha256": "d245807f90032872d1438d741ed21e2490e1175dc8aa3afa5ddb6c8e529b58e5"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec/include/ffnvcodec/dynlink_cuda.h.txt",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec/include/ffnvcodec/dynlink_cuviddec.h.txt",
+      "bytes": 1199,
+      "sha256": "8f115901902ad05ce3a1ba48ae15393a1853ac0a3e7835ebe986cc80e1039b19"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec/include/ffnvcodec/dynlink_loader.h.txt",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec/include/ffnvcodec/dynlink_nvcuvid.h.txt",
+      "bytes": 1199,
+      "sha256": "8f115901902ad05ce3a1ba48ae15393a1853ac0a3e7835ebe986cc80e1039b19"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec/include/ffnvcodec/dynlink_nvml.h.txt",
+      "bytes": 1175,
+      "sha256": "c3323ec6cd1a6c7e93b6b7e93840a773cb57da7a1f55fc875fde7708ce3f418f"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec/include/ffnvcodec/nvEncodeAPI.h.txt",
+      "bytes": 1199,
+      "sha256": "8f115901902ad05ce3a1ba48ae15393a1853ac0a3e7835ebe986cc80e1039b19"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/dynlink_cuda.h.txt",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/dynlink_cuviddec.h.txt",
+      "bytes": 1199,
+      "sha256": "72b60be67644d841bfd54a042875b5846294d357040dd7ac8e38bde20d9e8f97"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/dynlink_loader.h.txt",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/dynlink_nvcuvid.h.txt",
+      "bytes": 1199,
+      "sha256": "72b60be67644d841bfd54a042875b5846294d357040dd7ac8e38bde20d9e8f97"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec2/include/ffnvcodec/nvEncodeAPI.h.txt",
+      "bytes": 1199,
+      "sha256": "72b60be67644d841bfd54a042875b5846294d357040dd7ac8e38bde20d9e8f97"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/dynlink_cuda.h.txt",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/dynlink_cuviddec.h.txt",
+      "bytes": 1199,
+      "sha256": "d513d306639f4511a54494dbed295f7a1234d4ad55ca48ac9662f4ad543d6fc3"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/dynlink_loader.h.txt",
+      "bytes": 1175,
+      "sha256": "6f0d5ad2609c6fda3e0fb07fa286e7b46c2ea7b87ab12d926ab7a82c69ffe09d"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/dynlink_nvcuvid.h.txt",
+      "bytes": 1199,
+      "sha256": "d513d306639f4511a54494dbed295f7a1234d4ad55ca48ac9662f4ad543d6fc3"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/50-ffnvcodec/ffnvcodec3/include/ffnvcodec/nvEncodeAPI.h.txt",
+      "bytes": 1199,
+      "sha256": "d513d306639f4511a54494dbed295f7a1234d4ad55ca48ac9662f4ad543d6fc3"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/gcc-runtime/COPYING.RUNTIME",
+      "bytes": 3324,
+      "sha256": "9d6b43ce4d8de0c878bf16b54d8e7a10d9bd42b75178153e3af6a815bdc90f74"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/gcc-runtime/COPYING3",
+      "bytes": 35147,
+      "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/gcc-runtime/GCC-RUNTIME-LIBRARY-EXCEPTION.html",
+      "bytes": 15747,
+      "sha256": "986a5e64105f19e3e2ef1530fd1264b16807f8deadf56d6e826bbacf3edd4523"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/rust-vendor/block-0.1.6/Cargo.toml.txt",
+      "bytes": 531,
+      "sha256": "24df2f33b48c9e756a4f864f882c1ab07a159b6c2b790f45af2e8162499b6719"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/rust-vendor/malloc_buf-0.0.6/Cargo.toml.txt",
+      "bytes": 323,
+      "sha256": "1c70c91688d9850272e43cee9b189ffe3fe667151d7caf576a36a720f8b28194"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/rust-vendor/mutants-0.0.4/LICENSE.txt",
+      "bytes": 1068,
+      "sha256": "479cbeb2506157776cf80abe31df18065d0fe50b5816ff77bfd75d5deb04ab5c"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/rust-vendor/objc-foundation-0.1.1/Cargo.toml.txt",
+      "bytes": 446,
+      "sha256": "27c851b122617cfbf263603bcf05d637aaddbc87c12c2e78f8f91675739928a8"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/rust-vendor/objc_id-0.1.1/Cargo.toml.txt",
+      "bytes": 400,
+      "sha256": "8a219f5fdd84d366e0298e543d5a0c537d68ff2aceb0459698c047c4ffc082dc"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/rust-vendor/r-efi-6.0.0/AUTHORS.txt",
+      "bytes": 3733,
+      "sha256": "d027e91dbc9cdbb2f1190068e498bd6b61cff022b6a032b191021ba658d96111"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/rust-vendor/selectors-0.40.0/selectors/lib.rs.txt",
+      "bytes": 206,
+      "sha256": "766674381e88a468d55e07de3596987391cf0e8beebe51baf4fddf11078785b3"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/standard-license-texts/MIT.txt",
+      "bytes": 1078,
+      "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    },
+    {
+      "file": "distribution/ffmpeg/supplemental-notices/standard-license-texts/MPL-2.0.txt",
+      "bytes": 16727,
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+    },
+    {
       "file": "docs/PUBLISHING.md",
-      "bytes": 4412,
-      "sha256": "d1dfb0618e0d483d4c6f77492c00c782174e1d95d90359068f58bcb04b4007de"
+      "bytes": 6330,
+      "sha256": "6d70d1c661490925326c5f60f59402ab59b0a6d415c4b0c416c09714a31eff02"
     },
     {
       "file": "docs/assets/README.md",
@@ -9509,8 +10349,8 @@
     },
     {
       "file": "electron/components.mjs",
-      "bytes": 10766,
-      "sha256": "0b38666edcba322afd3005f5447f28df62f0b9484e7ae67508f23d2592563578"
+      "bytes": 14396,
+      "sha256": "f766a4c58e1b2a54b6325f1532db66d2f0110a573946dacfbe3c71db359d2294"
     },
     {
       "file": "electron/core.mjs",
@@ -9529,8 +10369,8 @@
     },
     {
       "file": "electron/engine.mjs",
-      "bytes": 29222,
-      "sha256": "1d60a3d1f50d8555b24c34669defc5010213c2be4527f99fbf256d79cfaf60d5"
+      "bytes": 29207,
+      "sha256": "51d08670cbb00f6e10b7cecd8bed7a28e4fe2e4dc4e0dcd7f7d081184d4db680"
     },
     {
       "file": "electron/feedback.mjs",
@@ -9554,8 +10394,8 @@
     },
     {
       "file": "electron/main.mjs",
-      "bytes": 20972,
-      "sha256": "7c073ba3a537323390e7bdd2f9cead0d1255f2f3522e956c587a5371c1c5e548"
+      "bytes": 21026,
+      "sha256": "0c654dcffe986b6a7b5912a0d6545ea1fb2be3693138ac1366094c5e2d3e667d"
     },
     {
       "file": "electron/media-links.mjs",
@@ -9584,8 +10424,8 @@
     },
     {
       "file": "electron/release-config.json",
-      "bytes": 45,
-      "sha256": "7fb9ffa76898f3352cb95b5fd059ebdcd70e4acdbde908ca66f579a40e8190a8"
+      "bytes": 102,
+      "sha256": "8e5cf552b336c8c0ef0cb599414b1f6cb002b06722e886283f504b054c6e451d"
     },
     {
       "file": "electron/releases.mjs",
@@ -9644,8 +10484,8 @@
     },
     {
       "file": "licenses/SOURCE_REQUIREMENTS.md",
-      "bytes": 6524,
-      "sha256": "86963099485f476437e4c56001631865b98837bb12a910c90a29653e110f6161"
+      "bytes": 4823,
+      "sha256": "7c9199b451b97342d1d5894162389f25e830b4dbdc9433c107fdb38dc08ca79f"
     },
     {
       "file": "licenses/dotnet-runtime/LICENSE.TXT",
@@ -9661,6 +10501,26 @@
       "file": "licenses/electron/LICENSE",
       "bytes": 1096,
       "sha256": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d"
+    },
+    {
+      "file": "licenses/ffmpeg-dependencies/LICENSE_SELECTIONS.json",
+      "bytes": 255064,
+      "sha256": "8e68cfdb7a03d4a70cfe98daec986049f07cd9a597ede917e727be6ff25f9e20"
+    },
+    {
+      "file": "licenses/ffmpeg-dependencies/NOTICE_INDEX.json",
+      "bytes": 539039,
+      "sha256": "620fd780094106141540041cc635845119e1d21c4149519be1d39f9c936c53e3"
+    },
+    {
+      "file": "licenses/ffmpeg-dependencies/SOURCE_ACCESS.md",
+      "bytes": 4608,
+      "sha256": "7ba5ecc8c08b80ef66f4a48f418f14104555da0b55082235b45f9c384c7840d4"
+    },
+    {
+      "file": "licenses/ffmpeg-dependencies/THIRD_PARTY_NOTICES.txt",
+      "bytes": 2927439,
+      "sha256": "8d86caf6a457b6ec8ce7177790562a0bd39a0aa53672b9d539fa9d447b00080d"
     },
     {
       "file": "licenses/ffmpeg-distribution/LICENSE.txt",
@@ -9884,8 +10744,8 @@
     },
     {
       "file": "licenses/source-manifest.json",
-      "bytes": 13065,
-      "sha256": "29a906e9ff859b21b285d2de6bcd2445e9cd966f9f49ae3df8a3631b3dd860f3"
+      "bytes": 16754,
+      "sha256": "9418f8e9d9dbde368fe04a91a41caf2e62bb0495e45df692d01d255646830020"
     },
     {
       "file": "native/NuvylenNetworkPolicy.cs",
@@ -9934,8 +10794,8 @@
     },
     {
       "file": "package.json",
-      "bytes": 3636,
-      "sha256": "01d5d86e8cea4db8695cf7338d48e7a861287145568ff5d667c7ed8ea8a89e8e"
+      "bytes": 4216,
+      "sha256": "af31f4922c242bcc9c53fd299805f63bfb7a707b141e38fef9df27d2780274e5"
     },
     {
       "file": "patches/re-nuvylen.patch",
@@ -9949,8 +10809,8 @@
     },
     {
       "file": "scripts/after-pack.cjs",
-      "bytes": 255,
-      "sha256": "b8b89dd2021ab6e9cd252b0b8cbcd02a4d54b0c152df2b530296ca068202ba11"
+      "bytes": 1288,
+      "sha256": "afbfad6a606138f3585ecd52c412c75c30267d61f648e12cb3f4818c604b405a"
     },
     {
       "file": "scripts/brand-assets.mjs",
@@ -9974,13 +10834,13 @@
     },
     {
       "file": "scripts/check-release.mjs",
-      "bytes": 5029,
-      "sha256": "c8b009dfdb5b20e8bf82b0d2bc73422260dc8b914f4d7a0ce559ae33b8cdcdf3"
+      "bytes": 7334,
+      "sha256": "cbeb945fe67ae2bc667bba1659e1bef6b4cf7f13c0a33f6f8bfdaf8abc20290a"
     },
     {
       "file": "scripts/collect-third-party-sources.mjs",
-      "bytes": 2113,
-      "sha256": "d12705c6b1a621df7ff5364d3b821d6be9eeeea84ab522286b0d5a664044d8c2"
+      "bytes": 2118,
+      "sha256": "7e49136bbe334adc4c888d77aa13403d11be86dd861da3c7bde9ea2b097343c3"
     },
     {
       "file": "scripts/dev.mjs",
@@ -9991,6 +10851,11 @@
       "file": "scripts/download-artifact.mjs",
       "bytes": 1977,
       "sha256": "5788466502be113b80e117812005b3bb58352c87411e49613617e0395b39c971"
+    },
+    {
+      "file": "scripts/electron-builder-lite.cjs",
+      "bytes": 434,
+      "sha256": "2b390128ed628a7de769fb1ce33a92a7fa16c7c603e0f331340a5b98a0390298"
     },
     {
       "file": "scripts/inspect-source-cache.py",
@@ -10009,23 +10874,28 @@
     },
     {
       "file": "scripts/package-component-assets.mjs",
-      "bytes": 2158,
-      "sha256": "7a2bcf3e66c3ebc5f8f5b611e114fc24d192f45fb7ceecff302763d0d9243824"
+      "bytes": 3134,
+      "sha256": "a8815b3e7e270596309ed4016d3d087beb4030ec41351965bfd6224999112c38"
     },
     {
       "file": "scripts/package-folder.mjs",
-      "bytes": 3850,
-      "sha256": "2a89927e9d1d5ed07f3117af9767caff88c59b67010c2f6fec3702452ddafe21"
+      "bytes": 5130,
+      "sha256": "ca7e75f71aedc31dafdd14021804a1f24e59d3bdc6735d98600ba72a8b3954ce"
+    },
+    {
+      "file": "scripts/prepare-ffmpeg-delivery.py",
+      "bytes": 36975,
+      "sha256": "b288c4cfd3642b447a87fa6518787f015c3b7d4db0d391c63a492a4b028455e5"
     },
     {
       "file": "scripts/prepare-ffmpeg-evidence.py",
-      "bytes": 20233,
-      "sha256": "48e80f8930ead037818e83a800eff6b135342180670e419116015057e96c0b12"
+      "bytes": 25176,
+      "sha256": "fd838dcced9996cf5e9e5951645b69cfefbca29536a46d2aa3f1c74b5d73dd76"
     },
     {
       "file": "scripts/prepare-source.mjs",
-      "bytes": 7920,
-      "sha256": "d309d89aa2bbe689c2bf72eff76c998b56bfe574d2301aa6e06f0808fd642f4f"
+      "bytes": 8588,
+      "sha256": "656e11089ecabff6baf48fb098b1a94a1e5a7b7a7fefa4b097a093b665b70a15"
     },
     {
       "file": "scripts/review-ffmpeg-sources.py",
@@ -10043,14 +10913,24 @@
       "sha256": "bce23456c5bfd6e9e1616e255101575385c0b3fbfff5e0f1387b9021229cbdc3"
     },
     {
+      "file": "scripts/test-bundled-first-run.mjs",
+      "bytes": 6388,
+      "sha256": "1bd369f5ae97a61130c375d11477dbb9a9a099e55b672d783e7a8c359dcd22be"
+    },
+    {
       "file": "scripts/test-component-setup.mjs",
-      "bytes": 9164,
-      "sha256": "5c24647afdc8c0e0449f515b36beeccf6c83484b12ba476cf1a1ab2c4c902aa8"
+      "bytes": 16092,
+      "sha256": "d0bfb72a7166c53c9e907c1c6c67d7fbc804434bdb26760cde958f2b0eafddd0"
+    },
+    {
+      "file": "scripts/test-components-online.mjs",
+      "bytes": 7000,
+      "sha256": "0edeeafa8a893985463ba12f118bd6243bd792ba8e4e54aa78904961939d24c1"
     },
     {
       "file": "scripts/test-desktop-preferences.mjs",
-      "bytes": 10266,
-      "sha256": "fe933ce89782e745de61b2563d6b67de667395680bd7d57c4da3d3d92bfe88b3"
+      "bytes": 10316,
+      "sha256": "39e8f4ed8b49737d29ae8e543c397841ba698ab625d61c8248fd0458cdd434d8"
     },
     {
       "file": "scripts/test-i18n-desktop.mjs",
@@ -10064,8 +10944,8 @@
     },
     {
       "file": "scripts/test-installer.mjs",
-      "bytes": 5865,
-      "sha256": "b923e9d58c859a1b319213dcf5c3060752f1a4e85bf110f632ce16c55015b179"
+      "bytes": 6035,
+      "sha256": "1821bdca27f9389dad150ec648d15c927fbbdd9bd332762dc4d9595a4def3943"
     },
     {
       "file": "scripts/test-legacy-migration.mjs",
@@ -10086,6 +10966,11 @@
       "file": "scripts/test-packaged-system-tunnel.mjs",
       "bytes": 4771,
       "sha256": "24540b993e572f8f1b6de4c483074935680ca08848d8d34165682206d1503809"
+    },
+    {
+      "file": "scripts/test-release-artifacts.mjs",
+      "bytes": 7687,
+      "sha256": "85cb86cc01d3ecd65821c5db9aca7aa12ba9ecb8e03eb6d53882ab8b27ccd39e"
     },
     {
       "file": "scripts/test-signed-link-recovery.mjs",
@@ -10133,6 +11018,21 @@
       "sha256": "c8146af4409035dfb0675e051894b150b0932c5ab47e26fda4e5ec0317ecd845"
     },
     {
+      "file": "scripts/verify-ffmpeg-delivery.py",
+      "bytes": 6271,
+      "sha256": "277ff1494e7728ea959ee2d6030915115e409fa6fca4b750c58680204a8e2d8c"
+    },
+    {
+      "file": "scripts/verify-ffmpeg-final-build.py",
+      "bytes": 8964,
+      "sha256": "63982517c0fad9839710941c97c7cc2e4a7c9e3770a45ef3a13178d1c1e9357f"
+    },
+    {
+      "file": "scripts/verify-ffmpeg-generated.py",
+      "bytes": 9979,
+      "sha256": "1986f12c9e7fbecc8d9b2e8b6fb15f2832e6de13ab4ccb8cacd6568d3248cef8"
+    },
+    {
       "file": "scripts/verify-ffmpeg-prepared.py",
       "bytes": 18067,
       "sha256": "16d9d283de8e56f615d12c428aee009e4f4178090d2d9e6dba548bfbee7bb68c"
@@ -10146,6 +11046,11 @@
       "file": "scripts/verify-ffmpeg-rust-notices.py",
       "bytes": 9801,
       "sha256": "753dd18b8ead42f10bad2ccc767f283ab386eb4e04263eccc8f02f350947bcd1"
+    },
+    {
+      "file": "scripts/verify-ffmpeg-rust-runtime.py",
+      "bytes": 8351,
+      "sha256": "0f89d0837442576f0dab81e73ec111b80c01ec46832af82e7f468d5078b375bf"
     },
     {
       "file": "scripts/verify-ffmpeg-scope.py",
@@ -10174,8 +11079,8 @@
     },
     {
       "file": "scripts/verify-local-package.mjs",
-      "bytes": 5116,
-      "sha256": "fc3599d02b962ba7c625b5f1fb7a24da582d06f8ec142dda3528c23890549e54"
+      "bytes": 6448,
+      "sha256": "97c59f3b059ddef2acd12c46d311aed3602264e89c6d0ce8681095f31d6e4507"
     },
     {
       "file": "shared/file-types.d.mts",
@@ -10194,53 +11099,53 @@
     },
     {
       "file": "shared/i18n.mjs",
-      "bytes": 5454,
-      "sha256": "6238ccaddd0df6ea5467ba942468faf14bbfc2a9219123839f717cb325bd55ef"
+      "bytes": 5857,
+      "sha256": "5195544955cc050cee7b443c791ae1a3da3a9dd6ee9aa2ee6884b52e84f95850"
     },
     {
       "file": "shared/locales/de.json",
-      "bytes": 38820,
-      "sha256": "1137eb8413b3b15043c01315698f657336a88b5e2d8ff6ee9da77a39938cf8a2"
+      "bytes": 40099,
+      "sha256": "9403496a8f2330c060b57e442277194d0e255db8cf05a53850da9e5ba009a35d"
     },
     {
       "file": "shared/locales/en.json",
-      "bytes": 35968,
-      "sha256": "8b98786800029be7c5156800862b680b8a3be5fd777e1ccb937bc24cb0df2027"
+      "bytes": 37152,
+      "sha256": "2e1e7995adddbf40cd2f1c37f247215827095020abf9feee264f25861c6be280"
     },
     {
       "file": "shared/locales/es.json",
-      "bytes": 37381,
-      "sha256": "db3622f9e0f2d1c895e39a592a1267b85a23aef31ead7eb1a63ef98ab28456a9"
+      "bytes": 38582,
+      "sha256": "5af4c9403d5c5c27b65de68ebc9ad2f4cdf2debaa799533fef983c0192871a15"
     },
     {
       "file": "shared/locales/fr.json",
-      "bytes": 39626,
-      "sha256": "1f8a6138b5829bd13bac3d1106ad099026cbdc285cafb2453433c6494d3c4517"
+      "bytes": 40896,
+      "sha256": "2f0a44390f34e866d0842309a8d3e60524581182dafbbf8316976ee45f96450d"
     },
     {
       "file": "shared/locales/ja.json",
-      "bytes": 42439,
-      "sha256": "232ef784b29d5d0ff34a7023592ffd9e844475e2811b83c24c6e9f191a0c458d"
+      "bytes": 44036,
+      "sha256": "8e7916c6367f78690272d45b8fd0c4b5eea43f13fd79dc989713f1933ea5ea2c"
     },
     {
       "file": "shared/locales/ko.json",
-      "bytes": 40382,
-      "sha256": "5c9e18484f71e3f6ff47bd679aab40bd1eea665455f1c9aaf2ecbe60be5f6662"
+      "bytes": 41777,
+      "sha256": "9dc8027430d8302cc41d2540d39bc60f6d071d54387aac633da78147b1b7aefc"
     },
     {
       "file": "shared/locales/pt-BR.json",
-      "bytes": 37108,
-      "sha256": "2263b82e1656eee194aa862dc5f6156fe73a199cb76918fc519fa04d86081db8"
+      "bytes": 38274,
+      "sha256": "1c807719b34ee472e05df7f1dabca7b3531312e89bbc3f8e15361f29af98b1a0"
     },
     {
       "file": "shared/locales/zh-Hans.json",
-      "bytes": 34417,
-      "sha256": "ed74e5960d8ec7aa84743474e474352cfd3d853089e91a3dc90eb2dacfbbd5e4"
+      "bytes": 35539,
+      "sha256": "7f12dcd7d9bce3b7cc586d16e2f9cd5f3ebc14a4fab90059049f77f99bcd8e66"
     },
     {
       "file": "shared/locales/zh-Hant.json",
-      "bytes": 34286,
-      "sha256": "fa1a3966e3bd14fff528740c3ac36227681e112b3ca648512bd45961ab0e7d1d"
+      "bytes": 35420,
+      "sha256": "7803de8b575d954500e6afa8c13674202ea711bc36e7e7b98b75147535e86b23"
     },
     {
       "file": "shared/task-presentation.d.mts",
@@ -10284,8 +11189,8 @@
     },
     {
       "file": "src/Legal.tsx",
-      "bytes": 6358,
-      "sha256": "627a1f5d1fac86798a6ff82bbb967b08526885178542e9c8ebcb6397efff7f60"
+      "bytes": 6821,
+      "sha256": "6d2c97c7c4d63af8d3e36de35338c27fbcb54ddc0e1b811eddfa7129253ae063"
     },
     {
       "file": "src/NewDownload.tsx",
@@ -10389,8 +11294,8 @@
     },
     {
       "file": "tests/components.test.mjs",
-      "bytes": 4346,
-      "sha256": "eb8853a2a22b982fd99e7ac8bba4ea6ed27559b1a031176dc3656fbad8aa9087"
+      "bytes": 14267,
+      "sha256": "d6dd2eb9f00b3d3fec392df8f3d27f4928b9d3148a506fd9b0a33f106d3a13ea"
     },
     {
       "file": "tests/core.test.mjs",
@@ -10406,6 +11311,21 @@
       "file": "tests/engine-lifecycle.test.mjs",
       "bytes": 912,
       "sha256": "bed93c8fd983ea57a463a0cce4a122d70f9ed6f36a39016089ceb2bb4049ef1f"
+    },
+    {
+      "file": "tests/ffmpeg_delivery_test.py",
+      "bytes": 5806,
+      "sha256": "0cd051dafb2e2b2e55d18bcaa5a77751f1ecc3cb858988c2d986540851e24435"
+    },
+    {
+      "file": "tests/ffmpeg_final_build_test.py",
+      "bytes": 2033,
+      "sha256": "aa528f2b8b8c504651230a415fa4a7e1a384dfdcdbab0850040a5826063a472f"
+    },
+    {
+      "file": "tests/ffmpeg_generated_test.py",
+      "bytes": 2812,
+      "sha256": "ab7307fb3dd0e48c917adf38a91b75ba0b73f4829c167416b56cf861509cc507"
     },
     {
       "file": "tests/ffmpeg_scope_test.py",
@@ -10434,8 +11354,8 @@
     },
     {
       "file": "tests/i18n.test.mjs",
-      "bytes": 5439,
-      "sha256": "ce80c77a688c2a36c4b3c351c29ab26a5dadb394bc05b32ea82e89f6914e37fc"
+      "bytes": 6062,
+      "sha256": "9f486d3b0b024d3b424270659bdb721e2e1b45a9d1a738ca314bf20add56e005"
     },
     {
       "file": "tests/identity.test.mjs",
@@ -10449,8 +11369,8 @@
     },
     {
       "file": "tests/media.integration.mjs",
-      "bytes": 6400,
-      "sha256": "cc3f228afecc8f23dbecab6ed7764f48c9cf006c5c6477d89b8f09576d654b7d"
+      "bytes": 6432,
+      "sha256": "a067a0caf786c1c21ad94a0a62dc01ec0494d3cf1345da1b1f902204ddab496c"
     },
     {
       "file": "tests/network-policy.test.mjs",
@@ -10464,8 +11384,8 @@
     },
     {
       "file": "tests/preferences.test.mjs",
-      "bytes": 12816,
-      "sha256": "ef2488ceacc19c925bd9df2a62644b025f32413d489c0c449a17615d9b7a9fea"
+      "bytes": 12575,
+      "sha256": "e5f485cce16501a76f94fe01e982d58bd8509ee11576b7d1d3aeb6d6ea186deb"
     },
     {
       "file": "tests/progress.test.mjs",
@@ -10474,8 +11394,8 @@
     },
     {
       "file": "tests/release-readiness.test.mjs",
-      "bytes": 4185,
-      "sha256": "9dbc342e96494546f2c883dbd337ead1c8973fbc1f584baada5c5f18afaf2a4f"
+      "bytes": 8522,
+      "sha256": "8c68e89bb7005ac8f7206ef060b914e6ae3516802bb59de129343736da10e215"
     },
     {
       "file": "tests/releases.test.mjs",
@@ -10489,13 +11409,13 @@
     },
     {
       "file": "tests/source-inspection.test.mjs",
-      "bytes": 18141,
-      "sha256": "d988d6aaa8250fdadff1b81b6351deb4543f1fe295e8e70e71a498bca0324359"
+      "bytes": 18246,
+      "sha256": "c7e67e67bcfa256aeae02cf77a9b4d80244a63e54058d7ad8d7e860b7a548412"
     },
     {
       "file": "tests/source-package.test.mjs",
-      "bytes": 4261,
-      "sha256": "396c2fb92adb4bf08678f85e9775e8c6e012b45c2cea628089b74fa61ca46f51"
+      "bytes": 6210,
+      "sha256": "653f757f5f0a70850f03d013d523bab2b60b30e3feb0ee539c411d30e52b4368"
     },
     {
       "file": "tests/source-pages.test.mjs",
@@ -10529,8 +11449,8 @@
     },
     {
       "file": "本地发布验收.md",
-      "bytes": 4520,
-      "sha256": "666d253d5f3069df57fd80fe9d4f48d188ac77a75a51a12c04241110347889f9"
+      "bytes": 6262,
+      "sha256": "15bcce6f76dfb164f6cf6b5e9b2fd4bc67d8cac30d9fe5ed20159619944274b4"
     }
   ]
 }

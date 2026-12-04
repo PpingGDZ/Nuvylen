@@ -161,7 +161,7 @@ export class DownloadEngine extends EventEmitter {
         // The patched native engine consumes task credentials from its private
         // child environment instead of exposing them in the process command line.
         run.nativeEnvironment={
-          DOTNET_BUNDLE_EXTRACT_BASE_DIR:path.join(path.dirname(this.tools.re),'.nuvylen-runtime'),
+          DOTNET_BUNDLE_EXTRACT_BASE_DIR:path.join(this.store.dir,'engine-runtime'),
           NUVYLEN_NETWORK_POLICY:'1',NUVYLEN_ALLOW_LOCAL_NETWORK:settings.allowLocalNetwork?'1':'0',
           NUVYLEN_REQUEST_INPUT:info.url,NUVYLEN_REQUEST_ORIGIN:new URL(info.url).origin,
           NUVYLEN_REQUEST_HEADERS:JSON.stringify(Object.fromEntries(new Headers(info.sourceHeaders||{'User-Agent':settings.userAgent,...headers}))),

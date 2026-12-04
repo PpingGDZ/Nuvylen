@@ -5,7 +5,7 @@ import http from 'node:http';
 import assert from 'node:assert/strict';
 const require=createRequire(import.meta.url),{_electron}=require('playwright');
 const packaged=process.argv.includes('--packaged'),root=await fs.mkdtemp(path.resolve('.runtime/preferences-ui-'));
-const executablePath=packaged?path.resolve('release/Nuvylen-0.1.2/Nuvylen.exe'):require('electron');
+const executablePath=packaged?path.resolve(process.env.NUVYLEN_TEST_EXE||'release/Nuvylen-0.1.2/Nuvylen.exe'):require('electron');
 const server=http.createServer((req,res)=>{res.writeHead(200,{'Content-Type':'application/zip','Content-Length':1024*1024});const chunk=Buffer.alloc(16384,71);let sent=0;const timer=setInterval(()=>{sent+=chunk.length;res.write(chunk);if(sent>=1024*1024){clearInterval(timer);res.end();}},75);res.on('close',()=>clearInterval(timer));});
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 let app;
@@ -27,7 +27,7 @@ try{
  if(!integrity.complete){
   await page.getByRole('heading',{name:'完成首次运行准备',exact:true}).waitFor();
   await app.evaluate(({dialog},folder)=>{dialog.showOpenDialog=async()=>({canceled:false,filePaths:[folder]});},path.resolve('.runtime/release-components'));
-  await page.getByRole('button',{name:'选择组件文件夹',exact:true}).click();
+  await page.getByRole('button',{name:/^(选择组件文件夹|从本地安装)$/,exact:true}).click();
  }
  await page.getByRole('heading',{name:'下载',exact:true}).waitFor();report.checks.push('fresh defaults and mandatory versioned consent');
  await page.getByRole('complementary',{name:'应用侧栏'}).getByRole('button',{name:'设置',exact:true}).click();

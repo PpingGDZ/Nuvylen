@@ -74,7 +74,7 @@ handle('checkUpdates',()=>updates.check({manual:true}));
 handle('updateAction',input=>updates.action(input));
 handle('openUpdatePage',version=>shell.openExternal(updates.page(version)));
 const catalog=JSON.parse(fs.readFileSync(path.join(here,'component-catalog.json'),'utf8'));
-components=new Components(toolsDir,path.resolve(toolsDir,'../recovery'),path.join(app.getPath('userData'),'components'),catalog,{githubRepository:releaseConfig.githubRepository,releaseTag:releaseConfig.componentReleaseTag||`components-${catalog.version.slice(0,12)}`});
+components=new Components(toolsDir,path.resolve(toolsDir,'../recovery'),path.join(app.getPath('userData'),'components'),catalog,{githubRepository:releaseConfig.componentsRepository??releaseConfig.githubRepository,releaseTag:releaseConfig.componentReleaseTag||`components-${catalog.version.slice(0,12)}`});
 componentStatus=await components.status();
 function refreshTools(){for(const [name,file]of Object.entries(tools))tools[name]=path.join(components.directory,path.basename(file));}
 refreshTools();engine=new DownloadEngine(store,tools,decode,systemSession);engine.suspended=consentState(store).required||!componentStatus.complete;
@@ -85,6 +85,7 @@ handle('quitApp',()=>{setImmediate(()=>app.quit());return true;});
 handle('openNotices',async()=>{const error=await shell.openPath(path.resolve(here,'../THIRD_PARTY_NOTICES.md'));if(error)throw new Error(error);});
 handle('programStatus',async()=>{
   componentStatus=await components.status();
+  refreshTools();
   if(!componentStatus.complete){
     updates.schedule();
     engine.suspended=true;

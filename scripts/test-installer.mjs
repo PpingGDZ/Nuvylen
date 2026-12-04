@@ -42,9 +42,8 @@ try{
  await page.getByRole('region',{name:'使用声明全文'}).evaluate(el=>el.scrollTop=el.scrollHeight);
  await page.getByRole('checkbox',{name:'我已阅读并同意使用声明'}).check();
  await page.getByRole('button',{name:'同意并开始使用',exact:true}).click();
- await page.getByRole('heading',{name:'完成首次运行准备'}).waitFor();
- await app.evaluate(({dialog},folder)=>{dialog.showOpenDialog=async()=>({canceled:false,filePaths:[folder]});},path.resolve('.runtime/release-components'));
- await page.getByRole('button',{name:'选择组件文件夹'}).click();
+ assert.equal((await page.evaluate(()=>window.desktop.snapshot())).value.components.complete,true,
+  'The complete installer must extract all required components during installation');
  await page.getByRole('heading',{name:'下载',exact:true}).waitFor({timeout:90000});
  await page.evaluate(async()=>{const s=(await window.desktop.snapshot()).value;await window.desktop.saveSettings({...s.settings,theme:'dark',networkMode:'direct',notifications:false});await window.desktop.addTasks({items:[{url:'https://example.invalid/history.zip',title:'升级记录测试'}],startNow:false});});
  const before=(await page.evaluate(()=>window.desktop.snapshot())).value;
@@ -62,10 +61,11 @@ try{
  await run(path.join(install,'Uninstall Nuvylen.exe'),['/S',`_?=${install}`]);installed=false;
  const db=new DatabaseSync(dbfile,{readOnly:true});
  try{assert.equal(JSON.parse(db.prepare('SELECT data FROM tasks').get().data).id,before.tasks[0].id);}finally{db.close();}
- await fs.access(path.join(profile,'components','ffmpeg.exe'));
+ await fs.access(path.join(profile,'components')).then(()=>assert.fail('complete edition must not install a second component copy'),error=>assert.equal(error.code,'ENOENT'));
+ await fs.access(path.join(install,'resources','engines','ffmpeg.exe')).then(()=>assert.fail('uninstall must remove bundled components'),error=>assert.equal(error.code,'ENOENT'));
  let registered=true;try{await execute('reg.exe',['query',keys[0]],{windowsHide:true});}catch{registered=false;}
  assert.equal(registered,false);
- report.checks.push('uninstall removes its registration while preserving user history, settings and installed components');
+ report.checks.push('uninstall removes its registration and bundled components while preserving user history and settings');
  report.status='passed';console.log(report.checks.join('\n'));
 }catch(error){report.status='failed';report.error=error.stack;throw error;}
 finally{

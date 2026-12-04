@@ -101,10 +101,9 @@ test('missing components download from the verified release and install only aft
    files.push({name,size:data.length,sha256,packedSize:packed.length,packedSha256});payloads.set(name,packed);
   }
   const catalog={version:'123456789abc-build',files},prefix=`Nuvylen-components-${catalog.version.slice(0,12)}-`;
-  const assets=[...payloads].map(([name,data])=>({name:`${prefix}${name}.gz`,browser_download_url:`https://github.com/example/nuvylen/releases/download/v1/${name}.gz`}));
   const systemSession={async fetch(url){
-   if(url==='https://api.github.com/repos/example/nuvylen/releases/tags/components-123456789abc')return new Response(JSON.stringify({assets}),{status:200,headers:{'content-type':'application/json'}});
-   const name=decodeURIComponent(new URL(url).pathname.split('/').at(-1)).replace(/\.gz$/,'');
+   assert.ok(url.startsWith('https://github.com/example/nuvylen/releases/download/components-123456789abc/'));
+   const name=decodeURIComponent(new URL(url).pathname.split('/').at(-1)).slice(prefix.length).replace(/\.gz$/,'');
    return new Response(payloads.get(name),{status:200,headers:{'content-length':String(payloads.get(name).length)}});
   }};
   const manager=new Components(base,recovery,installed,catalog,{githubRepository:'example/nuvylen',releaseTag:'components-123456789abc'}),progress=[];

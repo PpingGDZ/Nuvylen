@@ -5,6 +5,7 @@ import {createHash,randomUUID} from 'node:crypto';
 import {Transform,Readable} from 'node:stream';
 import {createGunzip} from 'node:zlib';
 import {pipeline} from 'node:stream/promises';
+import {idleWatchdog} from './transfer-control.mjs';
 
 const trustedHosts=new Set(['github.com','release-assets.githubusercontent.com','objects.githubusercontent.com']);
 const delay=(ms,signal)=>new Promise((resolve,reject)=>{
@@ -60,7 +61,16 @@ export class Components {
     return bad;
   }
   async status(){
-    const bad=await this.issues();
+    let bad=await this.issues();
+    // An incomplete user-installed copy must not hide healthy bundled files.
+    // Both locations are accepted only after checking the full pinned catalog.
+    if(bad.length){
+      const other=this.directory===this.base?this.installed:this.base;
+      const alternative=await this.issues(other);
+      if(!alternative.length){
+        this.directory=other;bad=[];
+      }
+    }
     return {complete:bad.length===0,total:this.catalog.files.length,missing:bad.length,repairing:Boolean(this.repairing),downloadConfigured:this.downloadConfigured};
   }
   repair(systemSession,onProgress=()=>{},options={}){
@@ -71,59 +81,103 @@ export class Components {
       this.progress=value;
       const now=Date.now();
       if(now-lastProgress>=100||value.percent===0||value.percent>=99){lastProgress=now;onProgress(value);}
-    },this.abort.signal,options.recovery||this.recovery)
+    },this.abort.signal,options.recovery||this.recovery,Boolean(options.recovery))
       .finally(()=>{this.repairing=null;this.progress=null;this.abort=null;});
     return this.repairing;
   }
   cancel(){this.abort?.abort(new Error('组件安装已取消。'));}
-  async releaseAssets(systemSession,signal){
+  releaseAssets(){
     if(!this.downloadConfigured)throw new Error('当前为本地测试版，尚未配置在线发布地址。请选择发布者提供的本地组件文件夹。');
-    const requestSignal=AbortSignal.any([signal,AbortSignal.timeout(30000)]);
-    const url=`https://api.github.com/repos/${this.githubRepository}/releases/tags/${encodeURIComponent(this.releaseTag)}`;
-    const response=await systemSession.fetch(url,{headers:{Accept:'application/vnd.github+json','User-Agent':'Nuvylen'},credentials:'omit',signal:requestSignal});
-    if(!response.ok||!response.body)throw new Error(`无法读取组件发布信息（HTTP ${response.status}），请检查网络后重试。`);
-    const chunks=[];
-    await pipeline(Readable.fromWeb(response.body),bounded(2*1024*1024,chunk=>chunks.push(chunk)),new Transform({transform(_chunk,_encoding,cb){cb();}}),{signal:requestSignal});
-    const release=JSON.parse(Buffer.concat(chunks).toString('utf8'));
-    if(!Array.isArray(release.assets))throw new Error('组件下载服务返回的发布清单无效。');
-    const found=new Map();
-    for(const item of this.catalog.files){
-      const name=`${this.assetPrefix}${item.name}.gz`,asset=release.assets.find(asset=>asset.name===name);
-      if(!asset)throw new Error('发布页缺少与当前程序匹配的组件，请联系发布者。');
-      found.set(item.name,trustedUrl(asset.browser_download_url));
-    }
-    return found;
+    // Names and release tag are already pinned by the shipped, hash-reviewed
+    // catalog. Fetch the assets directly so first use needs no anonymous REST
+    // quota, account, token, or mutable "latest" release metadata.
+    const base=`https://github.com/${this.githubRepository}/releases/download/${encodeURIComponent(this.releaseTag)}/`;
+    return new Map(this.catalog.files.map(item=>[item.name,trustedUrl(base+encodeURIComponent(`${this.assetPrefix}${item.name}.gz`))]));
   }
-  async downloadPacked(url,target,item,done,total,systemSession,onProgress,signal){
+  async downloadPacked(url,target,item,systemSession,onReceived,signal){
     let lastError;
+    const partial=target+'.partial';
     for(let attempt=0;attempt<3;attempt++){
       signal.throwIfAborted();
-      const requestSignal=AbortSignal.any([signal,AbortSignal.timeout(10*60*1000)]);
-      const partial=target+'.partial';
+      let offset=0;
       try{
-        const response=await systemSession.fetch(trustedUrl(url),{headers:{'User-Agent':'Nuvylen','Accept-Encoding':'identity'},credentials:'omit',cache:'no-store',signal:requestSignal});
+        const stat=await fsp.lstat(partial);
+        if(!stat.isFile()||stat.isSymbolicLink())throw new Error('组件缓存路径无效。');
+        if(stat.size<=item.packedSize)offset=stat.size;
+        else await fsp.rm(partial);
+      }catch(error){if(error.code!=='ENOENT')throw error;}
+      if(offset===item.packedSize){
+        if(await verified(partial,item.packedSize,item.packedSha256)){
+          await fsp.rename(partial,target);onReceived(offset);return;
+        }
+        await fsp.rm(partial);offset=0;
+      }
+      onReceived(offset);
+      // Slow connections may take more than ten minutes while still making
+      // progress. Only time with no data counts toward this deadline.
+      const idle=idleWatchdog(30,[signal]);
+      try{
+        const headers={'User-Agent':'Nuvylen','Accept-Encoding':'identity'};
+        if(offset)headers.Range=`bytes=${offset}-`;
+        const response=await systemSession.fetch(trustedUrl(url),{headers,credentials:'omit',cache:'no-store',signal:idle.signal});
         if(response.url)trustedUrl(response.url);
-        if(!response.ok||!response.body)throw new Error(`组件下载失败（HTTP ${response.status}）。`);
+        idle.reset();
+        if(response.status===416){
+          await response.body?.cancel();await fsp.rm(partial,{force:true});onReceived(0);
+          throw new Error('组件续传范围已失效，将重新获取当前组件。');
+        }
+        if(!response.ok||!response.body){
+          await response.body?.cancel();
+          const missing=[404,410].includes(response.status);
+          const denied=[401,403,429].includes(response.status);
+          const text=missing?`当前版本的运行组件尚未公开，或发布页缺少组件（HTTP ${response.status}）。请使用发布者提供的组件包，通过“从本地安装”继续。`:
+            denied?`组件下载服务拒绝访问（HTTP ${response.status}）。请稍后重试，或使用“从本地安装”。`:`组件下载失败（HTTP ${response.status}）。`;
+          const error=new Error(text);
+          error.retryable=!(missing||denied||response.status===400);
+          throw error;
+        }
+        if(response.status===206){
+          const range=/^bytes (\d+)-(\d+)\/(\d+)$/.exec(response.headers.get('content-range')||'');
+          if(!range||Number(range[1])!==offset||Number(range[2])!==item.packedSize-1||Number(range[3])!==item.packedSize){
+            await response.body.cancel();await fsp.rm(partial,{force:true});onReceived(0);
+            throw new Error('组件续传响应与清单不一致，已停止拼接。');
+          }
+        }else if(response.status===200){
+          // Servers may ignore Range. Restart this asset rather than appending
+          // a complete response to an old prefix.
+          offset=0;onReceived(0);
+        }else{
+          await response.body.cancel();throw new Error(`组件下载响应无效（HTTP ${response.status}）。`);
+        }
         const header=response.headers.get('content-length');
-        if(header&&Number(header)!==item.packedSize){await response.body.cancel();throw new Error('组件长度与清单不一致。');}
-        const hash=createHash('sha256');let size=0;
-        const meter=bounded(item.packedSize,(chunk,received)=>{
-          size=received;hash.update(chunk);
-          onProgress({file:'正在下载运行组件',received:done+received,total,percent:Math.min(98,Math.floor((done+received)/total*98))});
+        if(header&&Number(header)!==item.packedSize-offset){await response.body.cancel();throw new Error('组件长度与清单不一致。');}
+        const meter=bounded(item.packedSize-offset,(_chunk,received)=>{
+          idle.reset();onReceived(offset+received);
         });
-        await pipeline(Readable.fromWeb(response.body),meter,fs.createWriteStream(partial,{flags:'w'}),{signal:requestSignal});
-        if(size!==item.packedSize||hash.digest('hex')!==item.packedSha256)throw new Error('组件下载校验失败。');
+        await pipeline(Readable.fromWeb(response.body),meter,fs.createWriteStream(partial,{flags:offset?'a':'w'}),{signal:idle.signal});
+        idle.close();
+        // Hash the complete file, including a prefix saved by an earlier run.
+        // No partial or resumed data can be enabled before this check passes.
+        if(!await verified(partial,item.packedSize,item.packedSha256)){
+          const stat=await fsp.stat(partial);
+          if(stat.size>=item.packedSize){await fsp.rm(partial,{force:true});onReceived(0);}
+          throw new Error('组件下载校验失败。');
+        }
         await fsp.rename(partial,target);return;
       }catch(error){
         lastError=error;
-        await fsp.rm(partial,{force:true});
         if(signal.aborted)throw signal.reason;
+        if(error.retryable===false)throw error;
+        idle.close();
         if(attempt<2)await delay(500*(attempt+1),signal);
-      }
+      }finally{idle.close();}
     }
-    throw new Error(`${lastError.message} 已保留下载完成的组件，可以重试。`);
+    throw new Error(`组件下载未完成。已保留下载进度，请检查网络或系统代理后重试，也可以使用“从本地安装”。\n${lastError.message}`);
   }
-  async restore(systemSession,onProgress,signal,recovery){
+  async restore(systemSession,onProgress,signal,recovery,localOnly=false){
+    onProgress({file:localOnly?'正在验证本地组件':'正在连接下载服务',received:0,total:0,percent:0});
+    const current=await this.status();
+    if(current.complete)return {...current,repaired:0};
     const bad=await this.issues();
     if(!bad.length)return {...await this.status(),repaired:0};
     const parent=path.dirname(this.installed),cache=path.join(parent,'component-downloads',this.catalog.version);
@@ -142,16 +196,32 @@ export class Components {
         }else if(await verified(cached,item.packedSize,item.packedSha256))sources.set(item.name,cached);
         else remote.push(item);
       }
+      if(localOnly&&remote.length)throw new Error('所选文件夹缺少匹配的组件。请先完整解压配套组件包，再选择包含 .gz 文件的文件夹。');
       const total=bad.reduce((sum,item)=>sum+item.packedSize,0);
-      let done=bad.filter(item=>sources.has(item.name)).reduce((sum,item)=>sum+item.packedSize,0);
+      const done=bad.filter(item=>sources.has(item.name)).reduce((sum,item)=>sum+item.packedSize,0);
       onProgress({file:remote.length?'正在连接下载服务':'正在验证本地组件',received:done,total,percent:Math.floor(done/total*98)});
-      const assets=remote.length?await this.releaseAssets(systemSession,signal):null;
+      const assets=remote.length?this.releaseAssets():null;
       if(remote.length)await fsp.mkdir(cache,{recursive:true});
-      for(const item of remote){
-        const packed=path.join(cache,item.name+'.gz');
-        await this.downloadPacked(assets.get(item.name),packed,item,done,total,systemSession,onProgress,signal);
-        sources.set(item.name,packed);done+=item.packedSize;
-      }
+      // Keep a small fixed connection budget; do not launch ten competing
+      // requests or make a slow asset hold up all other components.
+      const received=new Map(),stop=new AbortController();
+      const downloadSignal=AbortSignal.any([signal,stop.signal]);
+      let next=0,failure;
+      await Promise.all(Array.from({length:Math.min(3,remote.length)},async()=>{
+        try{
+          while(next<remote.length){
+            downloadSignal.throwIfAborted();
+            const item=remote[next++],packed=path.join(cache,item.name+'.gz');
+            await this.downloadPacked(assets.get(item.name),packed,item,systemSession,value=>{
+              received.set(item.name,value);
+              const bytes=done+[...received.values()].reduce((sum,value)=>sum+value,0);
+              onProgress({file:bytes?'正在下载运行组件':'正在连接下载服务',received:bytes,total,percent:Math.min(98,Math.floor(bytes/total*98))});
+            },downloadSignal);
+            sources.set(item.name,packed);
+          }
+        }catch(error){if(!failure){failure=error;stop.abort(error);}}
+      }));
+      if(failure)throw failure;
       for(const item of this.catalog.files){
         signal.throwIfAborted();
         const target=path.join(stage,item.name);

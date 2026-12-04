@@ -46,7 +46,7 @@ build, not an independent attestation of the final build environment.
 | `50-libjxl / testdata`, `third_party/googletest` | 2 | Recipe sets `BUILD_TESTING=OFF`. Parent `CMakeLists.txt` gates testdata validation and `third_party/testing.cmake` gates GoogleTest on that option. |
 | `50-libjxl / third_party/brotli`, `third_party/lcms` | 2 | Recipe declares separate brotli/lcms2 dependencies and forces system Brotli/LCMS2. `third_party/CMakeLists.txt` selects the external packages under those options. The separate cached sources remain in the source index. |
 | `50-libjxl / third_party/libpng`, `third_party/zlib`, `third_party/sjpeg`, `third_party/skcms` | 4 | Recipe disables bundled libpng, sjpeg and skcms. Parent `third_party/CMakeLists.txt` gates these bundled targets; bundled zlib is under the libpng bundling branch. Any external PNG/zlib libraries are a separate dependency, not evidence that these submodules are needed. |
-| `50-libjxl / third_party/libjpeg-turbo` | 1 | Recipe disables tools and JPEGLI. No direct `libjpeg-turbo` reference was found in the cached CMake files inspected. That absence alone does not establish its scope; retain this item for final dependency review. |
+| `50-libjxl / third_party/libjpeg-turbo` | 1 | Reviewed all cached CMake/preparation inputs: references occur only in `.gitmodules`, `deps.sh` and `tools/scripts/install_deps.sh`, never in CMake inputs. The pinned recipe initializes Highway only and invokes neither helper script; tools and JPEGLI are disabled. This module is outside the selected build. Full inspected-file hashes are in `SUPPLEMENTAL_NOTICES.json`. |
 | `50-snappy / third_party/benchmark`, `third_party/googletest` | 2 | Recipe explicitly disables tests, benchmarks and fuzzing. These testing dependencies are outside those selected targets. |
 | `50-srt / submodules/abi-compliance-checker` | 1 | Source references identify the separate `scripts/abi-check.tcl` maintenance tool and ABI workflow. The selected recipe invokes normal CMake/build/install and does not invoke that tool. This records its maintenance role; it does not attest to all upstream CI activity. |
 | `99-librsvg / librsvg-rebind/gir`, `librsvg-rebind/gir-files` | 2 | Parent `librsvg-rebind/README.md` and `regen.sh` use these for explicit binding regeneration. `Cargo.toml` excludes the gir generator from the workspace. The selected recipe disables introspection/vala and does not call `regen.sh`. Regeneration inputs may still be useful supporting source and are not asserted to be runtime libraries. |
@@ -54,7 +54,9 @@ build, not an independent attestation of the final build environment.
 ## Remaining limits
 
 The table accounts for the cache declarations without labeling all absent
-modules as missing runtime source. It does not clear the actual transitive
-link graph, per-file license choices, generated-file differences, rav1e's
-post-update Cargo state, or compiler/runtime provenance. The source-manifest
-status and public release gate remain incomplete.
+modules as missing runtime source. Later local license selections, prepared
+source deltas and the source-superset delivery are recorded in
+`LICENSE_REVIEW.json`, `SOURCE_ACCESS.md` and `REBUILD.md`.
+An exact retained static-link graph and rav1e's original final root lockfile
+are not claimed. Public source access, final packaging and Windows/online
+acceptance remain separate release conditions.

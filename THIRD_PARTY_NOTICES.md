@@ -21,14 +21,30 @@ Full npm runtime notices are in `licenses/npm`; Electron's MIT notice is in `lic
 
 The reviewed native build uses the SDK in `native/global.json`, runtime and recipe in `native/build.json`, and three NuGet lockfiles in `native/locks`. Its source archive, patch, added policy source and build inputs are pinned in the engine manifest. `scripts/build-native-engine.mjs` builds a candidate without automatically trusting a new hash.
 
-Moving the media binaries to a first-run component download does not remove redistribution duties. The exact FFmpeg core source has been collected and hashed. The recipe commit has been matched to the upstream release tag and successful scheduled build, and the release asset digest matches the pinned archive. The associated 2,257,452,332-byte source-cache artifact has now been collected and its upstream SHA256 verified; 129 regular source archives and 129 aliases were inventoried without executing upstream code. Complete transitive license clearance, source-tree revision correspondence and build-image/toolchain provenance remain unverified. `licenses/source-manifest.json` deliberately records this as incomplete. `licenses/SOURCE_REQUIREMENTS.md` tracks the remaining work. This local test build is not a declaration that this review is complete. The application's MIT license does not replace the licenses of these components.
+Moving media binaries to first-run component downloads does not remove
+redistribution duties. The local delivery includes 84 selected prepared source
+archives, 275 original rav1e registry archives, fixed FFmpeg/recipe/supporting
+sources and matching Rust standard-library source. The selected 89 build stages
+and 658 Rust package license choices are recorded in
+`distribution/ffmpeg/LICENSE_REVIEW.json`. Full binary notices and source-access
+instructions are in `licenses/ffmpeg-dependencies`.
+
+The separate source assets, manifest and checksums must accompany the matching
+component release; see `distribution/ffmpeg/SOURCE_ACCESS.md` and `REBUILD.md`.
+Ordinary users do not need these source assets to run Nuvylen. Original per-file
+grants and simultaneous license obligations remain applicable; the application's
+MIT license does not replace them.
+
+Local preparation is not public availability or overall release approval.
+Original final rav1e lockfile recovery and a bit-identical FFmpeg rebuild are
+not claimed. The recovered registry source superset, original recipe,
+prepared-source changes, selected license choices and full notices are retained.
+See `licenses/SOURCE_REQUIREMENTS.md` for publication and final-package conditions.
 
 No MediaGo, HeiSir2014 or Momo project code or assets have been copied into this application.
 
-The local source preview separately includes `distribution/ffmpeg` with
-upstream notice candidates, fixed build recipes and source-correspondence
-evidence. These materials do not constitute a complete corresponding-source
-distribution or a cleared linked dependency inventory. They are excluded from
-the application package. Final selected dependencies, generated/prepared
-sources, rav1e's post-update build lock state and original build provenance
-remain under review.
+The local source preview includes `distribution/ffmpeg` for source evidence,
+recipes, patches and review scope. Large source archives stay in separate
+release attachments; only the compact notices and source-access instructions
+are added to binary distributions. Source delivery retains optional, test and
+other-target packages conservatively, without asserting that all are linked.

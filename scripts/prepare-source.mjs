@@ -18,10 +18,10 @@ const publicDocs=['docs/PUBLISHING.md','docs/assets/README.md',
   ...['downloads','completed','settings'].flatMap(view=>['zh-Hans','en'].map(locale=>`docs/assets/${view}.${locale}.png`)),
   '.github/ISSUE_TEMPLATE/bug_report.yml','.github/ISSUE_TEMPLATE/feature_request.yml'];
 const scriptNames=new Set(['dev.mjs','setup-engines.mjs','build-native-engine.mjs','package-component-assets.mjs',
-  'package-folder.mjs','prepare-source.mjs','check-release.mjs','verify-local-package.mjs','collect-third-party-sources.mjs','verify-ffmpeg-provenance.mjs','inspect-source-cache.py','review-ffmpeg-sources.py',
-  'prepare-ffmpeg-evidence.py','verify-cached-git.py','verify-ffmpeg-vendor.py','verify-ffmpeg-svn.py','verify-ffmpeg-tags.py','verify-ffmpeg-prepared.py','verify-ffmpeg-submodules.py','verify-ffmpeg-build-state.py','verify-ffmpeg-build-cache.py','verify-ffmpeg-rust-notices.py','verify-ffmpeg-scope.py',
-  'after-pack.cjs','brand-assets.mjs','brand-executable.mjs','download-artifact.mjs','installer.nsh','installer-languages.nsh','sync-installer-languages.mjs','capture-project-docs.mjs',
-  'test-ui.mjs','test-i18n-ui.mjs','test-i18n-desktop.mjs','test-updates-ui.mjs','test-updates-desktop.mjs','test-source-pages-desktop.mjs','test-native-policy.mjs','test-native-engine-security.mjs','test-system-tunnel.mjs','test-packaged-system-tunnel.mjs','test-signed-link-recovery.mjs','test-component-setup.mjs','test-installer.mjs','test-desktop-preferences.mjs','test-legacy-migration.mjs']);
+  'package-folder.mjs','electron-builder-lite.cjs','prepare-source.mjs','check-release.mjs','verify-local-package.mjs','collect-third-party-sources.mjs','verify-ffmpeg-provenance.mjs','inspect-source-cache.py','review-ffmpeg-sources.py',
+  'prepare-ffmpeg-evidence.py','verify-cached-git.py','verify-ffmpeg-vendor.py','verify-ffmpeg-svn.py','verify-ffmpeg-tags.py','verify-ffmpeg-prepared.py','verify-ffmpeg-submodules.py','verify-ffmpeg-build-state.py','verify-ffmpeg-build-cache.py','verify-ffmpeg-rust-notices.py','verify-ffmpeg-scope.py','verify-ffmpeg-generated.py','verify-ffmpeg-final-build.py','verify-ffmpeg-rust-runtime.py',
+  'prepare-ffmpeg-delivery.py','verify-ffmpeg-delivery.py','after-pack.cjs','brand-assets.mjs','brand-executable.mjs','download-artifact.mjs','installer.nsh','installer-languages.nsh','sync-installer-languages.mjs','capture-project-docs.mjs',
+  'test-ui.mjs','test-i18n-ui.mjs','test-i18n-desktop.mjs','test-updates-ui.mjs','test-updates-desktop.mjs','test-source-pages-desktop.mjs','test-native-policy.mjs','test-native-engine-security.mjs','test-system-tunnel.mjs','test-packaged-system-tunnel.mjs','test-signed-link-recovery.mjs','test-component-setup.mjs','test-bundled-first-run.mjs','test-components-online.mjs','test-installer.mjs','test-desktop-preferences.mjs','test-legacy-migration.mjs','test-release-artifacts.mjs']);
 const files=[];
 const actualRoot=await fs.realpath(root);
 async function checkedFile(file){
@@ -37,14 +37,18 @@ async function walk(dir){
     if(item.isSymbolicLink())throw new Error(`Source symlinks are not supported: ${dir}/${item.name}`);
     const relative=path.posix.join(dir,item.name);
     if(item.isDirectory()){
-      const reviewedPkgconfig=relative==='distribution/ffmpeg/build-state/installed-pkgconfig/lib';
-      if(['node_modules','__pycache__','obj','bin','include','lib','presets'].includes(item.name)&&!reviewedPkgconfig)continue;
+      if(['node_modules','__pycache__'].includes(item.name))continue;
+      // Reviewed notice paths can contain "lib" or "include". Their original
+      // hierarchy must survive; binary/source archives have a separate channel.
+      const reviewedEvidence=relative.startsWith('distribution/ffmpeg/');
+      if(['obj','bin','include','lib','presets'].includes(item.name)&&!reviewedEvidence)continue;
       await walk(relative);
     }else{
       if(dir==='scripts'&&!scriptNames.has(item.name))continue;
-      if(dir==='tests'&&!/\.test\.mjs$|^media\.integration\.mjs$|^ffmpeg_scope_test\.py$/.test(item.name))continue;
+      if(dir==='tests'&&!/\.test\.mjs$|^media\.integration\.mjs$|^ffmpeg_(?:scope|generated|final_build|delivery)_test\.py$/.test(item.name))continue;
       if(dir==='patches'&&item.name!=='re-nuvylen.patch')continue;
-      if(/\.(?:exe|dll|sqlite|db|log|m4s|zip|gz|pdb|nupkg|pyc|pyo)$/i.test(item.name))continue;
+      const reviewedLibraryNotice=relative.startsWith('distribution/ffmpeg/notice-candidates/')&&item.name==='COPYING.LIB';
+      if(/\.(?:exe|dll|a|lib|o|obj|rlib|bc|sqlite|db|log|m4s|zip|gz|xz|tar|7z|crate|dockerbuild|pdb|nupkg|pyc|pyo)$/i.test(item.name)&&!reviewedLibraryNotice)continue;
       files.push(relative);
     }
   }

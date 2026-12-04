@@ -1,0 +1,1064 @@
+{
+  "schemaVersion": 1,
+  "passed": true,
+  "releaseCleared": false,
+  "scope": "original-library-Rust-identifiers-and-matching-standard-library-source-notices",
+  "runId": 44902425207,
+  "recipeCommit": "7f2a6b1050d302144de8366afa37a75e46f326aa",
+  "buildCacheReportSha256": "7bfba71a80ab5df440d7323f70bc88abcf9c715068bfa489ee802bdf06d43bc1",
+  "originalInstalledLayerSha256": "861cda89db025f5e37caaa2edcf73192b6d0e39e4de2779c277a2dd669cb8ec2",
+  "originalLibrary": {
+    "sourcePath": "opt/ffbuild/lib/librav1e.a",
+    "bytes": 10203028,
+    "sha256": "2d4761fb75981c8163d5ebd2fc540bac4742a00fa90c395ab4eabf998ba5d008"
+  },
+  "rustCommit": "0ef1bc386059596dada8fb65b50425aab2ea637a",
+  "rustVersion": "1.100.0 (0ef1bc386 2026-11-09)",
+  "identityBasis": "embedded original library compiler/source identifiers plus official distribution version files",
+  "upstreamDistributions": {
+    "source": {
+      "file": "rust-runtime/rust-src-1.100.0.tar.xz",
+      "url": "https://static.rust-lang.org/dist/rust-src-1.100.0.tar.xz",
+      "size": 5943864,
+      "sha256": "107afa7819b500c573b21a160b08f1a20bc2dfd99550717e1ffbbdb09da7ec6e",
+      "commit": "0ef1bc386059596dada8fb65b50425aab2ea637a",
+      "role": "standard-library-source-including-vendored-dependencies"
+    },
+    "referenceDistribution": {
+      "file": "rust-runtime/rust-std-1.100.0-x86_64-pc-windows-gnu.tar.xz",
+      "url": "https://static.rust-lang.org/dist/rust-std-1.100.0-x86_64-pc-windows-gnu.tar.xz",
+      "size": 28155148,
+      "sha256": "f96259e34f86f270d75944cfd870b40003c9601678269a2751708e5a0000ab06",
+      "commit": "0ef1bc386059596dada8fb65b50425aab2ea637a",
+      "role": "upstream-binary-reference-only-not-an-application-component"
+    }
+  },
+  "distributionVersions": {
+    "source": {
+      "git-commit-hash": "0ef1bc386059596dada8fb65b50425aab2ea637a",
+      "version": "1.100.0 (0ef1bc386 2026-11-09)"
+    },
+    "referenceDistribution": {
+      "git-commit-hash": "0ef1bc386059596dada8fb65b50425aab2ea637a",
+      "version": "1.100.0 (0ef1bc386 2026-11-09)"
+    }
+  },
+  "standardLibraryLocks": [
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/Cargo.lock",
+      "sha256": "45e36114b9fbeb1a778c470ea4e3a6e31b9ac2029de0d9a7077abac757ec0b29",
+      "packages": [
+        {
+          "name": "addr2line",
+          "version": "0.27.1",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "e567177890eb1617b1f774005b66b26b2377afd138a2ca37aae7d8f0c81429d4"
+        },
+        {
+          "name": "adler2",
+          "version": "2.0.1",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa"
+        },
+        {
+          "name": "alloc",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "alloctests",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "cc",
+          "version": "1.4.3",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "509591b7bcd67f4ef775afad7662703b4935daaa6ec0e5605cfb1090b32a2b6d"
+        },
+        {
+          "name": "cfg-if",
+          "version": "1.0.4",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
+        },
+        {
+          "name": "compiler_builtins",
+          "version": "0.1.160",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "core",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "coretests",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "dlmalloc",
+          "version": "0.2.14",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "ad5208a115eaba24916f7456929832e310a81518c641f93fee4f89aa93aa3675"
+        },
+        {
+          "name": "find-msvc-tools",
+          "version": "0.1.11",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "d45db016d36b838f563236e9193d0ee6ce38f3f68b6c94e914b4929c96bbb890"
+        },
+        {
+          "name": "foldhash",
+          "version": "0.2.0",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb"
+        },
+        {
+          "name": "fortanix-sgx-abi",
+          "version": "0.6.1",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "5efc85edd5b83e8394f4371dd0da6859dff63dd387dab8568fece6af4cde6f84"
+        },
+        {
+          "name": "getopts",
+          "version": "0.2.24",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "cfe4fbac503b8d1f88e6676011885f34b7174f46e59956bba534ba83abded4df"
+        },
+        {
+          "name": "gimli",
+          "version": "0.34.0",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "1033caf0b349c518623b5396bfb2cf0bddf44f0306d543a250e5743297aafd10"
+        },
+        {
+          "name": "hashbrown",
+          "version": "0.17.1",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a"
+        },
+        {
+          "name": "hermit-abi",
+          "version": "0.5.3",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "e17592d60ebacc7d5e169f4663c5f84f9161cc90328abcfe8456f41e4dfcb284"
+        },
+        {
+          "name": "libc",
+          "version": "0.2.189",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "3eaf3ede3fee6db1a4c2ee091bf8a8b4dccdc6d17f656fb07896ee72867612f2"
+        },
+        {
+          "name": "memchr",
+          "version": "2.8.3",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
+        },
+        {
+          "name": "miniz_oxide",
+          "version": "0.9.1",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c"
+        },
+        {
+          "name": "moto-rt",
+          "version": "0.17.4",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "9f3c01b588c6d37e3f4f065712c4f33e12fad17ad4152a70e8346991e2bbe92e"
+        },
+        {
+          "name": "object",
+          "version": "0.39.1",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "2e5a6c098c7a3b6547378093f5cc30bc54fd361ce711e05293a5cc589562739b"
+        },
+        {
+          "name": "panic_abort",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "panic_unwind",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "proc_macro",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "profiler_builtins",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "r-efi",
+          "version": "5.3.0",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "69cdb34c158ceb288df11e18b4bd39de994f6657d83847bdffdbd7f346754b0f"
+        },
+        {
+          "name": "r-efi-alloc",
+          "version": "2.1.0",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "dc2f58ef3ca9bb0f9c44d9aa8537601bcd3df94cc9314a40178cadf7d4466354"
+        },
+        {
+          "name": "rand",
+          "version": "0.9.5",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "b9ef1d0d795eb7d84685bca4f72f3649f064e6641543d3a8c415898726a57b41"
+        },
+        {
+          "name": "rand_core",
+          "version": "0.9.5",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "76afc826de14238e6e8c374ddcc1fa19e374fd8dd986b0d2af0d02377261d83c"
+        },
+        {
+          "name": "rand_xorshift",
+          "version": "0.4.0",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "513962919efc330f829edb2535844d1b912b0fbe2ca165d613e4e8788bb05a5a"
+        },
+        {
+          "name": "rustc-demangle",
+          "version": "0.1.28",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "b74b56ffa8bb2830709a538c2cbcae9aa062db0d2a42563bfb09bdaae44020eb"
+        },
+        {
+          "name": "rustc-literal-escaper",
+          "version": "0.0.8",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "bfe6f213fb658c8fb95baabd5420393438cf5a98d707f5dd701d9197c705f71e"
+        },
+        {
+          "name": "rustc-std-workspace-alloc",
+          "version": "1.99.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "rustc-std-workspace-core",
+          "version": "1.99.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "rustc-std-workspace-std",
+          "version": "1.99.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "shlex",
+          "version": "2.0.1",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "f8fadd59c855ef2080decdef8ff161eb6661b86933c9d82e5ba29dc602a55aba"
+        },
+        {
+          "name": "std",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "std_detect",
+          "version": "0.1.5",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "sysroot",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "test",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "unwind",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "unwinding",
+          "version": "0.2.10",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "4b134ada16dda9e435abe2a6d76a01d497bc60707357845a15f9b0ed42dc88ce"
+        },
+        {
+          "name": "vex-sdk",
+          "version": "0.27.1",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "79e5fe15afde1305478b35e2cb717fff59f485428534cf49cfdbfa4723379bf6"
+        },
+        {
+          "name": "wasip1",
+          "version": "1.0.0",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "b5e26842486624357dbeb8f0381cf1fb42f022291fd787d4a816768fec8cc760"
+        },
+        {
+          "name": "wasip2",
+          "version": "2.0.1+wasi-0.2.12",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "89aafd4b69fb41a64cfd5d7f214cde92ab422ec4d9bcd55fcc816d3f5f49bbf3"
+        },
+        {
+          "name": "wasip3",
+          "version": "0.9.0+wasi-0.3.0",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "f1d5749fdf69bb9400562eba50f8f25f5cd800ef4b74300038b6f99ae7409674"
+        },
+        {
+          "name": "windows-link",
+          "version": "0.0.0",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "windows-sys",
+          "version": "0.61.100",
+          "source": null,
+          "checksum": null
+        },
+        {
+          "name": "wit-bindgen",
+          "version": "0.62.0",
+          "source": "registry+https://github.com/rust-lang/crates.io-index",
+          "checksum": "53cb4b5556c3a791e86838ea287782bdafa704d55b0e68b5b81a3a16b9ea5f4b"
+        }
+      ],
+      "scope": "upstream-standard-library-lock-not-rav1e-final-lock"
+    }
+  ],
+  "vendoredSourcePackages": [
+    {
+      "directory": "addr2line-0.27.1",
+      "name": "addr2line",
+      "version": "0.27.1",
+      "license": "Apache-2.0 OR MIT",
+      "license-file": null
+    },
+    {
+      "directory": "adler2-2.0.1",
+      "name": "adler2",
+      "version": "2.0.1",
+      "license": "0BSD OR MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "cc-1.4.3",
+      "name": "cc",
+      "version": "1.4.3",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "cfg-if-1.0.4",
+      "name": "cfg-if",
+      "version": "1.0.4",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "dlmalloc-0.2.14",
+      "name": "dlmalloc",
+      "version": "0.2.14",
+      "license": "MIT/Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "find-msvc-tools-0.1.11",
+      "name": "find-msvc-tools",
+      "version": "0.1.11",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "foldhash-0.2.0",
+      "name": "foldhash",
+      "version": "0.2.0",
+      "license": "Zlib",
+      "license-file": null
+    },
+    {
+      "directory": "fortanix-sgx-abi-0.6.1",
+      "name": "fortanix-sgx-abi",
+      "version": "0.6.1",
+      "license": "MPL-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "getopts-0.2.24",
+      "name": "getopts",
+      "version": "0.2.24",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "gimli-0.34.0",
+      "name": "gimli",
+      "version": "0.34.0",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "hashbrown-0.17.1",
+      "name": "hashbrown",
+      "version": "0.17.1",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "hermit-abi-0.5.3",
+      "name": "hermit-abi",
+      "version": "0.5.3",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "libc-0.2.189",
+      "name": "libc",
+      "version": "0.2.189",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "memchr-2.8.3",
+      "name": "memchr",
+      "version": "2.8.3",
+      "license": "Unlicense OR MIT",
+      "license-file": null
+    },
+    {
+      "directory": "miniz_oxide-0.9.1",
+      "name": "miniz_oxide",
+      "version": "0.9.1",
+      "license": "MIT OR Zlib OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "moto-rt-0.17.4",
+      "name": "moto-rt",
+      "version": "0.17.4",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "object-0.39.1",
+      "name": "object",
+      "version": "0.39.1",
+      "license": "Apache-2.0 OR MIT",
+      "license-file": null
+    },
+    {
+      "directory": "r-efi-5.3.0",
+      "name": "r-efi",
+      "version": "5.3.0",
+      "license": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
+      "license-file": null
+    },
+    {
+      "directory": "r-efi-alloc-2.1.0",
+      "name": "r-efi-alloc",
+      "version": "2.1.0",
+      "license": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
+      "license-file": null
+    },
+    {
+      "directory": "rand-0.9.5",
+      "name": "rand",
+      "version": "0.9.5",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "rand_core-0.9.5",
+      "name": "rand_core",
+      "version": "0.9.5",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "rand_xorshift-0.4.0",
+      "name": "rand_xorshift",
+      "version": "0.4.0",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "rustc-demangle-0.1.28",
+      "name": "rustc-demangle",
+      "version": "0.1.28",
+      "license": "MIT/Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "rustc-literal-escaper-0.0.8",
+      "name": "rustc-literal-escaper",
+      "version": "0.0.8",
+      "license": "Apache-2.0 OR MIT",
+      "license-file": null
+    },
+    {
+      "directory": "shlex-2.0.1",
+      "name": "shlex",
+      "version": "2.0.1",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "unwinding-0.2.10",
+      "name": "unwinding",
+      "version": "0.2.10",
+      "license": "MIT OR Apache-2.0",
+      "license-file": null
+    },
+    {
+      "directory": "vex-sdk-0.27.1",
+      "name": "vex-sdk",
+      "version": "0.27.1",
+      "license": "MIT",
+      "license-file": null
+    },
+    {
+      "directory": "wasip1-1.0.0",
+      "name": "wasip1",
+      "version": "1.0.0",
+      "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "license-file": null
+    },
+    {
+      "directory": "wasip2-2.0.1+wasi-0.2.12",
+      "name": "wasip2",
+      "version": "2.0.1+wasi-0.2.12",
+      "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "license-file": null
+    },
+    {
+      "directory": "wasip3-0.9.0+wasi-0.3.0",
+      "name": "wasip3",
+      "version": "0.9.0+wasi-0.3.0",
+      "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "license-file": null
+    },
+    {
+      "directory": "wit-bindgen-0.62.0",
+      "name": "wit-bindgen",
+      "version": "0.62.0",
+      "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "license-file": null
+    }
+  ],
+  "noticeCandidates": [
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/adler2-2.0.1/LICENSE-0BSD",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/adler2-2.0.1/LICENSE-0BSD",
+      "bytes": 665,
+      "sha256": "861399f8c21c042b110517e76dc6b63a2b334276c8cf17412fc3c8908ca8dc17"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/wit-bindgen-0.62.0/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wit-bindgen-0.62.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/wasip3-0.9.0+wasi-0.3.0/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wasip3-0.9.0+wasi-0.3.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rand_xorshift-0.4.0/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand_xorshift-0.4.0/LICENSE-APACHE",
+      "bytes": 9724,
+      "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/gimli-0.34.0/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/gimli-0.34.0/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/unwinding-0.2.10/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/unwinding-0.2.10/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/adler2-2.0.1/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/adler2-2.0.1/LICENSE-APACHE",
+      "bytes": 10860,
+      "sha256": "8ada45cd9f843acf64e4722ae262c622a2b3b3007c7310ef36ac1061a30f6adb"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/shlex-2.0.1/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/shlex-2.0.1/LICENSE-APACHE",
+      "bytes": 566,
+      "sha256": "553fffcd9b1cb158bc3e9edc35da85ca5c3b3d7d2e61c883ebcfa8a65814b583"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/hashbrown-0.17.1/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/hashbrown-0.17.1/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/addr2line-0.27.1/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/addr2line-0.27.1/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/object-0.39.1/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/object-0.39.1/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/find-msvc-tools-0.1.11/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/find-msvc-tools-0.1.11/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/wasip2-2.0.1+wasi-0.2.12/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wasip2-2.0.1+wasi-0.2.12/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/cc-1.4.3/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/cc-1.4.3/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/hermit-abi-0.5.3/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/hermit-abi-0.5.3/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/cfg-if-1.0.4/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/cfg-if-1.0.4/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/moto-rt-0.17.4/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/moto-rt-0.17.4/LICENSE-APACHE",
+      "bytes": 10851,
+      "sha256": "69fef7b0f322a65554156141f2bc6256ed0bb78cba7e49f0d8829d7ec4ee62cd"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/dlmalloc-0.2.14/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/dlmalloc-0.2.14/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/getopts-0.2.24/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/getopts-0.2.24/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rand-0.9.5/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand-0.9.5/LICENSE-APACHE",
+      "bytes": 9724,
+      "sha256": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rand_core-0.9.5/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand_core-0.9.5/LICENSE-APACHE",
+      "bytes": 10282,
+      "sha256": "6df43f6f4b5d4587f3d8d71e45532c688fd168afa5fe89d571cb32fa09c4ef51"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rustc-literal-escaper-0.0.8/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rustc-literal-escaper-0.0.8/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rustc-demangle-0.1.28/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rustc-demangle-0.1.28/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/libc-0.2.189/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/libc-0.2.189/LICENSE-APACHE",
+      "bytes": 9723,
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/portable-simd/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/portable-simd/LICENSE-APACHE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/portable-simd/crates/core_simd/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/portable-simd/crates/core_simd/LICENSE-APACHE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/backtrace/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/backtrace/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/stdarch/crates/core_arch/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/stdarch/crates/core_arch/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/stdarch/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/stdarch/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/stdarch/crates/intrinsic-test/LICENSE-APACHE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/stdarch/crates/intrinsic-test/LICENSE-APACHE",
+      "bytes": 10847,
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/foldhash-0.2.0/LICENSE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/foldhash-0.2.0/LICENSE",
+      "bytes": 856,
+      "sha256": "b1181a40b2a7b25cf66fd01481713bc1005df082c53ef73e851e55071b102744"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/miniz_oxide-0.9.1/LICENSE",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/miniz_oxide-0.9.1/LICENSE",
+      "bytes": 1213,
+      "sha256": "4108245a1f2df9d4e94df8abed5b4ba0759bb2f9b40a6b939f1be141077ae50b"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/memchr-2.8.3/COPYING",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/memchr-2.8.3/COPYING",
+      "bytes": 126,
+      "sha256": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/r-efi-alloc-2.1.0/AUTHORS",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/r-efi-alloc-2.1.0/AUTHORS",
+      "bytes": 3067,
+      "sha256": "fba3318d0c600380177edf7ba4778ff6588faa8d106c679ac5dfee620011239c"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/r-efi-5.3.0/AUTHORS",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/r-efi-5.3.0/AUTHORS",
+      "bytes": 3693,
+      "sha256": "ff92bed461f50338dd703a9ba9aee496a425957873df1d91192776e4bdf5dda7"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/COPYRIGHT",
+      "file": "rust-runtime-source-notices/COPYRIGHT",
+      "bytes": 1571,
+      "sha256": "172020dbfd5b53a226dfde77616190a48dcff519b0bc0e6deb91a8450782c4af"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rand_xorshift-0.4.0/COPYRIGHT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand_xorshift-0.4.0/COPYRIGHT",
+      "bytes": 569,
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rand-0.9.5/COPYRIGHT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand-0.9.5/COPYRIGHT",
+      "bytes": 569,
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rand_core-0.9.5/COPYRIGHT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand_core-0.9.5/COPYRIGHT",
+      "bytes": 569,
+      "sha256": "90eb64f0279b0d9432accfa6023ff803bc4965212383697eee27a0f426d5f8d5"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/LICENSE-MIT",
+      "bytes": 1068,
+      "sha256": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/wit-bindgen-0.62.0/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wit-bindgen-0.62.0/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/wasip3-0.9.0+wasi-0.3.0/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wasip3-0.9.0+wasi-0.3.0/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rand_xorshift-0.4.0/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand_xorshift-0.4.0/LICENSE-MIT",
+      "bytes": 1117,
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/gimli-0.34.0/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/gimli-0.34.0/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/unwinding-0.2.10/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/unwinding-0.2.10/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/adler2-2.0.1/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/adler2-2.0.1/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/shlex-2.0.1/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/shlex-2.0.1/LICENSE-MIT",
+      "bytes": 1092,
+      "sha256": "4455bf75a91154108304cb283e0fea9948c14f13e20d60887cf2552449dea3b1"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/hashbrown-0.17.1/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/hashbrown-0.17.1/LICENSE-MIT",
+      "bytes": 1060,
+      "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/addr2line-0.27.1/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/addr2line-0.27.1/LICENSE-MIT",
+      "bytes": 1069,
+      "sha256": "e99d88d232bf57d70f0fb87f6b496d44b6653f99f8a63d250a54c61ea4bcde40"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/object-0.39.1/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/object-0.39.1/LICENSE-MIT",
+      "bytes": 1064,
+      "sha256": "0b74dfa0bcee5c420c6b7f67b4b2658f9ab8388c97b8e733975f2cecbdd668a6"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/find-msvc-tools-0.1.11/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/find-msvc-tools-0.1.11/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/wasip2-2.0.1+wasi-0.2.12/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wasip2-2.0.1+wasi-0.2.12/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/cc-1.4.3/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/cc-1.4.3/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/hermit-abi-0.5.3/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/hermit-abi-0.5.3/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/memchr-2.8.3/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/memchr-2.8.3/LICENSE-MIT",
+      "bytes": 1081,
+      "sha256": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/cfg-if-1.0.4/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/cfg-if-1.0.4/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/moto-rt-0.17.4/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/moto-rt-0.17.4/LICENSE-MIT",
+      "bytes": 1075,
+      "sha256": "a7c936ff1ed8fa340172d42a98185afee078f818e907da69f3a8e336b1623b4b"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/dlmalloc-0.2.14/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/dlmalloc-0.2.14/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/getopts-0.2.24/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/getopts-0.2.24/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rand-0.9.5/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand-0.9.5/LICENSE-MIT",
+      "bytes": 1117,
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rand_core-0.9.5/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rand_core-0.9.5/LICENSE-MIT",
+      "bytes": 1117,
+      "sha256": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rustc-literal-escaper-0.0.8/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rustc-literal-escaper-0.0.8/LICENSE-MIT",
+      "bytes": 1023,
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/rustc-demangle-0.1.28/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/rustc-demangle-0.1.28/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/libc-0.2.189/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/libc-0.2.189/LICENSE-MIT",
+      "bytes": 1066,
+      "sha256": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/portable-simd/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/portable-simd/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "eb07d497d26e6d68fbc76e793f5e5c9cfa197df2a580e47383569c287a55edf9"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/portable-simd/crates/core_simd/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/portable-simd/crates/core_simd/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "eb07d497d26e6d68fbc76e793f5e5c9cfa197df2a580e47383569c287a55edf9"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/backtrace/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/backtrace/LICENSE-MIT",
+      "bytes": 1057,
+      "sha256": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/stdarch/crates/core_arch/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/stdarch/crates/core_arch/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "29662666b44dff84977b46e05642cdef910bc3a93a17b5fd86e632bafa59cf21"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/stdarch/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/stdarch/LICENSE-MIT",
+      "bytes": 1071,
+      "sha256": "29662666b44dff84977b46e05642cdef910bc3a93a17b5fd86e632bafa59cf21"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/stdarch/crates/intrinsic-test/LICENSE-MIT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/stdarch/crates/intrinsic-test/LICENSE-MIT",
+      "bytes": 1076,
+      "sha256": "8bc20184c0ddf3006df05e89fdf7193b33dbe4c751ae59d6bb1835f71bbe70da"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/src/llvm-project/libunwind/LICENSE.TXT",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/src/llvm-project/libunwind/LICENSE.TXT",
+      "bytes": 16706,
+      "sha256": "b5efebcaca80879234098e52d1725e6d9eb8fb96a19fce625d39184b705f7b6d"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/miniz_oxide-0.9.1/LICENSE-ZLIB.md",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/miniz_oxide-0.9.1/LICENSE-ZLIB.md",
+      "bytes": 984,
+      "sha256": "0a54e647fe54104658b5e563c04c6f9edf251710e47bce692e0bd990a4ddaa39"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/miniz_oxide-0.9.1/LICENSE-APACHE.md",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/miniz_oxide-0.9.1/LICENSE-APACHE.md",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/miniz_oxide-0.9.1/LICENSE-MIT.md",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/miniz_oxide-0.9.1/LICENSE-MIT.md",
+      "bytes": 1212,
+      "sha256": "799e9ca9d179295ef372f25d3769cdda7d25bb2668add6a6a1e22d1e4c678b8d"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/wit-bindgen-0.62.0/LICENSE-Apache-2.0_WITH_LLVM-exception",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wit-bindgen-0.62.0/LICENSE-Apache-2.0_WITH_LLVM-exception",
+      "bytes": 12243,
+      "sha256": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/wasip3-0.9.0+wasi-0.3.0/LICENSE-Apache-2.0_WITH_LLVM-exception",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wasip3-0.9.0+wasi-0.3.0/LICENSE-Apache-2.0_WITH_LLVM-exception",
+      "bytes": 12243,
+      "sha256": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/vendor/wasip2-2.0.1+wasi-0.2.12/LICENSE-Apache-2.0_WITH_LLVM-exception",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/vendor/wasip2-2.0.1+wasi-0.2.12/LICENSE-Apache-2.0_WITH_LLVM-exception",
+      "bytes": 12243,
+      "sha256": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/compiler-builtins/libm/LICENSE.txt",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/compiler-builtins/libm/LICENSE.txt",
+      "bytes": 14088,
+      "sha256": "3823dda7cf046602f4b4e77ec8e227863dc4736037cc85bb33d9f19febe16bb7"
+    },
+    {
+      "sourcePath": "rust-src-1.100.0/rust-src/lib/rustlib/src/rust/library/compiler-builtins/LICENSE.txt",
+      "file": "rust-runtime-source-notices/rust-src/lib/rustlib/src/rust/library/compiler-builtins/LICENSE.txt",
+      "bytes": 15078,
+      "sha256": "ab6eec6caf0fa5775e411c7a8bc6a45c4ef2956b0980b157ab74fc5cd62a928b"
+    }
+  ],
+  "limitations": [
+    "The 80 full source notices and 31 vendored package directories are a conservative source inventory.",
+    "Other-target and development sources are not automatically part of the linked Windows runtime.",
+    "The reference distribution is not installed, executed, copied into Nuvylen or treated as a new trusted component.",
+    "The original static archive contains LTO/transformed objects; byte-identical runtime reconstruction is not claimed.",
+    "This standard-library lockfile is not rav1e's missing final Cargo.lock.",
+    "Per-file license choices and remaining GCC/MinGW/runtime distribution scope still require review."
+  ]
+}

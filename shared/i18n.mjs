@@ -76,7 +76,11 @@ export function message(value,locale=current){
 }
 export function localizeError(value,locale=current){
  const text=String(value??''),translated=message(text,locale);
- if(translated!==text||Object.hasOwn(hans,text))return translated;
+ if(translated!==text||Object.hasOwn(hans,text)||patterns.some(item=>item.pattern.test(text)))return translated;
+ // Setup failures keep an actionable app-owned first line visible; raw
+ // network diagnostics below it remain available in the disclosure.
+ const first=text.split('\n',1)[0],firstTranslated=message(first,locale);
+ if(first!==text&&(firstTranslated!==first||Object.hasOwn(hans,first)||patterns.some(item=>item.pattern.test(first))))return firstTranslated;
  let key='操作未完成，请重试。详细信息可用于问题反馈。';
  if(/ENOSPC|空间/.test(text))key='磁盘空间不足';
  else if(/EACCES|EPERM|权限|归属|凭据加密/.test(text))key='无法访问本地文件，请检查权限和保存位置。';

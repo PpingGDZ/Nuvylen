@@ -18,6 +18,9 @@ npm test
 npm run build
 npm run sources:verify
 python scripts/verify-ffmpeg-scope.py
+python scripts/prepare-ffmpeg-delivery.py
+python scripts/verify-ffmpeg-delivery.py --report test-results/ffmpeg-source-delivery-verification.json
+node scripts/package-component-assets.mjs --notices-only
 ```
 
 来源和范围核验报告不等于全部许可审查完成。检查报告里的
@@ -44,13 +47,21 @@ npm run release:verify
 ```
 
 最终一次性生成安装版、免安装版及组件材料，避免每次整理文档都重建大包。
+默认应用分发必须内置组件清单列出的全部运行组件，通过 `extraResources` 放入 `resources/engines`；
+不得夹带未使用的 ffplay、开发缓存或测试数据。构建后逐项验证清单、大小与 SHA256。
+普通用户安装后确认声明即可使用，无需另外下载或选择组件。组件材料仅用于备用修复和开发分发。
+可选轻量构建使用 `npm run dist:lite`，输出在 `release/lite`，文件名包含 `-lite-`；
+不要把轻量构建作为默认下载入口。
 核对实际 ASAR、配置、组件清单、许可证和 SHA256SUMS。
 同版本号的旧报告只有输入哈希一致时才能复用。
 
 ## 5. 发布前验收
 
-先在本地和私有暂存范围检查源码及候选文件。然后完成干净 Windows 上的首次声明、
-组件准备、断网重试、安装位置、快捷方式、卸载和覆盖升级。
+先在本地和私有暂存范围检查源码及候选文件，然后完成干净 Windows 上的验收。
+默认完整版本必须在不可联网的全新用户配置下通过首次声明和首次使用测试；
+另检查旧轻量版本组件未装完时，升级完整版本能直接使用随包组件。
+可选轻量版本和组件损坏后的修复另测组件准备及断网重试。
+安装位置、快捷方式、卸载和覆盖升级继续单独检查。
 隔离用户数据目录有帮助，但不能代替干净操作系统。
 
 真实匿名在线下载只能在资源公开可访问后验证。公开前检查与公开后的在线验收应分别记录，
@@ -69,9 +80,19 @@ npm run release:verify
 说明常规用户需要哪些文件，避免要求用户下载开发源码缓存。
 第三方分发材料尚未完整时，不公开对应组件。
 
+FFmpeg 附件位于 `release/ffmpeg-source-44902425207`。将其中全部独立源码 ZIP、
+metadata ZIP、SOURCE_DELIVERY.json 和 SHA256SUMS.txt 放在对应固定组件发行下，
+并在下载入口旁给出直接的源码链接。独立组件的 `*-licenses.zip` 也必须上传。
+普通用户无需下载源码附件，应用首次启动不会下载它们。
+
+本地 `prepared-locally` 只表示附件已生成和校验，不表示已能公开获取。
+发布时从未登录环境逐个核实源码附件可访问；不要以“上传命令成功”替代匿名访问验收。
+应用安装版、免安装版及组件恢复包均须保留 `licenses/ffmpeg-dependencies`。
+最终成品校验必须覆盖新增声明，旧安装包不算自动更新。
+
 ## 7. 在线和升级核验
 
-- 从普通用户可访问的真实仓库匿名下载组件，验证完整性及失败重试。
+- 默认完整包核验无网首次使用；可选轻量构建和损坏修复另从真实仓库匿名下载组件，验证完整性及失败重试。
 - 确认版本检测指向本项目的应用 Release，而非组件版本。
 - 正式应用标签使用 `v主版本.次版本.修订号`（例如 `v0.1.3`），在 Release 描述中填写更新内容。
   自动检测跳过草稿、预发布及 `components-*`；仅在确认声明及组件齐全后启动。

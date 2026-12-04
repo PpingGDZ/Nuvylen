@@ -1,11 +1,13 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
+import {spawnSync} from 'node:child_process';
 const root=path.resolve(import.meta.dirname,'..');
 const json=async file=>JSON.parse(await fs.readFile(path.join(root,file),'utf8'));
 const optionalJson=async file=>{try{return await json(file);}catch{return null;}};
 const pkg=await json('package.json'),config=await json('electron/release-config.json');
 const catalog=await json('electron/component-catalog.json');
+const componentsRepository=config.componentsRepository??config.githubRepository;
 const blockers=[],warnings=[];
 if(pkg.license==='UNLICENSED'||!await fs.access(path.join(root,'LICENSE')).then(()=>true,()=>false))
   blockers.push('应用自身的开源许可证和署名尚未确定。');
@@ -13,11 +15,43 @@ if(!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(config.githubRepository))
   blockers.push('尚未配置真实 GitHub 仓库，在线组件安装与版本检查未验收。');
 else{
   const online=await optionalJson('test-results/online-release-verification.json');
-  if(!online?.passed||online.repository!==config.githubRepository||online.componentVersion!==catalog.version||online.version!==pkg.version)
+  if(!online?.passed||online.repository!==config.githubRepository||
+    (online.componentsRepository??online.repository)!==componentsRepository||
+    online.componentVersion!==catalog.version||online.version!==pkg.version)
     blockers.push('当前仓库和组件清单尚无匹配的真实在线安装与版本检查验收记录。');
 }
 const sources=await json('licenses/source-manifest.json');
-if(sources.status!=='complete')blockers.push('FFmpeg 全部对应源码、依赖及构建材料尚未核齐。');
+let sourceDelivery;
+try{
+  if(sources.status!=='prepared-locally')throw new Error('Local source delivery is not prepared.');
+  const sourceFolder='release/ffmpeg-source-44902425207';
+  sourceDelivery=await json(`${sourceFolder}/SOURCE_DELIVERY.json`);
+  const required=['licenses/source-manifest.json','electron/component-catalog.json',
+    'resources/engines/manifest.json','distribution/ffmpeg/LICENSE_REVIEW.json',
+    'scripts/prepare-ffmpeg-delivery.py','scripts/verify-ffmpeg-delivery.py'];
+  if(required.some(file=>!sourceDelivery.inputSha256?.[file]))throw new Error('Missing source input bindings.');
+  for(const [file,expected]of Object.entries(sourceDelivery.inputSha256)){
+    const target=path.resolve(root,file),relative=path.relative(root,target);
+    if(relative.startsWith('..')||path.isAbsolute(relative)||!/^[a-f0-9]{64}$/.test(expected))
+      throw new Error('Invalid source input binding.');
+    if((await fs.lstat(target)).isSymbolicLink()||
+      createHash('sha256').update(await fs.readFile(target)).digest('hex')!==expected)
+      throw new Error('Source preparation input changed.');
+  }
+  const verification=spawnSync('python',[path.join(root,'scripts/verify-ffmpeg-delivery.py'),path.join(root,sourceFolder)],
+    {encoding:'utf8',windowsHide:true,timeout:120000,maxBuffer:1024*1024});
+  if(verification.status!==0||!JSON.parse(verification.stdout).passed)throw new Error('Source asset readback failed.');
+}catch{
+  sourceDelivery=null;
+  blockers.push('FFmpeg 本地源码交付材料缺失、输入已变化或附件回读校验失败，需重新整理并校验。');
+}
+const onlineSources=await optionalJson('test-results/online-source-verification.json');
+const sourceManifestHash=sourceDelivery?createHash('sha256').update(
+  await fs.readFile(path.join(root,'release/ffmpeg-source-44902425207/SOURCE_DELIVERY.json'))).digest('hex'):null;
+if(!sourceManifestHash||!onlineSources?.passed||!onlineSources.anonymousAccess||
+  onlineSources.repository!==componentsRepository||onlineSources.componentVersion!==catalog.version||
+  onlineSources.manifestSha256!==sourceManifestHash)
+  blockers.push('对应组件的全部源码附件尚未完成真实匿名在线访问验收。');
 const manifest=await json('resources/engines/manifest.json');
 let reproduction;
 try{reproduction=await json('test-results/native-reproducibility.json');}catch{}

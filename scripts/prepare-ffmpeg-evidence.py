@@ -118,7 +118,8 @@ def prepare():
                 "images/base/Dockerfile", ".github/workflows/build.yml",
                 "build.sh", "download.sh", "util/dl_functions.sh",
                 "util/run_stage.sh",
-                "images/base/git-mini-clone.sh", "variants/defaults-lgpl-shared.sh",
+                "images/base/git-mini-clone.sh", ".github/actions/merge-images/action.yml",
+                "variants/defaults-lgpl-shared.sh",
                 "variants/windows-install-shared.sh",
             } or relative.startswith(("patches/aom/", "patches/aribb24/")):
                 data = tar.extractfile(item).read()
@@ -217,6 +218,70 @@ def prepare():
                 if len(data) != notice["bytes"] or sha256(data) != notice["sha256"]:
                     raise ValueError("Supplemental Rust notice changed.")
         supplements["rustUpstreamNotices"] = rust_notices
+    generated_path = ROOT / "test-results/ffmpeg-generated-source.json"
+    if generated_path.exists():
+        generated = json.loads(generated_path.read_bytes())
+        if (not generated.get("passed") or generated.get("releaseCleared") is not False or
+                generated.get("sourceCacheSha256") != review["artifactSha256"] or
+                generated.get("recipeCommit") != upstream["recipeCommit"] or
+                generated.get("runId") != upstream["runId"]):
+            raise ValueError("Prepared LAME evidence differs from the selected build.")
+        archive = generated["archive"]
+        cached = next((a for a in cache["archives"] if a["name"] == archive["name"]), None)
+        if cached is None or any(cached[k] != archive[k] for k in ("bytes", "sha256")):
+            raise ValueError("Prepared LAME evidence references a different cache archive.")
+        recipe = generated["recipe"]
+        if sha256(safe_path(ROOT, recipe["file"]).read_bytes()) != recipe["sha256"]:
+            raise ValueError("Prepared LAME recipe changed.")
+        delta = generated["retainedDelta"]
+        delta_data = safe_path(ROOT, delta["file"]).read_bytes()
+        if len(delta_data) != delta["bytes"] or sha256(delta_data) != delta["sha256"]:
+            raise ValueError("Retained LAME preparation delta changed.")
+        distributed = safe_path(output, "generated-source/LAME_PREPARATION.json")
+        if distributed.read_bytes() != generated_path.read_bytes():
+            raise ValueError("Distributed LAME evidence differs from its verified report.")
+        supplements["generatedSourcePreparation"] = generated
+    final_path = ROOT / "test-results/ffmpeg-final-build.json"
+    if final_path.exists():
+        final = json.loads(final_path.read_bytes())
+        if (not final.get("passed") or final.get("releaseCleared") is not False or
+                final.get("sourceCacheSha256") != review["artifactSha256"] or
+                final.get("recipeCommit") != upstream["recipeCommit"] or
+                final.get("runId") != upstream["runId"] or
+                final.get("installedMetadataReportSha256") != sha256(build_cache_path.read_bytes())):
+            raise ValueError("Original final-build evidence is stale or differs from its inputs.")
+        for entry in final["logInputs"].values():
+            data = safe_path(ROOT, entry["localFile"]).read_bytes()
+            if len(data) != entry["bytes"] or sha256(data) != entry["sha256"]:
+                raise ValueError("Original job log fragment changed.")
+        if safe_path(output, "FINAL_BUILD.json").read_bytes() != final_path.read_bytes():
+            raise ValueError("Distributed final-build evidence differs from its report.")
+        supplements["originalFinalBuild"] = final
+    runtime_path = ROOT / "test-results/ffmpeg-rust-runtime.json"
+    if runtime_path.exists():
+        runtime = json.loads(runtime_path.read_bytes())
+        if (not runtime.get("passed") or runtime.get("releaseCleared") is not False or
+                runtime.get("recipeCommit") != upstream["recipeCommit"] or
+                runtime.get("runId") != upstream["runId"] or
+                runtime.get("buildCacheReportSha256") != sha256(build_cache_path.read_bytes()) or
+                runtime.get("originalInstalledLayerSha256") !=
+                upstream["dependencyBuildRecord"]["supplementalBlobs"]["installedLibrariesLayer"]["sha256"] or
+                runtime.get("upstreamDistributions") != manifest["supplementalRustRuntimeSources"]):
+            raise ValueError("Rust runtime source evidence is stale or differs from its inputs.")
+        for entry in runtime["upstreamDistributions"].values():
+            source = safe_path(ROOT / ".runtime/third-party-sources", entry["file"])
+            if source.stat().st_size != entry["size"]:
+                raise ValueError("Rust source/reference archive size changed.")
+            with source.open("rb") as stream:
+                if hashlib.file_digest(stream, "sha256").hexdigest() != entry["sha256"]:
+                    raise ValueError("Rust source/reference archive changed.")
+        for entry in runtime["noticeCandidates"]:
+            data = safe_path(output, entry["file"]).read_bytes()
+            if len(data) != entry["bytes"] or sha256(data) != entry["sha256"]:
+                raise ValueError("Retained Rust runtime source notice changed.")
+        if safe_path(output, "RUST_RUNTIME.json").read_bytes() != runtime_path.read_bytes():
+            raise ValueError("Distributed Rust runtime evidence differs from its report.")
+        supplements["rustRuntimeSourceNotices"] = runtime
     additional_notices = prepare_additional_notices(output, manifest, supplements)
     for project in review["projects"]:
         stage = project["stage"]
@@ -259,6 +324,10 @@ def prepare():
                 "matchingCachedGitRoots": matching,
                 "svnTrackedFilesMatch": svn["passed"] if svn else None,
                 "preparedSourceMatch": prepared["name"] if prepared else None,
+                "retainedGeneratedDelta": (
+                    supplements["generatedSourcePreparation"]["retainedDelta"]["file"]
+                    if stage == "50-libmp3lame" and "generatedSourcePreparation" in supplements else None
+                ),
                 "status": "prepared-source-files-match" if prepared else
                           ("upstream-tag-and-head-match" if tag else "head-metadata-matches")
                           if matching else "svn-base-metadata-matches" if svn else "manual-correspondence-review",

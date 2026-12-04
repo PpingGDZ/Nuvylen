@@ -217,6 +217,7 @@ test('HLS execution uses final-origin headers rather than reintroducing redirect
   assert.equal(args.includes('-H'),false);assert.equal(args.includes(target),false);
   assert.equal(nativeEnvironment.NUVYLEN_REQUEST_INPUT,target);
   assert.equal(nativeEnvironment.NUVYLEN_REQUEST_ORIGIN,new URL(target).origin);
+  assert.equal(nativeEnvironment.DOTNET_BUNDLE_EXTRACT_BASE_DIR,path.join(store.dir,'engine-runtime'));
   const outbound=new Headers(JSON.parse(nativeEnvironment.NUVYLEN_REQUEST_HEADERS));
   assert.ok(outbound.has('user-agent'));
   for(const name of ['cookie','authorization','proxy-authorization'])assert.equal(outbound.has(name),false);

@@ -63,6 +63,11 @@ test('language formatting preserves untrusted values and original diagnostics',(
  assert.equal(t('查看 {0} 详情',['file {1}.mp4'],'en'),'View details for file {1}.mp4');
  assert.equal(message('发现新版本 v1.2.3，可到 GitHub 下载覆盖安装。','ja'),t('发现新版本 {0}，可到 GitHub 下载覆盖安装。',['v1.2.3'],'ja'));
  assert.equal(localizeError('EACCES: custom detail','en'),t('无法访问本地文件，请检查权限和保存位置。',[],'en'));
+ const setupError='组件下载未完成。已保留下载进度，请检查网络或系统代理后重试，也可以使用“从本地安装”。';
+ assert.equal(localizeError(setupError+'\nnet::ERR_CONNECTION_RESET','en'),t(setupError,[],'en'));
+ for(const {id}of languages){
+  assert.equal(localizeError('组件下载服务拒绝访问（HTTP 403）。请稍后重试，或使用“从本地安装”。',id),t('组件下载服务拒绝访问（HTTP {0}）。请稍后重试，或使用“从本地安装”。',['403'],id));
+ }
  assert.ok(dateTime(1700000000000,'de'));
  assert.equal(t('{0} 项',[1],'en'),'1 item');
  assert.equal(t('{0} 项',[2],'en'),'2 items');

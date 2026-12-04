@@ -1,24 +1,32 @@
 {
-  "collectedAt": "2026-12-02",
-  "status": "incomplete",
+  "collectedAt": "2026-12-03",
+  "status": "prepared-locally",
   "notes": [
-    "FFmpeg core source revision verified against the binary version.",
-    "Release tag, successful scheduled run, media build job and upstream asset digest identify recipe commit 7f2a6b1050d302144de8366afa37a75e46f326aa.",
-    "The 2,257,452,332-byte source-cache artifact was downloaded with the application and matches the pinned upstream SHA256. It contains 129 source archives and 129 aliases, inventoried without executing upstream code.",
-    "All 129 cached archives were hashed and inspected without executing upstream code. 1084 license/notice candidates were collected; 58 recipe configure functions match enabled flags. These are evidence candidates, not a cleared linked-library inventory.",
-    "138 cached Git working trees have matching tracked files: 127 byte-identical and 11 with CRLF/LF-only differences. Generated files and all submodule correspondence are not cleared by this check.",
-    "Five upstream tag declarations were independently resolved to cached commits. Both SVN base locations/revisions match; Xvid tracked files match after declared keyword expansion, while 22 generated LAME Autotools files differ and remain recorded.",
-    "librsvg has 352 vendored registry crates matching its cached lockfile and per-file checksums. The original rav1e source cache lacks vendored registry source; 275 registry archives and matching unpacked files have now been recovered separately from its recorded build layer. Its final root lockfile is still absent.",
-    "libiconv's declared mirror/commit/working tree match; 12,594 embedded gnulib files match the declared mirror's fixed commit archive. AMF's 578 retained files match the fixed upstream Git tree after only the recipe-declared Thirdparty removal.",
-    "Another 39 initialized nested module trees match all 42,475 tracked blobs. Across existing and new roots, 39 parent gitlinks match and two differ; both replacements match the pinned libpsl/Vulkan-Loader recipe declarations. 28 parent gitlinks are not initialized in the cache; their selected build scope remains under review.",
-    "FreeType's fixed dlg submodule source (395ccad2c1e0daae535c4d20bb0a3f2424648e17) was collected separately: 837,072 bytes, 28 files and the complete Boost Software License 1.0 notice. The parent autogen.sh initializes this missing module during build. Collection does not attest to the original final build state.",
-    "Kvazaar's fixed greatest test submodule (60e25ce7658ced49f03b52ac14c553cf6ea33de4) was also collected: 12,001 bytes and 8 files. Its complete greatest.h retains the original copyright/permission notice. autogen.sh initializes it before autoreconf; the recipe does not run make check. This is build-support source collection, not proof that greatest is linked.",
-    "The selected dependency build's 281,121-byte Docker record was collected after GitHub sign-in. Its pinned SHA256, six embedded OCI blobs, generated Dockerfile, recipe identity, image manifest and selected source mounts are checked by verify-ffmpeg-build-state.py. It selects 89 stage declarations and 84 of the 129 cached source archives. This is dependency-build evidence, not a final linked-library inventory.",
-    "The exact image config, build-cache config, 99,108,059-byte rav1e layer and 91,415,488-byte installed-library layer were recovered by pinned OCI blob digest. Direct execution-to-layer provenance and the cache chain agree. All 275 registry archives match their retained index; 16,156 unpacked source files match the archives. 272 package checksums match the old lock; cc 1.11.2, find-msvc-tools 0.1.15 and shlex 2.0.1 replace/add to that inventory and also match independent static.crates.io downloads. This does not reconstruct the final lock or enabled link graph.",
-    "The selected image layer provides 134 pkg-config metadata files, 141 installed library file hashes and 16 installed notice candidates. Another 499 notice candidates were recovered from the rav1e registry archives; nine archives lack a standalone notice candidate. These inventories remain review evidence, not proof that every package was linked or a completed license clearance.",
-    "Transitive license choices, generated files, uninitialized/overridden module scope, final build dependency state and complete build-image inputs remain incomplete. The dependency record supplies the base/result image digests but reports resolvedDependencies completeness as false; it does not retain rav1e's final lockfile. The source preview includes separate review evidence; no source archive is added to the end-user installation.",
-    "All nine rav1e registry packages lacking standalone notices now have supplemental fixed-commit source correspondence: 2,894 published files match, including 2,809 WinAPI files, and 16 complete notices are retained. simd_helpers uses the immediate subsequent commit adding only LICENSE to unchanged source. Packaging-generated metadata/lockfiles are explicitly excluded; final linked scope and license choices remain incomplete."
+    "Local delivery uses a conservative selected-build source superset: 89 stages, 84 prepared source archives, all 275 recovered rav1e registry archives, fixed core/recipe/supporting sources and matching Rust standard-library source.",
+    "License selections cover the selected stages and 658 Rust packages. Exact source bindings and complete notices, including supplemental author/license declarations and separately labeled standard texts, are retained.",
+    "The prepared LAME source delta is supplied; the historical SVN mismatch report remains unchanged. All libjxl CMake/preparation inputs were inspected; libjpeg-turbo is outside the selected build.",
+    "GCC runtime exception scope is recorded against original recipe/compiler/link evidence. No blanket exemption for arbitrary GPL code or complete-toolchain-image claim is made.",
+    "Original final rav1e root Cargo.lock remains absent. The recovered original registry source superset and build/update recipe are supplied; no new lock is called original. No bit-identical FFmpeg rebuild is claimed.",
+    "Prepared-locally is conditional on actual source-asset readback and current input hashes. It does not assert public source access, final packaged notice coverage, online acceptance or overall legal clearance."
   ],
+  "supplementalRustRuntimeSources": {
+    "source": {
+      "file": "rust-runtime/rust-src-1.100.0.tar.xz",
+      "url": "https://static.rust-lang.org/dist/rust-src-1.100.0.tar.xz",
+      "size": 5943864,
+      "sha256": "107afa7819b500c573b21a160b08f1a20bc2dfd99550717e1ffbbdb09da7ec6e",
+      "commit": "0ef1bc386059596dada8fb65b50425aab2ea637a",
+      "role": "standard-library-source-including-vendored-dependencies"
+    },
+    "referenceDistribution": {
+      "file": "rust-runtime/rust-std-1.100.0-x86_64-pc-windows-gnu.tar.xz",
+      "url": "https://static.rust-lang.org/dist/rust-std-1.100.0-x86_64-pc-windows-gnu.tar.xz",
+      "size": 28155148,
+      "sha256": "f96259e34f86f270d75944cfd870b40003c9601678269a2751708e5a0000ab06",
+      "commit": "0ef1bc386059596dada8fb65b50425aab2ea637a",
+      "role": "upstream-binary-reference-only-not-an-application-component"
+    }
+  },
   "upstreamBuild": {
     "repository": "FFmpeg-Builds/FFmpeg-Builds",
     "tag": "autobuild-2026-11-21-12-37",
@@ -171,5 +179,34 @@
       "size": 8126403,
       "sha256": "a31a5a37536489a2f6136bdbc32a0c6d2d454150c528c081e40fec6c438ca70e"
     }
-  }
+  },
+  "statusScope": "local-corresponding-source-and-notice-delivery; public availability and final packaging are separate",
+  "localDelivery": {
+    "directory": "release/ffmpeg-source-44902425207",
+    "manifest": "SOURCE_DELIVERY.json",
+    "verificationScript": "scripts/verify-ffmpeg-delivery.py",
+    "published": false,
+    "preparedAt": "2026-12-03"
+  },
+  "historicalEvidenceNotes": [
+    "FFmpeg core source revision verified against the binary version.",
+    "Release tag, successful scheduled run, media build job and upstream asset digest identify recipe commit 7f2a6b1050d302144de8366afa37a75e46f326aa.",
+    "The 2,257,452,332-byte source-cache artifact was downloaded with the application and matches the pinned upstream SHA256. It contains 129 source archives and 129 aliases, inventoried without executing upstream code.",
+    "All 129 cached archives were hashed and inspected without executing upstream code. 1084 license/notice candidates were collected; 58 recipe configure functions match enabled flags. These are evidence candidates, not a cleared linked-library inventory.",
+    "138 cached Git working trees have matching tracked files: 127 byte-identical and 11 with CRLF/LF-only differences. Generated files and all submodule correspondence are not cleared by this check.",
+    "Five upstream tag declarations were independently resolved to cached commits. Both SVN base locations/revisions match; Xvid tracked files match after declared keyword expansion, while 22 generated LAME Autotools files differ and remain recorded.",
+    "librsvg has 352 vendored registry crates matching its cached lockfile and per-file checksums. The original rav1e source cache lacks vendored registry source; 275 registry archives and matching unpacked files have now been recovered separately from its recorded build layer. Its final root lockfile is still absent.",
+    "libiconv's declared mirror/commit/working tree match; 12,594 embedded gnulib files match the declared mirror's fixed commit archive. AMF's 578 retained files match the fixed upstream Git tree after only the recipe-declared Thirdparty removal.",
+    "Another 39 initialized nested module trees match all 42,475 tracked blobs. Across existing and new roots, 39 parent gitlinks match and two differ; both replacements match the pinned libpsl/Vulkan-Loader recipe declarations. 28 parent gitlinks are not initialized in the cache; their selected build scope remains under review.",
+    "FreeType's fixed dlg submodule source (395ccad2c1e0daae535c4d20bb0a3f2424648e17) was collected separately: 837,072 bytes, 28 files and the complete Boost Software License 1.0 notice. The parent autogen.sh initializes this missing module during build. Collection does not attest to the original final build state.",
+    "Kvazaar's fixed greatest test submodule (60e25ce7658ced49f03b52ac14c553cf6ea33de4) was also collected: 12,001 bytes and 8 files. Its complete greatest.h retains the original copyright/permission notice. autogen.sh initializes it before autoreconf; the recipe does not run make check. This is build-support source collection, not proof that greatest is linked.",
+    "The selected dependency build's 281,121-byte Docker record was collected after GitHub sign-in. Its pinned SHA256, six embedded OCI blobs, generated Dockerfile, recipe identity, image manifest and selected source mounts are checked by verify-ffmpeg-build-state.py. It selects 89 stage declarations and 84 of the 129 cached source archives. This is dependency-build evidence, not a final linked-library inventory.",
+    "The exact image config, build-cache config, 99,108,059-byte rav1e layer and 91,415,488-byte installed-library layer were recovered by pinned OCI blob digest. Direct execution-to-layer provenance and the cache chain agree. All 275 registry archives match their retained index; 16,156 unpacked source files match the archives. 272 package checksums match the old lock; cc 1.11.2, find-msvc-tools 0.1.15 and shlex 2.0.1 replace/add to that inventory and also match independent static.crates.io downloads. This does not reconstruct the final lock or enabled link graph.",
+    "The selected image layer provides 134 pkg-config metadata files, 141 installed library file hashes and 16 installed notice candidates. Another 499 notice candidates were recovered from the rav1e registry archives; nine archives lack a standalone notice candidate. These inventories remain review evidence, not proof that every package was linked or a completed license clearance.",
+    "Transitive license choices, final resolution of statically reviewed module scope, rav1e's final dependency state and remaining compiler/runtime source coverage remain incomplete. The exact LAME prepared-source delta and original final-job image/link-command evidence are retained separately. The dependency record reports resolvedDependencies completeness as false and does not retain rav1e's final lockfile. The source preview includes separate review evidence; no source archive is added to the end-user installation.",
+    "All nine rav1e registry packages lacking standalone notices now have supplemental fixed-commit source correspondence: 2,894 published files match, including 2,809 WinAPI files, and 16 complete notices are retained. simd_helpers uses the immediate subsequent commit adding only LICENSE to unchanged source. Packaging-generated metadata/lockfiles are explicitly excluded; final linked scope and license choices remain incomplete.",
+    "LAME's exact retained preparation delta is now separately verified and preserved: 459 tracked files match SVN pristine bytes and 22 generated Autotools files have a 52,510-byte base-to-prepared patch. Generator banners are classification evidence, not an independent execution attestation. Keep the prepared cache inputs when rebuilding; the original SVN mismatch report is not relabeled as a pass.",
+    "Original dependency/merge/final job logs now establish the selected image export-to-index-to-pull chain and nine final link commands. Requested libraries are recorded separately from final linked archive members; this is not a completed link-map or license-choice review.",
+    "The original librav1e.a contains Rust 1.100.0 / commit 0ef1bc386059596dada8fb65b50425aab2ea637a identifiers. Matching official rust-src and Windows GNU rust-std archives are retained with fixed hashes. Runtime source/notice collection is reviewed separately from final Cargo feature and toolchain coverage."
+  ]
 }
